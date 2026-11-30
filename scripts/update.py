@@ -330,6 +330,11 @@ def main():
                 m[side] = None
     data["matches"] = [m for m in data["matches"] if m.get("p1Id") or m.get("p2Id")]
     data["rankings"] = {k: v for k, v in (data.get("rankings") or {}).items() if k in ROSTER}
+    # UTR events (e.g. "UTR PTT Miami Women 03") are not tour events, and the feed files namesakes there under our
+    # players' ids (a different M. Makarova showed in Miami while Mariia was in Portugal), so they are never shown.
+    def not_ours(m):
+        return "UTR" in (m.get("tournament") or "").upper().split()
+    data["matches"] = [m for m in data["matches"] if not not_ours(m)]
     old = {m["apiId"]: m for m in data["matches"] if m.get("apiId")}
     new = {}
 
@@ -386,6 +391,8 @@ def main():
     if live_run:
         try:
             for m in api("/matches", status="live", player=ids, limit=200).get("data", []):
+                if not_ours(m):
+                    continue
                 new[m["id"]] = dict(to_match(m, "live"), seenLive=NOW.strftime("%Y-%m-%dT%H:%M:%SZ"))
                 fresh_live.add(m["id"])
             data["liveChecked"] = NOW.strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -398,7 +405,8 @@ def main():
         try:
             for m in api("/matches", status="upcoming", player=ids, limit=200,
                          **{"from": NOW.strftime("%Y-%m-%d"), "to": (NOW + timedelta(days=7)).strftime("%Y-%m-%d")}).get("data", []):
-                new.setdefault(m["id"], to_match(m, "scheduled"))
+                if not not_ours(m):
+                    new.setdefault(m["id"], to_match(m, "scheduled"))
             data["upcomingChecked"] = NOW.strftime("%Y-%m-%dT%H:%M:%SZ")
         except Exception as e:
             print("upcoming fetch failed", e)
