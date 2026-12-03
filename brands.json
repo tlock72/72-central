@@ -1,32 +1,8 @@
 {
-"updated": "2026-12-02T05:57:10Z",
+"updated": "2026-12-03T07:54:12Z",
 "markets": {
 "AU": {
 "brands": [
-{
-"b": "TotalEnergies",
-"sec": "Energy & industry",
-"sig": [
-"sponsor",
-"expand"
-],
-"h": [
-{
-"t": "Erebus Motorsport Confirms Greenworks Naming Rights for Adelaide Grand Final and TotalEnergies Expansion into 2027",
-"u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTV9tVnVuMVBLYVZDZ193N1ZGV1hqTVNOUW9FcTdDTDdpd19fQzFuckNCelNLcmlFb2xyazYwWDJPTXFlemJIR2FNcElIczNPZlhxMGd6MUc3S0hWUkFqUXh1cEx5ZHdsSHNEOG5kVUpfUHFMX3RTbmV3Uk9aTmJQNXh4VllaZ2ZZaFBRZHp3eHRoZWxVeXlONk52YnVYcVFGSTFBb3Vzd1lLaHFGeE1YU0R6S0RvcDJDc2VKQ2JOa19GeUtuTmhiOVAxa0dxU1p0U0o5TFVNNTZzd2c?oc=5",
-"s": "Ministry of Sport",
-"at": "2026-11-26T01:39:03Z",
-"sig": [
-"sponsor",
-"expand"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 4.65
-},
 {
 "b": "BMW",
 "sec": "Cars & motoring",
@@ -47,7 +23,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 3.24
+"score": 2.92
 },
 {
 "b": "Midea",
@@ -69,7 +45,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 3.14
+"score": 2.81
 },
 {
 "b": "Qantas",
@@ -91,7 +67,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 2.75
+"score": 2.43
 },
 {
 "b": "Geely",
@@ -113,7 +89,7 @@
 "local": false,
 "more": 0,
 "cool": false,
-"score": 0.55
+"score": 0.5
 }
 ],
 "other": [
@@ -209,7 +185,7 @@
 ]
 }
 ],
-"n": 5
+"n": 4
 },
 "RU": {
 "brands": [
@@ -254,47 +230,7 @@
 "local": true,
 "more": 1,
 "cool": false,
-"score": 11.5
-},
-{
-"b": "Lukoil",
-"sec": "Energy & industry",
-"sig": [
-"money"
-],
-"h": [
-{
-"t": "US Deal for Lukoil Assets Raises a Panoply of Red Flags",
-"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaEF1VkY0d1lfYW5VTDB6S1R4OV9HUFdBSGlXVHRVSUxFcnE0QmtOeXBYZjlHbnBZQUcxU1p4SlAtZWhFNUUxM2MyVnh4d2dqYWJEbVQ5UlJZb1prc2pmblFKYWRUekZPZ2JtVGNYQk1RQlBwZXMzeVhycE84NmZmTjZlZzhrZ2V1NE5oTGk2bzhTbldKcFVFOGJEYl9GVEMzSm9aS0NFNFA4enVvRW5oTQ?oc=5",
-"s": "Bloomberg.com",
-"at": "2026-11-30T10:00:15Z",
-"sig": [
-"money"
-]
-},
-{
-"t": "Boehly Leads US Group in Lukoil Overseas Asset Acquisition",
-"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuYmhtQXpsemNsX2dORWNBX19qaGRBTGJ3X0REWUFFaHhEQ1pkbWhmUkt0aW9tTmZHbkZWQlVfZXNSN2MtZElXTUE4ZHpVSGVnY01ibVVCSXo4NzUzMmdpMTRtM3BOQ3ZnM1lkZWxZeHhna2ZZOEVR?oc=5",
-"s": "Demokratis.co.id",
-"at": "2026-11-25T18:44:00Z",
-"sig": [
-"money"
-]
-},
-{
-"t": "Boehly Leads US Consortium in Lukoil Overseas Asset Acquisition",
-"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qZVpKSWp2V3FqY2lxUTJPQzFuS3l3R1REakxQRjdDemdIQl9QUXhyWGtsZ3Z0VWxUZXE4b2NMNnJpaE5YUWhQNU5uYUN3em1uazQ2bFpsWjlOcUN2Q2Z0N1JNeHMtZ1gxWU04T2RFNkFBdw?oc=5",
-"s": "Peradaban.id",
-"at": "2026-11-25T18:42:00Z",
-"sig": [
-"money"
-]
-}
-],
-"local": false,
-"more": 0,
-"cool": false,
-"score": 1.95
+"score": 10.2
 },
 {
 "b": "Coca-Cola",
@@ -316,7 +252,29 @@
 "local": false,
 "more": 0,
 "cool": false,
-"score": 1.58
+"score": 1.25
+},
+{
+"b": "Lukoil",
+"sec": "Energy & industry",
+"sig": [
+"money"
+],
+"h": [
+{
+"t": "US Deal for Lukoil Assets Raises a Panoply of Red Flags",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaEF1VkY0d1lfYW5VTDB6S1R4OV9HUFdBSGlXVHRVSUxFcnE0QmtOeXBYZjlHbnBZQUcxU1p4SlAtZWhFNUUxM2MyVnh4d2dqYWJEbVQ5UlJZb1prc2pmblFKYWRUekZPZ2JtVGNYQk1RQlBwZXMzeVhycE84NmZmTjZlZzhrZ2V1NE5oTGk2bzhTbldKcFVFOGJEYl9GVEMzSm9aS0NFNFA4enVvRW5oTQ?oc=5",
+"s": "Bloomberg.com",
+"at": "2026-11-30T10:00:15Z",
+"sig": [
+"money"
+]
+}
+],
+"local": false,
+"more": 0,
+"cool": false,
+"score": 0.63
 }
 ],
 "other": [
@@ -429,6 +387,33 @@
 ]
 },
 {
+"t": "Cosco Shipping Ports plans US$49.5mn expansion at Peru's Chancay port",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNkktUmtONmVxOGFkcF83TDRMSEpoeVZXbWJvZmhKSUFVSlhBSnlUWjN2aHdMZFNobHZGUmRNSmk4NHJ6VEx6OW1idG1MdnQxMnRQd0Y4dXIySWpqbUpxQ1Jrb24xRHkzVWo5TkhtVGhkQUtJcDQtbThSNnlsT2dxekwxMllKNmJQaEdTUHdCZ2JtZnpPczhCZXE5NTJyQjJkckdr?oc=5",
+"s": "BNamericas",
+"at": "2026-12-02T13:58:51Z",
+"sig": [
+"expand"
+]
+},
+{
+"t": "Millicom completes Entel Peru buy, expands to 13 LatAm markets",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOckdKZEY3NmowdGZxSFdYczlhSGVoRGRTVmw5ZE5kSlpxYktaX2htQ3E3LXFfVlpncWp0QnZUWURDQ2RWU3U2RHlETTdCeHZ5UXhxQ252ZmV3c2xKM0I3MTlYaWZkRGhmYzladF9PUUNPRkhYc1RUaS1iWVdIWUxxWmJLRlRDeXNtV0tzekFoVTRIVVJvZ2xCRTJjNnFaSDNmU1hoVjBnOA?oc=5",
+"s": "Telecompaper",
+"at": "2026-12-02T08:33:18Z",
+"sig": [
+"expand"
+]
+},
+{
+"t": "Altair Minerals Completes 80% Interest Acquisition of Venatica Copper Project in Peru",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSkhGUnZ2UnI3TzJuUVY3RUtuREpjRVZENnpzQXlDUmlXNzcyMUxYOFVTc1p6di1rLTI0QzNyVnhDQ0dSbnNael8xSTJjRXV2U2hwT2ltS0NHejFSMGUxUnRaZ3hscHRWQUVKRlplb0VKZnZGNDZXclhtb3B6RlpKNjc3VkZqRUtHU1BYUkFNclNEQlF6ellHY3JmLTZNWEJKQUszbkpUQmlCWFhEYWpsWHZNdzJsWkxrcG1IMm1QUUlueGxF?oc=5",
+"s": "Kalkine",
+"at": "2026-12-03T05:26:04Z",
+"sig": [
+"money"
+]
+},
+{
 "t": "Peru raises US$4.5 billion through sustainable bond offering",
 "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX2JYUm9pQWRuVWFYQWUwQVpPSnZiM3RGTmYzTFZFOFg0d3JyT0hnSGk4LTdtZjlZXzRVLXhQSWxCZGR2VkVhWnRySGptQnVzM2t2OXlJMHNMNzJQVncteV9xeEZLZW9weDBEcmRGNlJtR2h6T21jM2VHUnJmNWdmZ3pmMjhUOHB0UzNOSlBPcmpVN2wy?oc=5",
 "s": "Latin Lawyer",
@@ -438,30 +423,21 @@
 ]
 },
 {
-"t": "ENDE expands the power grid towards Extrema to boost cross-border activity between Bolivia and Peru",
-"u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVVNZUDVkZF9uWmlhYVYyNFNIMXRkQnhXcTBLUFVqR0F5dW9kSEZoR2JYSk13elFFSGhLdEpuNmcxQjZLODROYXUzVE9rVExObUpvbXBnVDVWUl9jeDl1YjViWWMxT0d0c0t6cFdLZEFJMjBNSnhlcDUzZXprOTFwa0pNdm9DVTNiNVJfVzQzZi04WE12YUVZaXFWMjVOSUVsSm1pRVBVaEVwVnN2TXd2YXdjUk1vRE42Szh0WkZOMTNsSUV2R01xb2cyUzVBLU0?oc=5",
-"s": "BNamericas",
-"at": "2026-11-25T15:46:27Z",
+"t": "AusQuest Raises A$5.5 Million in Share Placement",
+"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQckRFUk1kVHNqZU4zbmlNcVA1M1IzX3pOcVpOb2NWZDBRc0pIbU41RElxeDZVTUlJS0NBN3Boa0tpVFdqVVREemlZODE1eVB5MG9Val9tSmZ6X3FRbXhvN0pfS0F6anViWVE1ZzRzaWl1S1F6RjMtaTdXYU9yN3dYaWhOVHU5T1RLYlNRTlJqb0U?oc=5",
+"s": "Wisevoter",
+"at": "2026-12-02T05:59:28Z",
 "sig": [
-"expand"
+"money"
 ]
 },
 {
-"t": "DLP Resources Inc Expands Esperanza Project Land Package In Southern Peru",
-"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcWU0S0hKZTZVcktlOTF2RFM5ekdQcHliVWNVSzd2U2RTZWJkdEp5YUwxX2ZVd1RUSFRxaF9wTDdpX0lQNmRwc2RoQ3VzQXVCdHlJVDZ0eTFzWGVzR21JSzNHNm1WVHdTd3JxV2RIMHFZNDMxTjVGVy1MMG04bnBoSm02OE13X1c1Mm1JVTd0bEl5aEd2RnVhMGxMaWR0M2g3NktkUUZyb20xaUJsbEZyVXRFc2RYMFZVMTlxcnZyZ3h0Mmw5?oc=5",
-"s": "www.marketscreener.com",
-"at": "2026-11-25T13:54:00Z",
+"t": "Millicom completes $1.714 billion acquisition o...",
+"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QZkpWOWlpd2hRMk5wdXhYb0ZqdDZGaWtlNkdBc21VdGRDMFpsT05CRzdBRXFOc3hqYmpUNGw1WTlMSGF6RHdaaWRCdjZ4NWxtRDVfVkYzajVDdGZNZ0RYN09yczJhOUVDT1M3ZG5Jc01JWFh6dVB6ZXdxRQ?oc=5",
+"s": "Pluang",
+"at": "2026-12-01T19:42:03Z",
 "sig": [
-"expand"
-]
-},
-{
-"t": "Grenergy inks Peru’s largest PPA for 450MW solar PV plants, launches hybrid platform",
-"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV25Vc2MzZDV0UzFaY3NMRFFCdnN4NmVxdHJGaElBVktXYm5LTWVHQkFPaVl3NkVueXFJazdxT05JM19YdjNFbkNEY3NaU2lOTHlrcjVkTmZNV2lRelVyTDRBMVBveXBmZ3ZTOFhvV1QwNlAtSUFiQzVpVkRKOWIxdFNXVDlIQXFf?oc=5",
-"s": "PV Tech",
-"at": "2026-11-25T11:26:09Z",
-"sig": [
-"expand"
+"money"
 ]
 },
 {
@@ -516,7 +492,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 3.73
+"score": 3.08
 },
 {
 "b": "Ryanair",
@@ -538,7 +514,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 2.44
+"score": 2.12
 },
 {
 "b": "BMW",
@@ -560,7 +536,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 2.14
+"score": 1.82
 },
 {
 "b": "Mercedes-Benz",
@@ -582,7 +558,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 2.05
+"score": 1.73
 },
 {
 "b": "Xiaomi",
@@ -604,7 +580,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 1.79
+"score": 1.47
 },
 {
 "b": "Visa / IBM",
@@ -628,7 +604,7 @@
 "local": false,
 "more": 0,
 "cool": false,
-"score": 1.31
+"score": 0.99
 },
 {
 "b": "SAP",
@@ -652,7 +628,7 @@
 "local": false,
 "more": 0,
 "cool": false,
-"score": 0.57
+"score": 0.5
 }
 ],
 "other": [
@@ -713,25 +689,6 @@
 ]
 },
 {
-"t": "Tern ZE Launches Own Sales Team in DACH, BeNeLux",
-"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbWgtZlJlejN0YTM5dy1wQVlSNjZyR2dfZ0tBWjhkWWNoTzJYNWctQmszeWxYSW0zd3hYd0YyMGtKM2Jwc0NhT1NBTThYMXBybXlBRnR3emxSSUR5alJwZlhMVHdOY2hrOTRmYjBibU5BbVBKbEFTQmVISFhzVlV2RThjdTg2Zw?oc=5",
-"s": "Wisevoter",
-"at": "2026-11-26T01:21:35Z",
-"sig": [
-"expand",
-"money"
-]
-},
-{
-"t": "Home Debut: German Women’s National Handball Team Plays Against France in New Kit with Opel Blitz",
-"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15dlZQME84b0FVT1VnRkJyaUpweWFmYlM4VXpzdzk0N1llbDNBczhrVlRDaHNoQkNWOGpVdDFTSzdxR3piVTk4a0xxeEp6Slg2TVhORThMa1lVRFdXZUJ4dw?oc=5",
-"s": "WebWire",
-"at": "2026-11-25T18:17:28Z",
-"sig": [
-"expand"
-]
-},
-{
 "t": "Sportswear Sponsorship in F1 Tops $200 Million",
 "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcmdqWTRod3dBNUxUM0ZTSEhORklIenpwWjF5VEs2bU4ybzQ3M1g1X1B3V1FHMEtpZUdrLTVNOTIwd19PQjNZQnVocDQtS1VrZmZiRXZZMk9HRTd2V29KN0dBSjJVd1gwYURCMjlhRlM5aU9YcVZZM1h3WlJySFNUeUk4N2xWdVA0?oc=5",
 "s": "Wisevoter",
@@ -741,10 +698,19 @@
 ]
 },
 {
-"t": "ADM expands flavour creation laboratory in Germany",
-"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVXZnaHVKM3VzeG9pQmZfR2pVMzRWZzZUV2lSZmJKTm9vWE84VEpfdmZsc0dUT3dKNVJwX0lxX1c1ZnlYX21sUFk1RFNrNjhFS0RrN2trSDVrMXFOcjdHYWMyQ0ZNcmpsN3ExUnlOTHdiaGZWSlBIRXRnQW9KdmlzN0M1NGcyRFFLbUtN?oc=5",
-"s": "Food Business Middle East & Africa",
-"at": "2026-11-25T10:47:57Z",
+"t": "Lebara names Amy Binns as group brand and marketing director",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcDRMaFEtZjlZb0FzRVd4VGZhcmRfWDdrNFBCbFFFenNVT3JjdDdGdUhZUHRJMnFoYTdhbHJDaHlHY1RFLWtDSzRUbjNzZGZoYVlFVmg1Nkh3cDlqUHdBQW41M2dod1A4Y3ZENnExQW5aUTdFSDFET3NnbDVqSmw2WGRwbl92YTRFMlpScTdRTi1YeWh6dFgtMVFOUU9PYzhYb25OY1hWS3haQkVELXpJMERWSFc1UEF2NzMxNTBRNEludllP?oc=5",
+"s": "Campaign UK",
+"at": "2026-11-26T14:11:15Z",
+"sig": [
+"people"
+]
+},
+{
+"t": "Cyclic Materials Announces European Expansion with Site Selection for Europe’s First-of-its-Kind Rare Earth Magnet Recovery Facility",
+"u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWcHExemtpSFBJcGZwYU5SVnRMQlBlZkhOSTM5ajlkSFg1emJkTGM5Y0tWWmFmU2s2X1Itbk1WWEkyUWhlekRnUlI0QQ?oc=5",
+"s": "AFP.com",
+"at": "2026-11-26T13:30:00Z",
 "sig": [
 "expand"
 ]
@@ -794,7 +760,7 @@
 "local": false,
 "more": 0,
 "cool": false,
-"score": 5.56
+"score": 4.59
 },
 {
 "b": "Uber",
@@ -825,7 +791,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 4.09
+"score": 3.44
 },
 {
 "b": "Nike",
@@ -849,7 +815,7 @@
 "local": false,
 "more": 0,
 "cool": false,
-"score": 3.27
+"score": 2.95
 },
 {
 "b": "Engie",
@@ -871,7 +837,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 2.78
+"score": 2.46
 },
 {
 "b": "Shell",
@@ -893,7 +859,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 1.84
+"score": 1.52
 },
 {
 "b": "Sumitomo",
@@ -915,51 +881,7 @@
 "local": false,
 "more": 0,
 "cool": false,
-"score": 1.7
-},
-{
-"b": "Sephora",
-"sec": "Beauty & consumer goods",
-"sig": [
-"expand"
-],
-"h": [
-{
-"t": "BornToStandOut launches at Sephora France",
-"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOckVULXZJSzFaSDlOeVo2NFFOY3h3ZXhzb2ZaRW5HQnBlQ2JCSW1nWDFzV1p0djEzajlyeGZOUS1ZY0dLU1IwUjRqUmZFMTZGR0swYnB3T2M4SDNaT2VTYnhqRUcxNUZhOFNnZW8tRlhFRXJzVW9RTVB5NGN6d1BER21TWGhGUFhVVkNmUVdfZjhoYW8?oc=5",
-"s": "FashionNetwork India",
-"at": "2026-11-25T08:54:13Z",
-"sig": [
-"expand"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 1.44
-},
-{
-"b": "BYD",
-"sec": "Cars & motoring",
-"sig": [
-"expand"
-],
-"h": [
-{
-"t": "BYD Enters Exclusive Talks to Acquire Hambach Plant in France",
-"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTG43VnRpV3gtVjRxOUVaVV85UXhIbUlhQ2w1dTVnSW9FZkV6NmM3ajZaTTRVQmZsYXZneHh0NzhWZXVYSGt5d1hRakJBWVZ5WlI1ekNJQnNKbkc2M0M3N1NRaE0zb3NJaXFLZkdkcy0xYTNvcm1pclJzdVRnWkhReVEtYVBVSVRnSS1SMEliaHYtY19kY3JGRWRiUlEzRTM10gGoAUFVX3lxTE91cjVWOXlnNE5rck5MQ0pBXzFJdGN4cGd1Y0dmWU9fTDFIbTA4RUs0OHkxVjVaRHU0YWplNkFKeFpndGdGblRKU1E4Y0JDR2YyTkJXQ0N5RmxyWU5aeFdjV1hUNVFxNkRVRmdkZ3AyRFc5d1lWc0VQcGhwNThfbDJVbzZCZWtwcklEOGF6UHhGTm5XZzh3TlhBOUd6c3A4YVN3b3VFMmk5aw?oc=5",
-"s": "Autocar Professional",
-"at": "2026-11-25T06:43:17Z",
-"sig": [
-"expand"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 1.41
+"score": 1.38
 },
 {
 "b": "Airbus",
@@ -981,7 +903,7 @@
 "local": false,
 "more": 0,
 "cool": false,
-"score": 0.55
+"score": 0.5
 }
 ],
 "other": [
@@ -1061,15 +983,6 @@
 ]
 },
 {
-"t": "Cross-Border LBO France: 2026 Guide for US Sponsors",
-"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbldxY2Zqc2N3Ukc3LUJuSnJKcXhELUxzTEJQZjlvSjFkZ2hPb2dUOGFPZHItLU5mQVZYZzlsM2xXc0Yyd0Qyb295Njk1R190MHpEaVplUmRfT0h2aWQzMFNIMlpMWmFrVEdjeC1QMmd3R181X3NLcE5BT1U1WElJME1hRkpQalBja2pDZ3hB?oc=5",
-"s": "Global Advisory Experts",
-"at": "2026-11-25T06:04:35Z",
-"sig": [
-"sponsor"
-]
-},
-{
 "t": "EQT Healthcare Growth to acquire Kelso Pharma from Apposite Capital; Ardian’s Fermax looks to expand in France with Noralsy deal",
 "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWHFySXJKeG5VSGVjckZnbXNoN01tcFNXc0kyd3p4Z1dUSGtmd3VOc2lXT3hKWmlJcXU4S0JmMTR0TFVoQjN6ZS1fbjR5VFpJc2tQQ3dhODJNLXN1dDJXTEdLS1Z0bmFjblRrMUdaV0pPSUh6anE0V29VS1pFRjg3MVEwMTZwOTRNN3Frb1NsdEE1SEFadFdOZ0FydEVfcnBVTzYxa3d5ajI3VGk1ZVJkbTFyRU4xUDRCOWJFdURHSW53MXpfSjRKUXpYSTVqYnoxQkltVTRkSW5VZ1lMdUtrcFdvcFNVUXFjcUpuMy1DalBWdTVqZm9PNTVzM0FFUFU?oc=5",
 "s": "PEI Private Equity",
@@ -1077,9 +990,18 @@
 "sig": [
 "expand"
 ]
+},
+{
+"t": "AnaCap-backed Yard Reaas enters the French market amid rebrand",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWTNjRWp5aFhhRi1fMEhSTUU2Ni1JcENfZTQ1SDVRN3p3UzFyNGowYkhKNnk3LXdWN2Q3UmVXWVhiSEZoMVBzNUtSWWgzeE04ZTNZbjh1R1ZXX3IxWjlTaDFLdEZueFFCY2xSTVVFQ1NCYTlqN1Z6MUJMdF9IOER0bVFNU0pBTGtYcHZCaDNXbnV4Z3Znczc4Rm9YcXpBQVZwSkxaZE1sbjF5UQ?oc=5",
+"s": "PEI Private Equity",
+"at": "2026-11-27T14:17:18Z",
+"sig": [
+"expand"
+]
 }
 ],
-"n": 9
+"n": 7
 },
 "UA": {
 "brands": [
@@ -1103,7 +1025,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 2.5
+"score": 2.18
 },
 {
 "b": "Renault",
@@ -1125,7 +1047,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 2.15
+"score": 1.83
 },
 {
 "b": "Xiaomi",
@@ -1147,20 +1069,10 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 2.15
+"score": 1.82
 }
 ],
 "other": [
-{
-"t": "HIMERA Raises $5M to Expand Secure Communications for Ukrainian Forces.",
-"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUVRUTkVzY2xtdUVsMXYzN1B6bW0xOENGTU42VTI2NnVQX1RrRlpPV1UtSnNDblZfbHBNUExnYkN5VEcxWGtkdzVNZHFsaE43OXdZSUhhZHJ2Q253RFprQllFN202cWMyQ3ZlLWRDeFZZZFkyZ0hEQVlXY3BjSUZVeHRJT1Y4MmNqX042Z1NiTDLSAZgBQVVfeXFMT05wSmRBV3VhWXc2T3RHVE5KWjI0LWhxcmdWbXlERmVtXzBrbTBac0dralBiY0lpb1oxZVZ0bHB5VXgwSjNHakMxdVM0Q0FvcmpPVDhzQi1sbzVTd3JYSHN2b295aXZwSmpLOThkQ19Va2Y4alZLVlhqaVp5U2NIV0NRbWRZZEJJakZQZjFHWi05VllEd3R3OVQ?oc=5",
-"s": "Ukraine Business News",
-"at": "2026-11-25T23:25:24Z",
-"sig": [
-"expand",
-"money"
-]
-},
 {
 "t": "Poland’s Modivo expands its retail network in Ukraine by 60%",
 "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMGFhYXA4clRnRlN1Z24xQ2JWRWpELW5wRE1XSmFRTkRDQXVldEtwWnpVSjNUU3pzZVZ2R3lqaFJUSGZUczFXN3NQVEhaX1Y5ZVBya05qalJGUXp4TTR2M09DcnVfM3gzb0FkdjBEbTlsM0wtQmZ6MzdMeEJuaVNBU29LeGNXeE02NEQyTmR3?oc=5",
@@ -1180,28 +1092,19 @@
 ]
 },
 {
+"t": "HIMERA Raises $5 Million in Foreign Investment to Develop Secure Communications for Ukraine’s Defense Forces",
+"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMVhUVnhiT09iYUtFYlR0OEJQeVFjS0FwWS1ib3ZRT1lweUoxS2ZIWWxlVFB5OHFKMF82SmRVRlY5UXZBcVd2a2tXYUVDUV9aeXQxeUoyYnh1N29CX3NVeXpVSENWUWRUNGtLMkdVZ3hJRXBidkt0UHhFQy1uNEJYY191ci1VMmZZclNlMmZzMG9ORmlpa0FQanU0ZHNSVG9lR3NVTnFfeFVUdGhHbGZtUl9lVjEyWlZ1RXIwUU9sRE5mMVFGNUtwS1Z0OFpPZGlBNm90c0hB?oc=5",
+"s": "Мілітарний",
+"at": "2026-11-26T13:50:43Z",
+"sig": [
+"money"
+]
+},
+{
 "t": "Ukrainian defense company HIMERA has raised $5 million in investment",
 "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU0IxX3M5dG9XRkVxX3NRLUFBZUczcFhHMWlBUWVfOXFfemlqQ01PZzdvYXRWWVZ6NFQyc3NRaThFcmRKT1UzS3VvM3JMQ1l2ZDdCdWdtd0lyd0gyMGFDdERKZnNOQlF6ZFZyWmxJQm9iUVhDUE80U3lGSVVkSUhXMVBsN1hyM0NTZ3RGb3M5a0Yzb0VSeEE?oc=5",
 "s": "UA.NEWS",
 "at": "2026-11-26T13:20:31Z",
-"sig": [
-"money"
-]
-},
-{
-"t": "EU funding decision for Ukraine expected at December summit",
-"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWVZsWUdKcVpLQXRRdUNvY0VCSmN4cUotM1hWdld5Tm1iR3JkOXk5SDNtSUcyYTlRd3RmZGRLRVdobHl5aWg3OXh6YmRfZHJuMml1N0Y3YnU0OFpjd1BVT3k4ZDRLQ0dsUFl0Z09mX0ZBMGd5NzJFNVBZd2J5cU9uU3VDSHg?oc=5",
-"s": "Mezha.net",
-"at": "2026-11-25T16:50:28Z",
-"sig": [
-"money"
-]
-},
-{
-"t": "Exclusive: Ukraine’s HIMERA Raises $5M for Tactical Comms",
-"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeGZtRXhoZFc5N1NmdkJOdjBLYU45ZEN0U0ZGeE9aV3NMUXdTRTV5WlZ5OGE5RERsM01QVHhPN0t2bG1pcjRBdzQtQXV5VmtBSWJSUVFISkVFZmJTbEppd0VwUDlOU09LUU9IcWNOZkFVVDhXTUIzVW1JQ04zMUVVd19zVWdWUTNjV3BfN3h4OE4?oc=5",
-"s": "Tectonic Defense",
-"at": "2026-11-25T15:17:13Z",
 "sig": [
 "money"
 ]
@@ -1220,24 +1123,6 @@
 "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeV96TldzaG1FQUJtb05qUllnVXBTcmdYSE1scldqZmRCQk0zck9XV2pMNFBIYTlkWmtfT2M5eWFsaS1kUGppTnFkTTk3bDJwaUFIcDBUTXNPWnRza3NkeGhQbVZGT0JReERSQk9BSGNoZlVEanJ1amx4ZGZwd1o1emV3MjRMZzZOb3R5U25B?oc=5",
 "s": "Wisevoter",
 "at": "2026-11-27T06:48:15Z",
-"sig": [
-"money"
-]
-},
-{
-"t": "UKRNAFTA launches NaftaPAY for business clients",
-"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMlBFbnlBUmZtUVByb0p6UWt0QUN1RFo2aUpVYWFGaTNaTDktVE5OcnQ4dUpWMjVIYnBTeV9NNnA2cnJERFR2QkNvVTBOTDhvRjZlbmg3aVhwaWtaM1pXMVlROUlLMkM2NGhrUmM4dHMwU0Zybms3N2kwMkUxanpVdw?oc=5",
-"s": "Ukrnafta",
-"at": "2026-11-25T08:00:00Z",
-"sig": [
-"expand"
-]
-},
-{
-"t": "HIMERA raises $5M to advance comprehensive resilient networks",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SNWx0OG9HOXZhdmJJbVpwS2xqWVh3MFQ3bGduTjNpTm53RHBCeXBzeFJnYnhIX1NpSmRtRkdCQU1YVGR1THhCWDlzMnJZUENKQ3pJM3FYUmw3WjNJQjFTWWowTWR1bXM?oc=5",
-"s": "Defender Media",
-"at": "2026-11-25T12:33:41Z",
 "sig": [
 "money"
 ]
@@ -1267,7 +1152,7 @@
 "local": false,
 "more": 0,
 "cool": false,
-"score": 0.94
+"score": 0.61
 }
 ],
 "other": [],
@@ -1283,16 +1168,6 @@
 "at": "2026-11-30T07:55:19Z",
 "sig": [
 "sponsor"
-]
-},
-{
-"t": "WPP Media Expands Shankar Rajagopal’s Leadership Role With Thailand CEO Appointment",
-"u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaDNldWw2V0JRejJlWXJHQ0VEdVNsN0NteFE4RUhhMDVLNlkyXzFXUm5VNWVrTy0xUC1scVhJYzlTTlRVZ0JRMHZLNXpESnpqS3JsclVKT3h4dXJQRENRZW5vRjNmTE9HeU9vMDJ0UDJHZDhvWUwzNlprLTlLU1lOc0x6SmtnQVBoY2JKV21ieUNLNWd2RTBhSTJOSmtsS0pmeV9jQjJOdVlfVmZLWV9CRTFnWjdVRjl6bmFJa3NpOGVVRHNRLW94VzAxUQ?oc=5",
-"s": "BW Marketing World",
-"at": "2026-11-25T07:52:30Z",
-"sig": [
-"people",
-"expand"
 ]
 },
 {
@@ -1341,15 +1216,6 @@
 ]
 },
 {
-"t": "WPP Media Appoints Shankar Rajagopal as Chief Executive Officer for Thailand",
-"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX2dBa2pGWFZiQ19Ia3ZHSlpPT0hWTUZWMEp3VTBIMDNiNC1jSV9zZTFUVHBXTWpsQnBlQ01DYWFvbk5RMUNwc2dmbkRvWWJqZU5BR3RfSmtQQnZnY0VaSFNYNDl3YlJORnF3dGp2cTBvUXdnVEdBTzlnX2J4UHRyNHQ1S19SR0RSaG45Wk5tbzVHOXJsWG55TUZwMnpqVHFqUmtjc2c4QTNoZnduSkgwd1dKTURwdl9zcmdZMFpORlVHZw?oc=5",
-"s": "Bangkok Post",
-"at": "2026-11-25T06:32:00Z",
-"sig": [
-"people"
-]
-},
-{
 "t": "Vietnam launches VTS submarine cable linking Thailand and Singapore",
 "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdnQtbzhBU0FqWFIxNjZrRlZmZVVvNF9MZkI2NGJna1Jqa3RmXzNXeXFuQzZtbzJmN2FJNkNTdHBBS1lBRjhMTzg1YlJEMnhrX3kwN0lFeTdncE5CX3BJSFh1dEMtRHFWRmpHQnRybkozUmFSYk0yOU9TdTNLckpMbEwtcTZ5X2w1SVNJb3UwYUhiS2NNdmJ6S2U2Vkhaang3ZVZoSjJ0VmxuN2d4V29tdEJvZ1E3M0VTRE1HamxONk9NSjVnQ08xSjZZR0M5Zw?oc=5",
 "s": "DTiNews",
@@ -1366,92 +1232,31 @@
 "sig": [
 "expand"
 ]
+},
+{
+"t": "[World Gym FY2026 Q3 Earnings Call] First Three Quarters EPS NT$5.63, Operating Profit Doubles; 40-50 New Locations Planned for 2027 in Largest Expansion in Company History",
+"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rdV9nYVBLT3NRMjNRNEczeDZIcFNXck9sNlBSNU82ZFBFTUFqZUE5WmtJTDVaSEtDQzlET2pMQ01NLWZ0X2pvQWo3bGFlQTZnSlZZZ2VBNHVJNXhZak9UckZn?oc=5",
+"s": "finance.biggo.com",
+"at": "2026-11-26T11:24:00Z",
+"sig": [
+"expand",
+"money"
+]
+},
+{
+"t": "Phoom Chirathivat Helped Expand Central Pattana Hotels",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yb1VLaG15TDdmZlJUX2l4bWRoR0RSaE5UR3FybFpHWVNLSE40VHVPZUs1aXJPdjc5V3BRUVp6SkwzRFJYbmR5c2VDR3dIV0JucW8tNHRPcHpjM0xSU3pRSXk1c1R3VzM1RzZ6dWFlWFo?oc=5",
+"s": "cwibc.co.id",
+"at": "2026-11-30T13:14:38Z",
+"sig": [
+"expand"
+]
 }
 ],
 "n": 0
 },
 "GB": {
 "brands": [
-{
-"b": "IBM",
-"sec": "Tech",
-"sig": [
-"sponsor"
-],
-"h": [
-{
-"t": "IBM Ends Visa Sponsorship For Most US Consulting Jobs; Indian Employees Face Relocation Deadline",
-"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX3NKZ0pndmI3S2UzN0ZYMFMzSlJlUF9nXzFfeWhBRFJ2ZmtuTFBLRkZia2xENTRyWVRlaFhNWjNkdjZ6NGtDejZ4cmxDNkRVTVdlVWdOdlRpLXhRcDQ4emF1SjltT1FiUlFvV2JPODFwMFhjYjNJbVNucUk0WVFzckxtRkJlcVlIemFKY21pbXRNMWM?oc=5",
-"s": "Vibes Of India",
-"at": "2026-11-27T15:09:30Z",
-"sig": [
-"sponsor"
-]
-},
-{
-"t": "IBM Ends US Visa Sponsorship For Most Consulting Roles: What It Means For Indian Tech Workers",
-"u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZUhTR2N6LWE0Y3MyREowdFNsVlNHNk9abWE3eVBVcmtDd19yZk5UdnVWZGJFeWlZUm1iMExabWtfZVd2ZUdTcnJHY2d5cWpDSXhPcEpid1pIOEwxTjQ5TUNvQWVZVUN3NVRSdFYxTkZ4cVRSTXMtU2hpaTVzODRKNWZDaWYtc2dMZ1gyMnI2aFNIVnp3X21XWENsREZkRjhyR3RTVlgzeGVmZUhjSENqVE10aXdWazFCMHh5ZXdzRnJKa05JVGZWNWFUbGpkNUMx0gHeAUFVX3lxTFBPMHNVbHpkY2FrVUEtZk9QR0N2anJFS19SWENUcFRQTldMY0NqSkJPTFh3M0R0bE1wanVSTUFGWTdZTEhlelc4aFBiRDRHX1lmTTFuQWhycF9wTzlSZUlqS2dITGpnTVZUMGFfQ2NxVlV3dzc3ZjdFd3dQUUJXTDl4TkhONlFJYTFXTU1COTU2Q1RuRnB2WVVEWmpsSktFRGJadWt5VjQ3aFQwWkRxTHNQUko1ZnVGd2tXSW1KVUZBM2d2eTFuU01TVjFxdkxwMUtWaHJ3UkRrc0QycHh2QQ?oc=5",
-"s": "Outlook India",
-"at": "2026-11-27T11:01:59Z",
-"sig": [
-"sponsor"
-]
-},
-{
-"t": "‘Client needs have evolved’: IBM discontinues H-1B sponsorship, sets US relocation deadline for employees",
-"u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNTWdCbmhlbGZXYWpLVTFLYzZYaDdYOERRbkRNUUdRbU1GLU1iVTlubTI1SXFhak5uT1BYdTVHeEFkUEM4d0ZnMklzXzBjLXZncS1KLVJXZ2trc3RiZFZmd05iRkIwTWlCSklqdmFELUY5RTV6VllaTktJT2FDX1JoWXpDTHJiS1lfU3BYMy02RVdIS3N3RWNfYXBJbmFNX3JBUDRQOXlrSmZoU1ZfZ1Zoa2RQTzNkY0ZjTVk3WFJ0bUdEOUxWV0FoSVhaZTVBdURGclJFdmIwSmoxLS1xYUVhTUh3WHVpb0dfVjlsRVZKakY5Q3ZaYnRqOTBhb0h2c1MwWTA2SW5TZ0RpX2pxVGc?oc=5",
-"s": "Moneycontrol.com",
-"at": "2026-11-26T16:44:50Z",
-"sig": [
-"sponsor"
-]
-}
-],
-"local": false,
-"more": 2,
-"cool": false,
-"score": 6.54
-},
-{
-"b": "Visa",
-"sec": "Payments & crypto",
-"sig": [
-"sponsor"
-],
-"h": [
-{
-"t": "IBM Ends Visa Sponsorship For Most US Consulting Jobs; Indian Employees Face Relocation Deadline",
-"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX3NKZ0pndmI3S2UzN0ZYMFMzSlJlUF9nXzFfeWhBRFJ2ZmtuTFBLRkZia2xENTRyWVRlaFhNWjNkdjZ6NGtDejZ4cmxDNkRVTVdlVWdOdlRpLXhRcDQ4emF1SjltT1FiUlFvV2JPODFwMFhjYjNJbVNucUk0WVFzckxtRkJlcVlIemFKY21pbXRNMWM?oc=5",
-"s": "Vibes Of India",
-"at": "2026-11-27T15:09:30Z",
-"sig": [
-"sponsor"
-]
-},
-{
-"t": "IBM Ends US Visa Sponsorship For Most Consulting Roles: What It Means For Indian Tech Workers",
-"u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZUhTR2N6LWE0Y3MyREowdFNsVlNHNk9abWE3eVBVcmtDd19yZk5UdnVWZGJFeWlZUm1iMExabWtfZVd2ZUdTcnJHY2d5cWpDSXhPcEpid1pIOEwxTjQ5TUNvQWVZVUN3NVRSdFYxTkZ4cVRSTXMtU2hpaTVzODRKNWZDaWYtc2dMZ1gyMnI2aFNIVnp3X21XWENsREZkRjhyR3RTVlgzeGVmZUhjSENqVE10aXdWazFCMHh5ZXdzRnJKa05JVGZWNWFUbGpkNUMx0gHeAUFVX3lxTFBPMHNVbHpkY2FrVUEtZk9QR0N2anJFS19SWENUcFRQTldMY0NqSkJPTFh3M0R0bE1wanVSTUFGWTdZTEhlelc4aFBiRDRHX1lmTTFuQWhycF9wTzlSZUlqS2dITGpnTVZUMGFfQ2NxVlV3dzc3ZjdFd3dQUUJXTDl4TkhONlFJYTFXTU1COTU2Q1RuRnB2WVVEWmpsSktFRGJadWt5VjQ3aFQwWkRxTHNQUko1ZnVGd2tXSW1KVUZBM2d2eTFuU01TVjFxdkxwMUtWaHJ3UkRrc0QycHh2QQ?oc=5",
-"s": "Outlook India",
-"at": "2026-11-27T11:01:59Z",
-"sig": [
-"sponsor"
-]
-},
-{
-"t": "IBM Visa Sponsorship Ends for Consulting Roles [2026]",
-"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkUyb3pKdDVEa28zeFMtTjlVdlJwUldZTE5kWHNGSUQ3TUFxM0I0UjlHMkpnQTBHS2xkcEFfeXFFQ0xjREZqNWlmb2NmNk1EeUtEN0dudFFVVWxsQlRoa1MweWlpaVFLVlY5a0NHQ2ZYNFI1ZjNvN21KR2ROU2ZpVW1SN0IxLXJCRFdBMDBlUjVkZV9wd2hv?oc=5",
-"s": "shattered.io",
-"at": "2026-11-25T11:29:30Z",
-"sig": [
-"sponsor"
-]
-}
-],
-"local": false,
-"more": 0,
-"cool": false,
-"score": 4.15
-},
 {
 "b": "Geely",
 "sec": "Cars & motoring",
@@ -1472,42 +1277,29 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 2.64
+"score": 2.32
 },
 {
-"b": "Barclays",
-"sec": "Banking & finance",
-"sig": [
-"money"
-],
-"h": [
-{
-"t": "Simmons & Simmons advises Barclays on Zegona’s UK listing move",
-"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdWdYWlhqOUR0T1IzNjlBdm14NGdhc1pMd2U4R3pZb1hwVTBmbkhSWUhDX19jazE1WXc5WEdSZUQ3b1NxMlZ1dHZHVWJpcFVfajFoNFFqM2Y0ckIxWkw0ZkNBYmJ0VXFUdmppNUFWbVJGMW43Qml3Sk04aWlsaUlMZlBRT0FRdWE2MkhmSkJhdlYxWTk1SjVTNTJoTlYyMi1LYnpsZF85ZlpDR2xG?oc=5",
-"s": "Simmons & Simmons",
-"at": "2026-11-26T00:21:43Z",
-"sig": [
-"money"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 1.13
-},
-{
-"b": "Amazon",
-"sec": "Fashion & retail",
+"b": "IBM",
+"sec": "Tech",
 "sig": [
 "sponsor"
 ],
 "h": [
 {
-"t": "Prince Harry’s Invictus Games Gets Major Amazon Sponsorship for 2027 Event",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYy1NT21ldTB2UFRXdjJ4VkR5dDh6c0M2RjFKX3c5VnNYV3J5c1Z4SThpQXlFY0lhYzJybkQ5UUVxYkNBbms1Y0RxbEhCSjN0dnY1dW16ZEVLa19GZV9NNVAzbEJUUzRsSk9MN3RoN2xfMkdOWFpYc0N2NlY2dzNyanBqeDBiQVhzNTRVcXIxZVk0dldY?oc=5",
-"s": "Yahoo Sports",
-"at": "2026-11-25T09:44:51Z",
+"t": "IBM Ends Visa Sponsorship For Most US Consulting Jobs; Indian Employees Face Relocation Deadline",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX3NKZ0pndmI3S2UzN0ZYMFMzSlJlUF9nXzFfeWhBRFJ2ZmtuTFBLRkZia2xENTRyWVRlaFhNWjNkdjZ6NGtDejZ4cmxDNkRVTVdlVWdOdlRpLXhRcDQ4emF1SjltT1FiUlFvV2JPODFwMFhjYjNJbVNucUk0WVFzckxtRkJlcVlIemFKY21pbXRNMWM?oc=5",
+"s": "Vibes Of India",
+"at": "2026-11-27T15:09:30Z",
+"sig": [
+"sponsor"
+]
+},
+{
+"t": "‘Client needs have evolved’: IBM discontinues H-1B sponsorship, sets US relocation deadline for employees",
+"u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNTWdCbmhlbGZXYWpLVTFLYzZYaDdYOERRbkRNUUdRbU1GLU1iVTlubTI1SXFhak5uT1BYdTVHeEFkUEM4d0ZnMklzXzBjLXZncS1KLVJXZ2trc3RiZFZmd05iRkIwTWlCSklqdmFELUY5RTV6VllaTktJT2FDX1JoWXpDTHJiS1lfU3BYMy02RVdIS3N3RWNfYXBJbmFNX3JBUDRQOXlrSmZoU1ZfZ1Zoa2RQTzNkY0ZjTVk3WFJ0bUdEOUxWV0FoSVhaZTVBdURGclJFdmIwSmoxLS1xYUVhTUh3WHVpb0dfVjlsRVZKakY5Q3ZaYnRqOTBhb0h2c1MwWTA2SW5TZ0RpX2pxVGc?oc=5",
+"s": "Moneycontrol.com",
+"at": "2026-11-26T16:44:50Z",
 "sig": [
 "sponsor"
 ]
@@ -1516,7 +1308,29 @@
 "local": false,
 "more": 0,
 "cool": false,
-"score": 0.95
+"score": 2.3
+},
+{
+"b": "Visa",
+"sec": "Payments & crypto",
+"sig": [
+"sponsor"
+],
+"h": [
+{
+"t": "IBM Ends Visa Sponsorship For Most US Consulting Jobs; Indian Employees Face Relocation Deadline",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX3NKZ0pndmI3S2UzN0ZYMFMzSlJlUF9nXzFfeWhBRFJ2ZmtuTFBLRkZia2xENTRyWVRlaFhNWjNkdjZ6NGtDejZ4cmxDNkRVTVdlVWdOdlRpLXhRcDQ4emF1SjltT1FiUlFvV2JPODFwMFhjYjNJbVNucUk0WVFzckxtRkJlcVlIemFKY21pbXRNMWM?oc=5",
+"s": "Vibes Of India",
+"at": "2026-11-27T15:09:30Z",
+"sig": [
+"sponsor"
+]
+}
+],
+"local": false,
+"more": 0,
+"cool": false,
+"score": 1.29
 }
 ],
 "other": [
@@ -1600,31 +1414,13 @@
 "sig": [
 "money"
 ]
-},
-{
-"t": "PAI-backed Compleat Food Group buys Freshpak from Sun European",
-"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWDlaX2pNSk1kd2pHbmVEYlFXVUwwbGZFQ3FMQzMtYkNNM2h3ZDNMQnctYTZHNjJZVm40cHhrelNmRzZ4c0Z5RVdrQzRaTC13WURTVVp6T2VMbzE3TlRaUVhGcEg3cjI0a0EtWG1IYlU2YVNPb19qcE1RWkVRYkNWci01X0U5Q3lLNDBFa0RwTDhUUDFKZEJmOHlta3J3RXFha0VvRmwwVWxydw?oc=5",
-"s": "PEI Private Equity",
-"at": "2026-11-25T14:43:24Z",
-"sig": [
-"money"
-]
 }
 ],
-"n": 5
+"n": 3
 },
 "TN": {
 "brands": [],
 "other": [
-{
-"t": "Tunisia launches tender to purchase 100 thsd tons of durum wheat",
-"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQXpWcG5LcVNxcDg0bnJ1Zmk0NERibU1kekV6cDNTa0M3UnBQZnFDZ2xJd3pKeGZINnlUa3NEUkUyUWNFNE85SXFLNU5ManpzTzBJS1E5X0NsNUxpNjdhX1lMR0pCaVlkandXUGlaeE1VZE9YOUh5UDdWWVowR3dLMTVkbXFHSG1tNFZPd2IzQnZRbjJzVTVjWk1qeUh3NzdfRkE?oc=5",
-"s": "УкрАгроКонсалт",
-"at": "2026-11-26T06:57:38Z",
-"sig": [
-"expand"
-]
-},
 {
 "t": "Tunisian Insurtech EYST Raises 6-figure Round To Accelerate Claims Payouts",
 "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE92bGd1ZGxqUUdZdXVsSmZYZXNSM1VFVlFWdFF4N0oxOURmNFRUVnV4bHZMalc0QXN0eVBpcVItdWpkbkNxM2lKLU9tN1dKUk9MOVNLTVZsUkEyNko4NF90Ulp5cV94RUNfN2ppd3lDMnlRZw?oc=5",
@@ -1635,28 +1431,10 @@
 ]
 },
 {
-"t": "Mohamed Louzir: French Investment in Tunisia hits TND 1 bilion annually, but business climate needs tax stability",
-"u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWlB0MDZrWW4yWTFpSlJjY0NOZGFzcG5McVA3bW5QZXpUNEVja1hnSnFDT1VyMkxVMFlZb2t2LXRtSGtLZmdZLTFVNVBQZmxYc1BpcUVJZV9aVksyc3lyZS1yOEc2QjhvZTV5d0YyMWdraDF0RXIyanNCS1IyWHVPX3I4MWxmMVBMdFVHVnlXN0ljc20ta0tmRHRfeWdJVlBUeWpaQUdxOGxhQy1Nd3MzcUJhbnFFZVlfYmU5SzFCd21nV1N1VlJPR3kxaXI4di1hcE9UaGdZOUxKUQ?oc=5",
-"s": "African Manager",
-"at": "2026-11-25T08:08:14Z",
-"sig": [
-"money"
-]
-},
-{
 "t": "CGA launches digital platform to simplify licensing for insurance intermediaries",
 "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdk5Oc1FtNGJUS19INlZlNjBTdEJQc245M25zZDdHWFJEMmVnWHV2ZUhoX19WTWJZWlZQWFE5X3B1QjR6REVfTlgtZkdYVlY0UkpWRk5vTXNxN3V0akhCOXV3NV95V09TNDNZdzJhR0w2VENuTDg2SHdITVZUME8xLWk4ZFBRZXFTdlpUN0prbnpkYzJlZFc2TXhSMkw1OHpPUWR5QTJ1X0hZUXc?oc=5",
 "s": "Atlas Magazine",
 "at": "2026-11-27T14:41:08Z",
-"sig": [
-"expand"
-]
-},
-{
-"t": "Cynoia launches Hannibal AI, a workplace AI assistant built in Africa",
-"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSDZPbWxxbG9Ya29oUks2OVBIaVl0ZXN4WTVfZERVWjZUM2NRUkNDaHVOUkZOYnFqTTFuZkhSNm0xSkVuVk96emtkWEhfM19tWUViRzFic0FYZjdTek9fWUVOOEdzVHA1TlZINWhFM0pOWjlLX0NRWE8xbHloSnFydzVFZlU1OWI1dEJVdUcwRGpkMmt6TGxhZS1B?oc=5",
-"s": "socialnetlink.org",
-"at": "2026-11-25T10:42:07Z",
 "sig": [
 "expand"
 ]
@@ -1730,7 +1508,7 @@
 "local": false,
 "more": 0,
 "cool": false,
-"score": 3.62
+"score": 3.29
 },
 {
 "b": "KTM",
@@ -1752,7 +1530,7 @@
 "local": false,
 "more": 0,
 "cool": false,
-"score": 1.59
+"score": 1.27
 },
 {
 "b": "CVC Capital",
@@ -1774,51 +1552,7 @@
 "local": false,
 "more": 0,
 "cool": false,
-"score": 1.13
-},
-{
-"b": "KKR",
-"sec": "Investors & funds",
-"sig": [
-"money"
-],
-"h": [
-{
-"t": "Cerha Hempel Advises KKR on Acquisition of Hoerbiger Safety Business",
-"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMFY4VjRrWFlkbkh5MU54Rlo2dVpkNmc3ZHF1cFYtSFM3UWdMdVViM0ZJQVloSEZvRHlpY1I3Vm80SUd5bUZ3QjFKeTZjRE96UWlhWEE5aFVac2dSQ2p2SkNDUUtsaGtXVGtOeG1NLWVfcU5NbWlUTjJvbWUyMWwyWVFyM20tWXBON1gzUWhBeWRTcnV1YzkxdTc1TnNNcy1iQkpaU1B5UlhtQUpzd2lGazJPV3NTZw?oc=5",
-"s": "CEE Legal Matters",
-"at": "2026-11-26T04:16:21Z",
-"sig": [
-"money"
-]
-}
-],
-"local": false,
-"more": 0,
-"cool": false,
-"score": 0.5
-},
-{
-"b": "Meta / Naver",
-"sec": "Tech",
-"sig": [
-"expand"
-],
-"h": [
-{
-"t": "OtterlyAI Launches Official ChatGPT Plugin for GEO, Adds Tracking for Bing AI Mode, DeepSeek, Meta Muse, Naver AI and Grok",
-"u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMUpIdG9KRWxFNld0ajA3R1pPMzVPRzlfNTFWSlhGVGYtYzIzTlFmMkItMUl5dkRwN1U5YWFUUHFxcjVIRXlGdFpIVkEtSFBQNFJfQVdVUHgzMFVtMWNxVE53TFBGUjJ5UmVxSV9ENFgyRGdma1dLOEtNQkpXQUxXQWxXSlBXM0p5N1BkNF9IejVnaG90cXVVTy13NTRRaGdGOWxzLVpEMWUway11dVJ0QnAyWFlEZlRpY1VwVy1tdmM4UF9Fc1ZNNERaVEZkem1pVjJ3WWtkR0FWMTV2Y0Q3NWQ4SGs1UjJEVGpHdHBrMEEwMVNEZzRfc2tCZnllQ3plZlNJOGF3eWc?oc=5",
-"s": "markets.businessinsider.com",
-"at": "2026-11-25T14:06:35Z",
-"sig": [
-"expand"
-]
-}
-],
-"local": false,
-"more": 0,
-"cool": false,
-"score": 0.5
+"score": 0.81
 }
 ],
 "other": [
@@ -1914,7 +1648,7 @@
 ]
 }
 ],
-"n": 5
+"n": 3
 },
 "CH": {
 "brands": [
@@ -1933,63 +1667,12 @@
 "sig": [
 "expand"
 ]
-},
-{
-"t": "Bank of America Celebrates 75 Years in Switzerland Following Strategic Expansion",
-"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNczJkeEEybEwyTTR6Mk1NWURRRU15VHJoRTVteGl6dFR1YTJuc1RoSnV1c3Z3TkZUTTJxVk14MzBrSy1zYTdYalV5UVRvWnpUaVNzTlRsYzhGUVM0cDZpUXV1b2NoVm5OekFNdkNaVWhzNXFOcmJxcFc2OHQtQm1Sc0J5aGtEcUp4N2RsQzdGejNUUl9hSmZlNA?oc=5",
-"s": "FF News",
-"at": "2026-11-25T09:51:14Z",
-"sig": [
-"expand"
-]
-},
-{
-"t": "Bank of America Marks 75 Years in Switzerland Following Significant Expansion",
-"u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNl9Ha2tQWUZOcmphNkdMdFVBMGU4N0VvTTExcjg5bWxmUXdRcTV2eDcwS1k3REkyWWRJdmtQX19kX05TbXI3RXdmLVJMUkxTcmlVMU9BYnpGWmtqbmw4UlBxclRkOTJPa3lqVWViX0JMR0RiZEUza0RaRk1QeUlkcWJyUzRmS1RYdngzdnZBWVlXYUZVVWcwamEyby1tNzgxT2Y0VFo3UnQzM0F6SkpNWlhSdDNXZUZoNTk1anRkU3JGYURkU3U2TGY5S1p6WEltdXZfcA?oc=5",
-"s": "TradingView",
-"at": "2026-11-25T08:00:00Z",
-"sig": [
-"expand"
-]
 }
 ],
 "local": true,
 "more": 0,
 "cool": false,
-"score": 4.7
-},
-{
-"b": "Anthropic",
-"sec": "Tech",
-"sig": [
-"expand",
-"money"
-],
-"h": [
-{
-"t": "US AI giant Anthropic expands Zurich footprint after IPO",
-"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcVpYSXc2RjFPQ1dzMVRqNDc5SVZVbVhwQ2VLZndJTWhNb3dOTGNrMF9tY2wybHNOdEdVY3dJT2lkNzdOeDk0NVM3Mmp1MXNLWnJLWjZUY1RBM05SQU1iMDM1WVBCLUhlbi1vcVhjaXRKTVFydG1jYW1nS3Y2NDA5WEFScUVrd1NrS1lRc3FPVHNNQkFkWG5lUUVHTnFlNkUxWFQ5cElaYUMzYzIwWU11NDZRaFMxd2xxUlpucVVzT2Y4QQ?oc=5",
-"s": "SWI swissinfo.ch",
-"at": "2026-11-25T14:30:32Z",
-"sig": [
-"expand",
-"money"
-]
-},
-{
-"t": "Anthropic Expands in Zurich to Tap City’s AI Talent Pool",
-"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNnVCdzZXRGhuLUY1OC1PRUx1RmtCaEhkUW5tZEZNZjlPZzlBZmJyQU9oZWVjaUhEaDluOG9yNFBKemlGQlVpTEU5X2JUbGotekRVS19yT09mZjhSOHVqcEx3MHpHRHZfYUZoTy1MS0JzVGczZjU5OWlnWUtITjhMaHFDVVNRRmMwWEVBcUN0ZUllVHd0d3FaUGlFQzZ3S2lyeHVvMndzZlphRm43N01jZmZHYUE?oc=5",
-"s": "Bloomberg.com",
-"at": "2026-11-25T12:25:44Z",
-"sig": [
-"expand"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 4.49
+"score": 1.51
 },
 {
 "b": "Microsoft",
@@ -2011,7 +1694,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 1.79
+"score": 1.46
 },
 {
 "b": "Swisscom",
@@ -2033,51 +1716,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 1.59
-},
-{
-"b": "Nestlé",
-"sec": "Food & drink",
-"sig": [
-"expand"
-],
-"h": [
-{
-"t": "Nestlé Opens Deep Tech Center in Switzerland",
-"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjllZjExNUlhX04zZlJoaTcwdE9tZDJUSEZiTlFQNzZfUDJ2eERXWUx1NzhfZHgyNnd2UFFQVm5KdWNIX01tanloZ3ZTdTQ3QzhlUnpDeGppSlJYTGUwcmVGUkYzMTNqVU9nRFI2SV9OZEJlQ3Rqbl91WTN6QUhQYnV3VGtTUGVhTHA5QnZ3?oc=5",
-"s": "Wisevoter",
-"at": "2026-11-25T16:03:07Z",
-"sig": [
-"expand"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 1.53
-},
-{
-"b": "ABN Amro",
-"sec": "Banking & finance",
-"sig": [
-"sponsor"
-],
-"h": [
-{
-"t": "ABN AMRO Returns as Ajax Main Sponsor in Landmark Five-Year Partnership",
-"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GOTl5dVZrQ2h2RnFST1RKRmxoMWJXQ1luMEl0d0diX2trOEtPTXRRTXF3NFNudVU0R25FVlE4bl9MVFhxMnBaN2ZwZWRBdmVsNHB3cEdOdW5WSVozaUxSS0hudE4tYzhxZmNiaDJhVTI?oc=5",
-"s": "FF News",
-"at": "2026-11-25T10:51:15Z",
-"sig": [
-"sponsor"
-]
-}
-],
-"local": false,
-"more": 0,
-"cool": false,
-"score": 0.96
+"score": 1.27
 },
 {
 "b": "Coca-Cola",
@@ -2100,31 +1739,73 @@
 "more": 0,
 "cool": false,
 "score": 0.5
-},
-{
-"b": "UBS",
-"sec": "Banking & finance",
-"sig": [
-"money"
-],
-"h": [
-{
-"t": "UBS Group AG Acquires 5.17% Stake in Mining Giant Sibanye-Stillwater",
-"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVkxvSlhMaFkySjJBQ0c5bVdfMkxrSS1DejFmSDQwRXFiRFRta3FzT3FPQkxOOFozOVRNQ3R6SWJQZXJfc0tGXzdVUTBPU1pSdnlnbmlsOTZuVkFEVUNsb01iTWZsVmYtRmFIZHVPS0JHaXZwM0FBTGtoeG1uU3JsSlpRaGZVX2R4Z3pJUmV2OVpTM1AzU1FkWjlfV1VGQ2I1?oc=5",
-"s": "FF News",
-"at": "2026-11-25T13:11:17Z",
-"sig": [
-"money"
-]
-}
-],
-"local": false,
-"more": 0,
-"cool": false,
-"score": 0.5
 }
 ],
 "other": [
+{
+"t": "Sports Illustrated Tickets Expands Patriots Partnership Into Germany, Austria, Switzerland",
+"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWU1PVElnUEdxOERkeEZWVFlveHVDZExwc0hweV95UGlkNVBuajJZR0doSzZ5aDJhLWV5TDloR2U5MVgzUmFvRjE3b2pxRlZnUUZ0MDVxQUVzUm04eE5PSDZMakZucW5ha2F4MHp2NWV0dnFPNEF6ZHo5SkMtbHR0ejk0eFZOSUlDUGU5UUpUUWxYQUh3TFk1d05veFRXN3pVczdXR2dwLTVwTlZYT1JvMVh2UGRYaE50ajY2SUVkS2liZw?oc=5",
+"s": "TicketNews",
+"at": "2026-12-01T21:46:48Z",
+"sig": [
+"sponsor",
+"expand"
+]
+},
+{
+"t": "Calabrese Consulting to Participate as Diamond Sponsor of the Europe SPAC Summit 2026 in Zurich",
+"u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbnk2ZDBEWTFsV0M2Ym85Rm11QTFYc1F5LUFpWi1rU0huT0VTLUlrR29KaDNsOFFqNWM1ZVF1NzJzOHdWN2plSWNHX21QWHljWVBiM2V2aG5BWEgxZnlNZ3J3YUdJSGZUTWxpbWZsQ3JNY1JfZkxYWnV6UndLZWRfclNCeFFzbERoX0Y5OWcwNUphZXo1T0owT1BZdnIycXZlNUc3SWJoNC05X0RkU2pwZk03UzZPYUVKcVdESFczck9DaUc3Vm9mUndCODZFZUwwNFZfNDNQMjl3dmE0dnZNLXEtVXpqbTRNS0cw?oc=5",
+"s": "StreetInsider",
+"at": "2026-12-01T20:33:14Z",
+"sig": [
+"sponsor"
+]
+},
+{
+"t": "Kiabi Expands to Nearly 40 Markets After Entering Switzerland, Argentina and North Macedonia",
+"u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPc05qUWZtblpReFg1RzE3NHJscDJuLUU3OUhxTUdWY1B5aTJTSkk2WTF2c3QtX1ZJYVFSN2gtQVYzWjNDTkNncnZoMHFMRnIxRnlDUXNDR1VHQlg0LXoxdDhuMkpETnBkZVZWa1MxODJ0UDc3X3lqd0d5MWxEdlh2WU15SUs0b1JvQXFwNVVsYUhSaExxXzZDdXdSRXUwRzBzMTZkVmpfTHlTTEpnVHpHRnprU002d3JaOWdpUTNXbHdTSzRsZjFOMmJZU0VNbHY3ZVRKWWJyd0p2ZzFmczRlNlA0QWNjaTlS?oc=5",
+"s": "Modaes",
+"at": "2026-12-02T13:20:52Z",
+"sig": [
+"expand"
+]
+},
+{
+"t": "Emmi launches Swiss yogurt pots containing nearly 30% recycled plastic",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaEROTmhOSS1KdDVwSmRUYzhVckd5WVlaZGtENlJ4c2R5eE5JNml5TGVRZDZOLW1PbUp6bnF6YVQySC1lS0U3MWhNTEN0RV9lZERDSmhqWFEwb3VUQjZGZjdFYlN3THFHcmpwcHJ4M3hDX09WQkFzV255akVic21QX3ZPblBDYkRzZDhNT045c2tLVGIxSVN0SFJlQm05RDg?oc=5",
+"s": "FoodBev Media",
+"at": "2026-12-02T12:33:46Z",
+"sig": [
+"expand"
+]
+},
+{
+"t": "From Switzerland To Bengaluru! 64-Year-Old Läderach Opens Its First Store At UB City",
+"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWkVxN011S2JfMkJsX3NpZEE3ZGlRRDhpNmRYdTl0M1ZfbDNOVTM4N1BsRWpiTGtZOGNvZEVEazRhVktzZzd1ek9fNjNUSTJKWHhoVVpRY3FjZElXM2l1a21NS1BfQmdsSVBfNmxxcUh0NlFocVhyenR0UVhsM0RCUnktUXhxVVZSSVk2RnVIaThFRW1CeHJpMzVpY2w5ZkpFS2gyS2dlVXhkc1A0SmxveVFFeExWQdIBuwFBVV95cUxNSF9pQmpkbGUzTjhXdEpuMU5lckRQS3V6azQ2SW5oTnhCa1FSRmI5UE9wOG5aelg4YUljdkpWdXNrT0VQdW5oTmcyQWphX19BOTVYM3dQcjNkc056MkdQZWVUMXhKaFh3TmtCVWtDUVNUMnNfVGhaamZORDRKUnNIY0FYZEFCUDhWLUU2eTlVZ1lGQXlla05YSFh1NlZHWENZUkRKbVNTSEVFMFduLU5ERVVZRkdfbEtDQXVJ?oc=5",
+"s": "Curly Tales",
+"at": "2026-12-02T12:24:18Z",
+"sig": [
+"expand"
+]
+},
+{
+"t": "Zydus Life Sciences Enters Swiss Pharmaceutical Market with US$ 0.22 Billion Deal",
+"u": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNTFdQVnVQYzRmMXNQZTJZbEc0MXZmWWN4aERETnBrZFJDUkNsNV8ta1ZSVXJqelEtNlF6N29VVVpZUDc1dERjelNCZjJtcHFWSU0xOTZtb3FwR0ZOb3ptZlkxdU1ZbDFXbkVXT1NmN2VieW5KZGRtWEE2eDdVRFo3RVU1RjFSRTZGYUoyMWt6ZW1uekRIN0t0c0ViWGVmc0w2RWZtYm01N1pYdUNpbHlkcFVVRW1QUC1xNFJ3cTcxaWI5U09YdE9vSEVtSXlEc0NRZlplcWIxem9ZRUtMM3BjOTZCODkzaTdMZHprUk9FdG9GNmVfVnZTYmtXdXhzSjJQT1NZWnpuNzktZXlweTd6TW1xNXEtVkgwNkc0?oc=5",
+"s": "Spherical Insights",
+"at": "2026-12-02T10:10:31Z",
+"sig": [
+"expand"
+]
+},
+{
+"t": "Emmi launches yogurt packaging innovation in Switzerland",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT3E4akdGVGhSYndXS0hibEM4akFvUE9aUGx1M2JEbHg4b2x5UUc1SUNIeUhoYkV3RjNMWjIxbHFyV0dxalhxLU1haEppU1g1R3hhUXVyTVVhZElid00yVDludmNMWWRjZHpHYXRGU2VJVzRlT09acmpkNDhsNzZodm5DSzZaZGZqdG42dE15R19iVnJyQjJMcXVyVWE3azA?oc=5",
+"s": "Dairy Foods Magazine",
+"at": "2026-12-01T15:03:50Z",
+"sig": [
+"expand"
+]
+},
 {
 "t": "Switzerland launches its first spot Bitcoin ETF, BBIT, on SIX Exchange for retail investors.",
 "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXV3MkRpb281RFJMSjZ6aWltN09iek1MUXhNU1p5RkdxMm1ZNDh6RDUwb3lSV1VFYWh5TUl2MXBEYWlPSV9ReGxkT0JqR3BHM2RaZU03NDU0dEpfV0pncnVxb0VZTnNEZ190UWZVb1FNZDZiWVFTV1RBbVRGMEZCWnVPZHRTQzkzbFl4X2VHd0dDMTlFdHJXdWw5b0ZMUmkwSkRIcmtKbw?oc=5",
@@ -2136,90 +1817,25 @@
 ]
 },
 {
-"t": "Football Sponsorship in Switzerland: Why Betting and Online Casinos Are Different",
-"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOHlHRmVVVjRzSG95OFBrME02U2RqcUlvUzNvMHRwVThqNXQyYjdMUzd2TnMxX0pRcHpqYnd6X3Uzalg3SHE4NUFGc0JramJYTk9yZnNYTnZKcGRVNWEtS3EzRGxKNW12WTYtNVN6RllyYmtwcTh0dlo4bkc5dk12YmNWRlFPZ1RHM1E5WkEtcnp0Q19DN2dvSXM0UWdURVVyWkhuTW11SWYxOHIxOGFlc1RubTM1cHFq?oc=5",
-"s": "BeSoccer Livescore",
-"at": "2026-11-25T12:16:20Z",
-"sig": [
-"sponsor"
-]
-},
-{
-"t": "Changan Subsidiary Avatr Expands into Switzerland",
-"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdDNvbXRvOE03UTdKR0ZSRWlzWnBfcUlzcHpaOGdkSng3SHBsOEgyOHVkdWd0Ql9wMVBLdjk1SzdBbWVQcDk1ZW5mSXRXZjdwem5LZVJtNDNkMTFHcmxvUjR4dVI4MUtfanloeFBkMVJiUnpLaWhYWHk4NnVScEZrODE4dlF1QTFMWnJMTzBWU0w?oc=5",
-"s": "electrive.com",
-"at": "2026-11-26T19:00:00Z",
+"t": "Zydus agrees $227m Swiss deal as Indian pharma expands overseas",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNGZtdzYzZmZjZGxfOW1oZVFJLWdQb0ZlOWdBVEZRQ1VpTHhCREluaEE0RFY5WnhRdy1vMEZNRVlOc1NGQ3V4QTJ5OVdVSjQ1Y3J0YXZXMkdNeTVETVk2UG9aVlhVTHVRRWhhQnAyT3FmQURHV1lTVkV1anVwbUFVdUw5MjRDc1ZjREt2eE96R3Zjc1RGa1dYRjBTOXhuNHNZQ28tWTAwSQ?oc=5",
+"s": "EMJ",
+"at": "2026-11-30T14:02:48Z",
 "sig": [
 "expand"
 ]
 },
 {
-"t": "Beesou Aperitif enters Switzerland",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tSndWVVZvNFI5QW54a1pjUlhvRTBEenJ4ZmszNjZycXUtcFhwQTFiS0lYZzVOTzdHZDY4OVFIdzNEV1dfX2l5QktJUUdzQlNDTXctbGFnTm9HUGtxNGRNNE5VX1FkaWt2?oc=5",
-"s": "Drinks International",
-"at": "2026-11-26T18:55:12Z",
-"sig": [
-"expand"
-]
-},
-{
-"t": "Switzerland’s first spot Bitcoin ETF debuts with 350 BTC in assets and a 0.19% annual fee",
-"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5XbHdHWHl5aTItRmNEc0tKaFRsRkNRUjAxdXoyVm9IZ2RKbGFGWXVGcFpLNUJETjNTRWJuWUtKSklGWnZ4NGhxeTdYcVlDdk91TGR2YWhuVTVUZnlaX3NfRHptS093VU5Xa3MyeUtHS1g1UUd3VU1qbGhBYw?oc=5",
-"s": "Crypto News",
-"at": "2026-11-26T11:09:59Z",
-"sig": [
-"expand"
-]
-},
-{
-"t": "Bitcoin Suisse Cuts Up to 60 Swiss Jobs in Global Expansion Push",
-"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTFpGLVFrNy04ckFQbTBfVVNnYThrMENmNFAyV0FOM0dOYVRYa2lIaWtCMDZjdkplN1dWOE4xOTVvMGFwNVBCcnFpMzlpd3FMcEVJd2lCTW55SDdGNGxzekZYQ21jcElKbDZPZzlBNXgxN0NNX2EwcTZjd0FHU0tzMEVPS3VUeVo0dXcwWWxIT3NQOTJjS0VwcThtczlHT3pZQmNiZnY5QkVsSm9zNVVtcQ?oc=5",
-"s": "CoinMarketCap",
-"at": "2026-11-26T01:04:40Z",
-"sig": [
-"expand",
-"cool"
-]
-},
-{
-"t": "Zurich-based nextesy raises €9.48 million to put business administration on autopilot with AI agents",
-"u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUlNkS1I2ZDhxc3RVWlA2YmotNDA1elVEVmdZYUoyQzRXZjlES3RMQlFwbjdXLWtyTzd5QlVZaVNZWEVtUDJPWmQwQ1FWLXl5Y1FmZzBxYkRvbzJ5dlhvVDQ5NElVYWs4WG5QRzRyajdvSEFleGV5VkdFb2E1aWJzYjhHZDZGSkJWNGR1cnRfdko3R3hPT0x5UjlNT0FvZVJ5SURzalREY1AyeXM3Q2lGd0JBUWpQOUc2dTUtUXYzRWVtX0ZEYTlFS2puWTR4SV9SbU9J?oc=5",
-"s": "EU-Startups",
-"at": "2026-11-27T12:37:07Z",
-"sig": [
-"money",
-"cool"
-]
-},
-{
-"t": "Swiss Bcomp secures $21.9 mn EIB funding for Romania composites plant",
-"u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVUdqazBTVHZIMHRRMmVMU2c5MXRGMmM5alh0ODBTT0M4YWVJVkc3MXktMTl3VFY2YkxPeXRCeldEV2dUUXdMWjFueG05N2s4Q2tubjB3V0FERV9Pbm1GZmlTaDcwZHN3RVR5YnF6cEJ4eU5KTk01blB3OHRzTEdkdGxDenZvT0dLRTY2RThreUN0cTlSNGdteDFZaEpGQTBGTFo5bmk0VVZFaU9mNkxVS3BnYVVsYVY3cGdwYWV0WEVfWF93aXRab2piVWctNHllWTFFUXFGSW9ZQld5dDI2WE1sSnNnNzVEMi13eTlVTDdfTEhTcjhqZDlFb21aTGM?oc=5",
-"s": "Fibre2Fashion",
-"at": "2026-11-26T09:02:33Z",
+"t": "Ashland agrees to $4.7B acquisition with Swiss chemical company",
+"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pT2lDX3pzX2ZoRTJHdDIyRXpIdHNvT29qYVVZTHNjeEprZ2RSMkVWNDhoN2FzOGU1ZlV6aXBfdmpOS3hYTm5FWDBMenZXRXAycng3M0l3dFRFTDBvMHI5VEtGZGR3QW95UzZHdUgwamFrVmEzbmFB?oc=5",
+"s": "Delaware Business Times",
+"at": "2026-11-30T22:15:50Z",
 "sig": [
 "money"
-]
-},
-{
-"t": "Swiss start-up coprod raises $6m to speed up robot hardware builds",
-"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3Vmk5algtQU5HS1BkbVpGZ25heExEUmFhemtPRzFoZzU3TE1qTzRwREhNWVNXbUpOOUExcDIwTTJOTVVKbUxBTFV6YldmUzYxWENkdjF5SDlCVGZiTHRBWWREa1VFYllWMkZmbWpnUTQ?oc=5",
-"s": "Business Matters",
-"at": "2026-11-25T11:22:06Z",
-"sig": [
-"money"
-]
-},
-{
-"t": "New trade manager sought as Wexas launches luxury brand to the trade",
-"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2pMT18tQzVMWkRWTG05TlByZXdhaDBzdTBIdDEtX1gxYUVFRjBnS3cyRVZTOVkyQm1ZdTE0LW12bTFnbmtMWlRXV1JfajladjNTdGU2U3NheEo0cXFNOWFhX09DSWZib1Q3Q3EwNWJIRk96R1AtMUVYZnF5cXpQbmhWVFdkcUtPOVozZGxjQVlHS2FtR19SRFdDdTZYNGxfbWc?oc=5",
-"s": "Travel Weekly - Home",
-"at": "2026-11-27T08:20:00Z",
-"sig": [
-"expand"
 ]
 }
 ],
-"n": 8
+"n": 4
 },
 "US": {
 "brands": [
@@ -2232,6 +1848,24 @@
 ],
 "h": [
 {
+"t": "IBM ends US visa sponsorship for most consulting roles",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Jcm9WcmlKUW1mTjhGeWlydk1rcW9nYWxXempHQUdTT05LWE1ha0szclVuRzBfUHhfYi1KbWFlZjFZZHR4d0Y2Q1Z0X0UtcnJnM1NwM1NZYlpQbmFvZjFWYWFiUGxxcFdDdFd3bHlodWpqcEF0UUpwYnJwRW15dw?oc=5",
+"s": "Wocult",
+"at": "2026-12-02T07:39:12Z",
+"sig": [
+"sponsor"
+]
+},
+{
+"t": "IBM Visa Sponsorship Change Puts Indian Employees in a Difficult Spot",
+"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUzVBLTlpamcyc2l6eHJSLW9ZaWhNem01eDRTYkRUV0V1UWhlRlB4TjVjZlBhcFJjZ2lLc241d3UxUGtGYktZRHBVZlBXbDNtaDlMSDhfSnNJbEpQS2xNT2lfZFVFOHJjSFpDZnRXN0FFNmhaVHhSSmtLMmhWdFhzQjBha3RaVUk5V0FCWXB30gGTAUFVX3lxTE40TjdjRlQxR3Ayc2JXNXhNUXB0T0hjeVlFZFdVcUJaOHUxX3hfVFZEQmpZSHo5RHZya1gwUktWNnpKS2JHNFFnQmduNXI5SWlDd3dPaU9vSXV2UTFBNWJQT0VVanoxbTFhaUVWdm9WSFpkNzB2aUVsakNONkdVU25qU216NWc2UDJsNk9LdkY1MnFTOA?oc=5",
+"s": "Tupaki English",
+"at": "2026-11-30T04:22:52Z",
+"sig": [
+"sponsor"
+]
+},
+{
 "t": "IBM Cuts H-1B Sponsorship, Raising Questions About Whether American Jobs Will Stay In America",
 "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOV0tlcHFlNWtSenREcWUxUFVrNGxqekpwZUwzdUNvZTJpTk1IYVM5VU1WME9uUWZDTko2MEJBMTRZSWRTZnAyWldNVllNa3NaLXhLMWY2MVBJWDFYYnNWdHNXWnl6ZHgtRzNyS3AzRDkwSElZMDBrWGVGeWRLNmxmbGUzelJldDFOVU1MU29kTVN4aUVfV3VhNk5acVpudXgzY01wTnlwVFVEWmNmVjRURGhlRlFSbmlGcnNDMmVLUGJVUE03YmRDZEVZRmtIaDBDSEE?oc=5",
 "s": "Dallas Express",
@@ -2240,30 +1874,12 @@
 "sponsor",
 "cool"
 ]
-},
-{
-"t": "IBM ends U.S. visa, green card sponsorship for most roles in consulting unit",
-"u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQU2tGSWE0YlNrdWkxay1FN3lFOE5acHduVnR1THVUUkw5QTZfTnZzNnVqSFBoaEJ2S3E2MHRtYVR5ZHVYc3puQnFZb0ZuMjZDSE45cEh2WU51Y0tvU3pXdG5DOVdUb29GYlUxMEhnYkZHYWx5eXk3OVZjZTdHZjJtVGZmbnBRYml4c09ISWQyVENnd2s5QzJrbjZPaVF2U29XUWtmbEN6dGRMdkE3MUNCbEVmN3lKUFFDOXhVNk82Q2lKWUJWb2ctbnMwQzlnWlJiaUNZeHE4SE5DTGZwUGpaeXpZZm_SAesBQVVfeXFMTVlZUVhxVXZmcF9zeFFGcmJaWHc5VDFJWlVMOWk1ZWhCWTRlWnE5UDQtdVRLb21TWVo0TGZ3LU1CajBDWXVWR1B0OWdRSDJMOHFuSVBWTHBodndNX2U3SUFWUE9LRUNMSFJCeUphZUMxaGNyVk5YZ3dxcTJ5d2pzcE1DUVFycDQydWF5cHdubl95T2lMejlZd2stMnI2YnQ4S0tNd3BsOTZfTktMZWJpYnZPYnpTYWMyTW9vUE9sS1F3S1Q0UlI0UU05amJlWTc2OGpnZVZ4WXgtcDBGckJaN1EwZHJIMzY5SHYybw?oc=5",
-"s": "The Hindu",
-"at": "2026-11-27T10:00:00Z",
-"sig": [
-"sponsor"
-]
-},
-{
-"t": "Breaking News: Prominent American Tech Company IBM Discontinues H-1B Visa Sponsorship",
-"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa21Jd0tOMmFPR3ViZXY5NTlTb3JLbU9KZlJ2YWNXVWpVRTBzZFFkVlNxeThnLWNXdWktVnJjQlJtaGZOSjk1QXFvakQ5NWU3MVJCWnRMN0hKV1ZDYnlicGlBZ2llSVhtNTFZS1cyT2h2QnVLY2pTa1RUSWV0YmNJVTlBZzN6UGNRQUl0ajNnNzRCNTM3dmFNLWdwMEwzNFRFREtBOUJuLS1zb0RZSFNQR1dNXzY0QdIBuwFBVV95cUxOWUtIVXZBWFhHZnRKcHpxbnl3YlBBY29VRWZ5UlRjY3kxYU5xWkptMEtzLTVvX3Z2U01rX2xPVXIxZkI4YlpuVGNXUE5Ia1dyelI1TXJJcFV0dmFCVWJ4azRjQldRdk91NXBaOURBbEpXaUw2YWhReFVqTllrLXB5elFpQkVDLUhGZDktaGZJOERMcG5nckxCRDc3NFBWaGNWeHlKc0VOUncyRGRPdXdaeEh2RHY3c3pDMkZJ?oc=5",
-"s": "Lokshahi English News",
-"at": "2026-11-27T07:00:27Z",
-"sig": [
-"sponsor"
-]
 }
 ],
 "local": true,
-"more": 5,
+"more": 10,
 "cool": false,
-"score": 17.47
+"score": 23.02
 },
 {
 "b": "Visa",
@@ -2272,6 +1888,24 @@
 "sponsor"
 ],
 "h": [
+{
+"t": "Visa Extends U.S. Ski & Snowboard Sponsorship Through 2031",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObHh5V3FkVEp3a2JyN0ZZVmg1UjVXOGJDaENlSF81QldqTnpyMWl5VDdlQ3JMNDRiQUtBbGFsX3JNM2NCS3VIallqczRFc01aR3pfeFlZV29uVk1WNjliOHZlWkotTDJOZy1kNDF4WFRoQlVkVnU2aEY0YTltZlRSMGZLejVRSl9xdTJvV2kzN1kzdw?oc=5",
+"s": "Wisevoter",
+"at": "2026-12-02T03:20:39Z",
+"sig": [
+"sponsor"
+]
+},
+{
+"t": "IBM Visa Sponsorship Change Puts Indian Employees in a Difficult Spot",
+"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUzVBLTlpamcyc2l6eHJSLW9ZaWhNem01eDRTYkRUV0V1UWhlRlB4TjVjZlBhcFJjZ2lLc241d3UxUGtGYktZRHBVZlBXbDNtaDlMSDhfSnNJbEpQS2xNT2lfZFVFOHJjSFpDZnRXN0FFNmhaVHhSSmtLMmhWdFhzQjBha3RaVUk5V0FCWXB30gGTAUFVX3lxTE40TjdjRlQxR3Ayc2JXNXhNUXB0T0hjeVlFZFdVcUJaOHUxX3hfVFZEQmpZSHo5RHZya1gwUktWNnpKS2JHNFFnQmduNXI5SWlDd3dPaU9vSXV2UTFBNWJQT0VVanoxbTFhaUVWdm9WSFpkNzB2aUVsakNONkdVU25qU216NWc2UDJsNk9LdkY1MnFTOA?oc=5",
+"s": "Tupaki English",
+"at": "2026-11-30T04:22:52Z",
+"sig": [
+"sponsor"
+]
+},
 {
 "t": "Breaking News: Prominent American Tech Company IBM Discontinues H-1B Visa Sponsorship",
 "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa21Jd0tOMmFPR3ViZXY5NTlTb3JLbU9KZlJ2YWNXVWpVRTBzZFFkVlNxeThnLWNXdWktVnJjQlJtaGZOSjk1QXFvakQ5NWU3MVJCWnRMN0hKV1ZDYnlicGlBZ2llSVhtNTFZS1cyT2h2QnVLY2pTa1RUSWV0YmNJVTlBZzN6UGNRQUl0ajNnNzRCNTM3dmFNLWdwMEwzNFRFREtBOUJuLS1zb0RZSFNQR1dNXzY0QdIBuwFBVV95cUxOWUtIVXZBWFhHZnRKcHpxbnl3YlBBY29VRWZ5UlRjY3kxYU5xWkptMEtzLTVvX3Z2U01rX2xPVXIxZkI4YlpuVGNXUE5Ia1dyelI1TXJJcFV0dmFCVWJ4azRjQldRdk91NXBaOURBbEpXaUw2YWhReFVqTllrLXB5elFpQkVDLUhGZDktaGZJOERMcG5nckxCRDc3NFBWaGNWeHlKc0VOUncyRGRPdXdaeEh2RHY3c3pDMkZJ?oc=5",
@@ -2285,7 +1919,29 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 3.01
+"score": 8.89
+},
+{
+"b": "Shell",
+"sec": "Energy & industry",
+"sig": [
+"money"
+],
+"h": [
+{
+"t": "Shell completes acquisition of Tri Star Energy, more than doubling US company-owned convenience retail sites",
+"u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVTg4RFRvREItdHl4cWZtTHkwY0hENUplenN1TXowUy1WdXRidmdSSlFocjgzLU90QWpmcVhZUmxDcFkwYWprLXFQa0xndGMtSUtacFFBM0lVXzBDMU9Fdk15VXkzdlM1NjJ4bG5td3poc3ZyWnJockRremFXQ1hLRlZlRHBOV1BySlMxRVc5d09kMW1GR2NnWkIwcEtHTEJHR2p6ekE4YTVxcFREb3FneENZQjg0R0JpS1RzVll6QUhzUklwdmFwYU5xVnpQVDRLdHM5bnQxdEY4YjljbXVaUVpFblUyWWs5ZUk3RnQwTV9fZlM5U2c?oc=5",
+"s": "PR Newswire",
+"at": "2026-12-01T21:00:00Z",
+"sig": [
+"money"
+]
+}
+],
+"local": false,
+"more": 0,
+"cool": false,
+"score": 1.06
 },
 {
 "b": "Ferrari / HP",
@@ -2307,81 +1963,134 @@
 "local": false,
 "more": 0,
 "cool": false,
-"score": 1.31
+"score": 0.99
 }
 ],
 "other": [
 {
-"t": "BlackJet Marketing Joins GNEX 2027 as Bronze Sponsor, Bringing Expertise in Data-Driven Customer Acquisition",
-"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ1NWTUFEeU1vMXVyOUtqSGNpS3FGWjRHN1Q0Vi1FZDk2WkNVZUo2SjYzdnNPR1N5T18welI1VlM1Zlk5cDk5cFN1Z1pMd1pLMndjakxjTUREaE8xTFY0SEVYNzBFQXJXSXJ3TWFkN3hJZElYenJ0MmJWM0FkZkhtWDNGc0lPMWhFbjZPUmxJTmYtdU5UZmtiRTI0X3NBZw?oc=5",
-"s": "openPR.com",
-"at": "2026-11-25T21:40:02Z",
+"t": "TDK expands Formula E partnership with 2027 Austin E-Prix title sponsorship",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd1hmVkt6S1l0MklJcHpSSXRJVUJQVVR2TmpOR1Q1U3RoLTFSd0tVMmRhU2FidzlkUTNhRXhZSFdKZ201UkNNdXdaWUNibzR1XzFYRHJac0JnUG9wVDJ5d2FUZF9SVXR4THFVd1dJU0Z1bFFodmc1ZWZsZnhidUZINy01UXAxSHBnZ290ekVmdlgtbUkzWGl5TElqRTRtYlRoaEItdVpPUQ?oc=5",
+"s": "SportsMint Media",
+"at": "2026-12-02T06:30:00Z",
 "sig": [
 "sponsor",
-"money"
-]
-},
-{
-"t": "Nutifood Launches U.S.-Vietnam Strategic Partnerships, Starting With New California Dairy Brand",
-"u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPV3V6QjIyRTdJSGpkQUFVMFdLMmVjVC0wWlQ5cnNPY2NPM250ajdQRGpjaDVpVW9RWHdmNTBrMWJaa3NxVi02RFpHLTJ1VHVZUW9fRzhkUVlvcVFaVFlLYk5BLXRuQml1c0hWUFM3Z0M5ZkNUSGVNYTVNZXhoMkpoRGhPV210N09WVGE0ckxlelNPUTJRYTNCU0FVbXBKQXpDWm9YRUF5am8yZkZOSnlDeGhRckVNUkxjc00xTUNKazdRbG9UOWwybEhZRW9ra2QyQktWUl9UMjBmVTlvamc?oc=5",
-"s": "USA Today",
-"at": "2026-11-25T15:59:07Z",
-"sig": [
 "expand"
 ]
 },
 {
-"t": "Pet care company expands across Montana",
-"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWnFrTDluLV9IY3dwazVzSXl4Q0p3MGY5REd2dmZKM0VLYWdrd0g2RXY2Q2hDcGVzRWNXSGRnR1k3MnU2TzhPLUJIR0wyWkdJQUZ6enhJUUJmdDh4OVM1RWFiSzdxRFYzRHFiNlhLTE02WDcyRkszanhqZUd4cElhS0V3SjNnVFJuRkl1WXQ4ejJkWHRueDZuaUkzUQ?oc=5",
-"s": "Daily Inter Lake",
-"at": "2026-11-29T07:00:00Z",
-"sig": [
-"expand"
-]
-},
-{
-"t": "Ohio State Opts Out Of Big Ten's Sponsorship With Apparel Brand Over Unfortunate Name Linked To Abuse Scandal",
-"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTHZZX0JZZ1NYOERhTS1vYnZIN0kyTV9UUWxoSU9jS2tyNmRPeVpRZ1IydDlhZ0k2dmZ2T1ZjOU5hX3NvcFhMeWhKUjVjS1YzblMzTzI2Nm5LZWF1eTBka3poRExYOGxldGdQNnVCem1uSjIzS05rMk5fYVhNT2xuejk4UGZoVTZrbUVQN09tMXVvOXZ4Y3Zvd0V3?oc=5",
-"s": "BroBible",
-"at": "2026-11-25T19:31:55Z",
-"sig": [
-"sponsor",
-"cool"
-]
-},
-{
-"t": "Lakers Name Kalshi Official Prediction Market Sponsor",
-"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa0hLNEZPQlNUNjROY0FFbjNKRmNYR0wzc0U1WGxlVlZKaDF3Yy1uRUFzbXoweWpVY3lrdlJRLUpwTXQ3aDg1SDVfMmlZZTFBVXpHeTdIdmJwTnNacWJNNUhRV3dZQUdGRjVlQmpLWnlNblBBV2xYVXUzT0JoNXNFUHBfeV96SzZOUWxGQ3lhRnl6RzZ0S3h6a19R?oc=5",
-"s": "RG.org",
-"at": "2026-11-25T07:31:31Z",
+"t": "TechCon SoCal 2027 Returns to San Diego with SDSU as Gold Sponsor",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUEVrT0FuaVJucjJzazlkOU10R0RfdXJnR1BJNkZ4U1pMY2xObVZiSm80aUFqODVodEItTWI4YU1ZRXBlVTlzdGo2a3o0VWxwaGR2MHZ5c2JhR3N1MUNpa25sQWpRdlVub0M2V0lFX3NGWnBTc2RCTHVralAyZ0hDdWhTM3JGbDIyWEVMUGFSTU9ENmNDb1JMWTB4aWlGTFZZcURySVBINVBQT2RwQi1wLVBkSjNVa0Fxemdj?oc=5",
+"s": "Kitsap Sun",
+"at": "2026-12-03T01:35:05Z",
 "sig": [
 "sponsor"
 ]
 },
 {
-"t": "Rocket Lab Electron launch marks new record for small-lift rocket",
-"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT1UtRWgxdXNqbVFtcVYwcUhDeUhydzA3SlVFTlg4dlFibGpQTEVoN2lxMDVBZzlEbks4a1VpNHdkRFI4M1A1TS1uYjBvVkx2ZUM3YVRBbXAzTUEtUUFWUzM4UERDTzBoS3FmaUNLOXh4QVZuSmNCNWNBRHNydWtXTVhlWEZTcVdXVUJMTXBvVHN0UHFMRVlmZlQ3TE5fUlNLc0tkY1pVdw?oc=5",
-"s": "Spaceflight Now",
-"at": "2026-11-28T10:11:47Z",
+"t": "Newtimes Hair Supports Professional Hair Extension Education with Genius Weft Sponsorship in Florida",
+"u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVGI1bWhPZk9MTGFrdlp6NnRoNUhkWHd4R3hKQTlma29HX1piNy00c05tVjFiRUJEYWIyaGo5b2dkUl8yX2s1azQwd0lNSWdiSDRIRm1nLXplZkY3Y2xwWnRwUThmcFlDdnlqQkJKeHJLLS1LSnZWeDBxa1VTcTJzRi0xSDg2M3VVY0kzNnBPTmI4NVo1b3VKMFE2RlRKT3dnUmNRZ3Rmc0VSYjE4VlVRZDk1VHRsdlRueGlvSVpKOWtPMmhUSi1WUUdfT1VjSFdjRGttZnY4VDR5RGFueV9xWkR1RlhIOFpTaVdKYw?oc=5",
+"s": "Bergen Record",
+"at": "2026-12-02T07:24:41Z",
 "sig": [
-"expand"
+"sponsor"
 ]
 },
 {
-"t": "Quantum eMotion Completes C$32 Million ($22.5 Million USD) Acquisition of Cybersecurity Provider Plurilock Security",
-"u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOb2VLVUpwX0RmQTFHZlEtQkJfYTFDRXpWbEVGYkFaa2NTbTBRWks3RjZ6UEwyOV9iNXVUOVpGQ0pEMWNrSS15TTVxa1Z0Ull1a3NJMEdubmNNLTd3cHY0NmFPNXhMaWMtQlA1bWJiUmFTaE03bnJrNElidmdCa2J3ckhvMktpNmM5cHR1Uk1FMHctRkVsOVpQejZRRDd6ZXIxdEJwaEpUb2hqZHVqMm1HaWR5T2VpNHFNYmhPbTZkMFpzdEZuR25wbzNaMXpnTFc1MHktUE5nQndMajU0N01zZNIB5gFBVV95cUxPNU5TX3pfdGVuVnE4ZXBsNlpWdDJPX1RzRVY0TWtDaWRDdWRQN05CRHByaVpiWUhjVmdtWVFJcjBtbkphaFFmVHg4cHQ1VXhRSUFrbUNpNlZiNXp3Q0NVSzBlbVFWbFlSYTRzb25xbThScmVaallFaXdoMmxzc2FKODJFeUZDUkFwYV9hcXFpdXIzSHlQalkyck1CTG01ejZNTHNQaS1McHVwTTVFYWoxY1RkMGY3bGMwdzZJNlk1bkphWDlCTDhWNTI0RTAwTFVkbkhHcEZYTktKN2xrd2txQW1CLW1QQQ?oc=5",
-"s": "Quantum Computing Report",
-"at": "2026-11-26T04:59:05Z",
+"t": "Riley Herbst Lands New Sponsor For 2027 Season",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54bUUzVlpwYlJYVzRMRVc4TndGQjlra1ZWckVvSHZHU3BnVl9jTk1DNmd2ZVpYVjBUOWcwcVlrWTlpMUZiUXNVVUlTSS04YTRZbXlKX1dFV3hxQzNsOGRILUkwbm5LcmpGbXlldjg0WDhsY0RnWFVjdlRzVEE?oc=5",
+"s": "MotorBiscuit",
+"at": "2026-12-02T23:36:22Z",
 "sig": [
-"money"
+"sponsor"
+]
+},
+{
+"t": "Hot Shot’s Secret, Sponsor of the National Tractor Pullers Association Hot Shot’s Secret Challenge, Pays $30,000 Bonus",
+"u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNdFR0TFRIUk5LLS1TOEw2V3FST3IxdmRHMWJqbXdIZTgyTjlvZmF0NGdNRG5oMTF1VkhKNjBWT3FqbzNlM2ktUnh0Z3pNVkZmTnJJVEIwaC1KOEROOGdCdHJBZklqZDRYUXhyUDdGcVI4bU00d280STFKMmlYa1FYVVlLTzI5MmVRTmR0MXB4VWx1OWRoRmZqWlZrUXgyaTNJV2d6SFVBby04eVN3b2V1TFF1S0Q0MGUwRUhYc05wTDR1amNPam5NLUZPOVlDSU5rX0dRVGRzVzNmaUVlTEdNd0QxdnpCNWVGc1hyMXBjUGFYaW1uVm5BV0ZIeE45a3AyUldBeA?oc=5",
+"s": "The Des Moines Register",
+"at": "2026-12-02T18:15:07Z",
+"sig": [
+"sponsor"
+]
+},
+{
+"t": "Premium Bail Bonds Announces Sponsorship of the 2026 Lakeland SantaCon",
+"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZjNlRFByNXFCNGZwbDVjdlg4SWNGQzlleVBxM2VZVlNpT0VBSVNkckRZdDU4VWUwX2VHbXh3Wmt5dncwY3h4Uks3V1JWa1Rnd1NoVjZUa1JVb3Y4RTc0QmxYcHphQ2VlMHYzejZGN0YtcktET05YOVFiMkxLTU5ad2VxM2hJT3kyVGlieG10dWpQNVpmTmZGSzVGQTA1TGZzZlFIUjFtZzNud09hMjNUdnpoYzhOTjRYWGlJVm5BMU9zVm0yODZzQkNwRk9IY2RfTkE?oc=5",
+"s": "FinancialContent",
+"at": "2026-12-02T15:34:00Z",
+"sig": [
+"sponsor"
+]
+},
+{
+"t": "MLR Named Presenting Sponsor of 2026 USRF Hall of Fame Induction Ceremony",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbXEtb08xUzZLa3VWX1d1SUdFN1RyWm80WDkzOUJMbWRsV3RjZWdId242SUx1bUwtcHhGNWVBeFZMZkhlcVNBUE1PYUpqZFdHSzBVcDhQTzM1cDVjZl9YY0hhay03dTBoN2ZuREJraDBja29rbTVxX2RBVHVaWnZZbFZROC11OVo1YjBZcXM4MGcxWGQ0NnU1WVBic3g5Q09JYk9pZWRoN2dxSFpf?oc=5",
+"s": "Major League Rugby",
+"at": "2026-12-02T06:15:52Z",
+"sig": [
+"sponsor"
+]
+},
+{
+"t": "Salt Lake Plumbing Sponsors Tracy Aviary to Support Bird Conservation and Youth Education in Salt Lake City",
+"u": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQNXFtNHJvUTAtS1hzQkRTMWlrVzBXODc0dUhvb3Q0YkoyQ25yWDJqbFFvNVNpY093WXFYMVdiYTQtVU11WlhLbllMSmVXX1I1dFBXaWdFSF9MUHlwLU5VRjVBdWlhR1JVU2lPN2MtMXVGRkZZMHFvUHdhdEJLckdPTmtIcEZsU3JzX3VBM2NGRmU3QmNrM3lvVXc3SDZnWW1zajdwRGZINGthRFVHX0FMdElaTVFLNlpjazJwbEFqUnpVS21vTnVuM2lJcUY0bXZyVGlCSk5YSFI2MzBidGYwVG1RaExfYktuRENYZWdKRlZ4a05EbWpMN1RoT3NkT2V3dHIyblNaTXJWMUc5aDhGa3RkZlRCdl9xQmxxdlNzMVFoX0d0Z3FMaUJoandGMnVzU0FIanRR?oc=5",
+"s": "Cache Valley Daily",
+"at": "2026-12-01T23:29:45Z",
+"sig": [
+"sponsor"
+]
+},
+{
+"t": "Old Trapper Continues Sponsorship of the 2026 Edward Jones Big 12 Football Championship Game",
+"u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdEg0bktvYzJFM2NWNnhFOTY5SUdRalBIZ3ZVU1FsVURJYXU0and5WEZZd1k1dlhLRW85UDNLTWRKeHR4bUpXYW55YXRESkk2cS1PTVpNYkpmMmFDMWFZZVRoWkVFVUVUbWdGcnkwcUhzY21zZHlnbmdNMHVybk9jTFlBdzZlT0Q4eVlKRVRRNFdEcWRhRjJ0enQ1ZHB6ZzUyMmtEUzJzYXZpcUl1dnphcl9Sa2I3ckNGemdWWlNtOWdxNzVOaElFazYyRnpjR2x1Y3JyOVVkbmdybzNRZHRPemxHdmJjNzFlclE?oc=5",
+"s": "The Des Moines Register",
+"at": "2026-12-01T16:49:45Z",
+"sig": [
+"sponsor"
+]
+},
+{
+"t": "Toys for Tots Returns to Redding Under New Sponsorship",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcXJZbkhfN2ZhUHNBVnRZdnMwcGRySUdoVjJLYW42SE8yclhtWTdnZlgxYURJQXNHaWU3VUpHczRjRDhidE9mOUZQeVNBRGNpMmkwc1dLOTlVYzBmeS1OMWhxZEdjekU2d0d4YWg4bTY4ck5yN2ZaLTE0Vzg2OGpHUUJaZTU4cFRpcWJrM1F6MWM0c0RFclNkYXRxYzMwSWM?oc=5",
+"s": "Wisevoter",
+"at": "2026-11-30T13:03:36Z",
+"sig": [
+"sponsor"
 ]
 }
 ],
-"n": 3
+"n": 4
 },
 "BG": {
 "brands": [],
 "other": [
+{
+"t": "Bulgarian sports federations urge lawmakers to preserve gambling sponsorships",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nZWdkc3BvWEU3a095M3dIYndGZVROaHFCdzBCN2o3eUdNNzNKT1dZMGY5d3M4ajhoVDRqQ2Q3LXg1WVhPNUh1bzNhMFlkbnlEQ1JhQm9ldDF3eEpkUTVGSUVTMHo5TFk?oc=5",
+"s": "Focus Gaming News",
+"at": "2026-12-01T22:02:54Z",
+"sig": [
+"sponsor"
+]
+},
+{
+"t": "Bulgaria sports organisations call for gambling sponsorship change",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UTUFnTDJKTWY2b21EYzFpYUJiYWFhRXloRUZiX1pnSU1pWGZfenpwcG91b2daSTMwMEpnVzRhWTd4MTlJZmRoTERKMkQ5YjNRaFB4N1ZlRUlxM3ktT0JTb1prbVdRWTNEX0s3b1JWV1E1RTkxN0tlTUVYS1htN00?oc=5",
+"s": "Insider Sport",
+"at": "2026-11-30T15:36:28Z",
+"sig": [
+"sponsor"
+]
+},
+{
+"t": "Sports Federations Oppose Total Ban on Gambling Sponsorship: Warn of Serious Consequences",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaWFDQkpJV2JlLUFUUzZNOGF3c0F4RDNTLXU4dmt2ME9fVVNEdWE0RE4wbmhuOWdHbDUyN0FPUXNDajNFX3NaM2YzaFcyWG9zZjRqSXFhQUNUZ1NzODFhOWpLTURHNFRRM0NHYjIyNzY0dmFrRlotVTFyTjBlN19sWm8tcHQ3bE44c2FFUEtvSUtwRHZZNmVTRm5KSVhQMUdMOFZSYm96RXRXcWZaaVp0S2hucjhQd0FGTUVHY3R6bmlkMzFs?oc=5",
+"s": "Fakti.bg",
+"at": "2026-11-30T17:26:00Z",
+"sig": [
+"sponsor"
+]
+},
 {
 "t": "The Greatest Duo enters central and eastern Europe with Bulgaria deal",
 "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTEpJWEJMNWJIRHpfanZFVzBia05lMUx1aktVT3d4dWEtbW9iWkI4MkhYWEYtWjFZREFwOUoxWlg2a2hRa3dLNWV0QTUwbXZrYVEzcDNQTzJjRUVqeXZBd3JWdDVPX2ZVTmpoV0xEb3pacmN5WHpac09DVndLcVFEOWVKYnN5azZTWEkxZGZLR3AwSXVxTEdxb0hCMWxvZXFkYVN3TzdvaGMxUTBoTzFPS0Y0dk96UQ?oc=5",
@@ -2444,24 +2153,6 @@
 "sig": [
 "expand"
 ]
-},
-{
-"t": "Bulgaria's EnduroSat signs multi-launch deal with Blue Origin",
-"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMzhqcURrMGlxUktKUWpLdTZwUkx0UWN4RjVHX0JMcGRhekRGVEh6TDF3dHUzLWd3QUJQRnhoOGh0dGJvZk01NTN4MFg0d0lORDc5NVh0Z0treW44Wm9KQ28zVnVkekVuYXhIS0laYkltcWlZMDZUSHZxWmxHRWRpT3BfandNSW54Mi1ZSjE0SmVRNjhiclpoTw?oc=5",
-"s": "SeeNews",
-"at": "2026-11-25T13:32:33Z",
-"sig": [
-"expand"
-]
-},
-{
-"t": "Bulgaria's Eleven Capital raises 7.63 mln euro in cap hike",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNXzNTWDJaUmhsa0ZDZkU3OTVCOGVjWFo1VmU2M3ZBd0VKblhEWWpLWlFBWDBGa0Zabm9pazUzX2hVOG55UXJ3QXZrZzRCN0FmZFRJWFFaMEdRaEJvOFNrYU1GelQxVVBsMUt1a3JpcThCS0pLSG9GRm90NTJVMXpUelplWFhEc2R4OUV2SUxjcmJfa1pV?oc=5",
-"s": "SeeNews",
-"at": "2026-11-25T14:43:31Z",
-"sig": [
-"money"
-]
 }
 ],
 "n": 0
@@ -2492,65 +2183,12 @@
 "sig": [
 "expand"
 ]
-},
-{
-"t": "Hilton Opens First Tapestry Collection Hotel in Hong Kong",
-"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmd4VExmclFzaVJCVy1Pd1hQbzlsR1lITF9PcFFFZTRwOW9DS3loYUd4ODVDWGhVLTBUeXpGZF9leElPODJwM3UwSWtEMWJPM240dlFPV2VfbTJCbGR3VU5iMzl4dnZORmlFdzlmTjFiQWFKejhiNUJiaE5LRFdtS3E3clM4Tjdfd3NrWnc3Yw?oc=5",
-"s": "TravelWires",
-"at": "2026-11-25T13:20:12Z",
-"sig": [
-"expand"
-]
 }
 ],
 "local": true,
 "more": 0,
 "cool": false,
-"score": 5.47
-},
-{
-"b": "DHL",
-"sec": "Logistics",
-"sig": [
-"expand"
-],
-"h": [
-{
-"t": "DHL Launches Hong Kong-India-Liège Air Cargo Service",
-"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNejlhRGthZV9jOUJiWEZycnFmeVFIc0NBUTJKamFQenNxTGhlNTRFM2VMWFozcWdTcHNUc1NWdEV3azZrblZ5ZmpMcUVpd05QcmVpc0VveUl1aTRoVFlQV3pKV29yUWd3WGFMUTdRYUcxOTg4VUNORjdRNVZoeE5kRG4xNUJOZXc1QUtVcFNKQnV2cy1QdVE?oc=5",
-"s": "Wisevoter",
-"at": "2026-11-25T17:07:56Z",
-"sig": [
-"expand"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 1.54
-},
-{
-"b": "Colgate",
-"sec": "Beauty & consumer goods",
-"sig": [
-"expand"
-],
-"h": [
-{
-"t": "Colgate and Watsons Announce a Major Partnership to Launch the First Dentist Co-Developed \"Miracle Repair+ Anti-Aging Oral Care\" Collection",
-"u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOVzlGSjFZZjJWLUVMYkUycUNyYmNIZDBMQkxydUVKRU9SU3NCWEh3VkkwblFpVzUyUkRIZS1zdi1GUng3aC1RdWFPa29hZWIwa0pSNjQySFExb0o0NVNfOWF0czZQNmFKT2JXSjJVd2RMRzR3SElZYWhHcDJxQVZvNVlob0dfV1lLSi1QY2NTN3VxU1NaTTk0VUxldkxpWjlOVzBRLVVwUE9fOW1kUl9MLV9wY3BEM21RVXo2XzJvcFc3SzV0NGhEc00tMFBtWmhWN1FuSkFudmh6TUFQM2VnTjI4eW0tZXlfYzdDYXNWTmVHTndTLV8xd2w1VC1ubmQxUmx1ODh2cjhjZUlwd1liTWh3?oc=5",
-"s": "The Malaysian Reserve",
-"at": "2026-11-25T09:00:10Z",
-"sig": [
-"expand"
-]
-}
-],
-"local": false,
-"more": 0,
-"cool": false,
-"score": 0.5
+"score": 3.33
 }
 ],
 "other": [
@@ -2623,34 +2261,34 @@
 ]
 },
 {
-"t": "Hong Kong’s 3D Gold Jewellery begins Australian expansion",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ3dDeF8tNFVXb3ItOHdEbXRuTFNKX3BSVTBCc1Rxb2RjRWlBYS0teHlkWVhycXlsZDNHc0VjdTJUUXpCcC1lTERrMkdxeG0zSHBYQ1JvYWo2UDRzUUEtS29tQ2F0RnlWZFpqdmxCbjlfWko5bU1fSlJqN1RKRHpnenlmejR0RTFVekVtb0cwSnF6UGhiNnM1NUZ2aWNab1Z1OXZNOU5RWUNnMzJtQVU3dzNuUFVIaE0?oc=5",
-"s": "Inside Retail Australia",
-"at": "2026-11-26T03:29:43Z",
+"t": "China Shenhua raises $860 million in Hong Kong share sale to repay debt",
+"u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTmItM2lBVjU1eHRSMGNaeWRXYjFTbTU3eDhnRkhhNlVmaFpQS08yODFfSHFTdTIwY3d0dkstVl85UzQtNW5Fa1VRUl8tU0JkRjlXZmp3b015YWRVdkVELU5URDJNSEcxNXhVaEZha3hFVjF6MURranh6VDF6dW94b3hNTHJ6UjRNc0VTNFpiYzVCSWVETjFHc1Jabm9IZUx2QVZnMXJrRXh0dWxNRW43WWJZSVVBTkpybmJSLWg0U2ZZNW01c2djZmgxQnl1WmpVakFUSkN0S0Q2VURyM0pxa0kwQzlWVW10X0w4VWZHaWRzZ9IB9wFBVV95cUxQTVl0djR5NFhBOTFDdGhVd3FmMUlTRkhablo5cS1COUdROXc2c19xZEtZMjVyVlJiZ3FlNlRYc3I0T19ac0w3MERkSXJpeXpqdVhSYTREMDRnUUpETExiMjJkOHF3QXdVbzg0R1cwYUVXdEE3bzVRRHlkdExfaHhhVW0yUldfdEVPZzdjQXJPQlp4di1DYjljU1BQaXh1amIwUzNWUlFKYUpUQ0UyOERYY2U5TzRCMUtjVlpsQUM1dTRHY0FJRWNYTEl4bEZwVFF3X3VMTzVZUE02SlRRamNMYVg2OVkwVVp0MHFiNjk4dkdIZzRKRVdj?oc=5",
+"s": "The Economic Times",
+"at": "2026-11-27T07:15:04Z",
+"sig": [
+"money"
+]
+},
+{
+"t": "Melco expands iRad partnership at Macau’s Studio City to include aesthetic services",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMi1qUDlBTWctVThpVkM4WWRCVFpFUF9LWEJPZFVBUWxXWGduWlpKNHdIZUM4MndrOVNFa0JkTEJpZFY1SlZ0QkkwWDhtZHpKX3NJeExnODJZeUQ3VnNnaEVfa3dtamloandidU1vZlFFSlh0N2hwalZHck9uVVRKZ0tEb1h2dHRuNmcwZ3hwSzVNWFN4ZFoyVERHdzJUN2xJUDU0MXp4UDJub3Iwd0pzWDFR?oc=5",
+"s": "IAG – Inside Asian Gaming",
+"at": "2026-11-29T22:03:49Z",
 "sig": [
 "expand"
 ]
 },
 {
-"t": "AXPM expands trading operations across Asia from Hong Kong",
-"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMWlkVFVBRzh4VW9wYmVJUU9qQ2tsaUdycy01TzBENk0xdWtsN3hPWUJ4ZXBOWWJMYlR2a0ZyT2RfUWZZNElTelV1LUVtbFNfamRRZHFBZEl0TzhpU0RZbVdBODFlZWQtY1hWalFCSmFyNThucWM5N2RHazN6WWpjRjZuOEFWc1BUNzg1R0RuWk1Ba0k?oc=5",
-"s": "Vietnam Investment Review - VIR",
-"at": "2026-11-26T02:47:58Z",
+"t": "Melco raises spending cap for iRad services as demand for aesthetic treatments grows",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcjhjdmJtZktlQS1MNkdKeWlScF9zRVFQeGJaQWotYkNzUTVxbEMwRFAzRTNMUlFYb21jVTRyZEM0OGlxN2ZDMGktdDZlUkg1aGhKUm1fZVVJZEV0M3doMWV5RXZ2WVJMcDQ5SkZJV2R2QkRLYlJvejMzMHN2SUdSZS1GVTVhTWxpdlg3d1Z5Qzd5WFIzeUFwZWRxaUJjeFFoSTRmZVR3ZHNkdVI3aDNaWQ?oc=5",
+"s": "Macau Business",
+"at": "2026-11-29T14:30:35Z",
 "sig": [
-"expand"
-]
-},
-{
-"t": "Café de Coral launches ‘Wholesome All Day’ campaign for revamped menu via dentsu Hong Kong",
-"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSmNvb01lX3E0U2NyVm1zNVlhaW1pbG12WkFnYV82bGdIbjVXc0o0S19EcTJlb3YzdTA2ZTAycGJ4cURfa0FHVWM2TTJOMUt6MHQ1SGxIR0ZSeFpkeXFjT05HY3RwU3ZTODRwZXdBcHc5VVIwYTJXM0pJS3d1SXFCRjZhcE04d2d0UGlPNDBYSFRzQUczQWZjRFhKNVd5ejJTLUYxb0lTbmQzeng5Q2FMVk56cUlvQjVYQ0duOTlGVnlnblNYdjNkeWNB?oc=5",
-"s": "Campaign Brief Asia",
-"at": "2026-11-26T02:37:46Z",
-"sig": [
-"expand"
+"money"
 ]
 }
 ],
-"n": 3
+"n": 1
 },
 "CN": {
 "brands": [
@@ -2692,7 +2330,29 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 5.92
+"score": 4.95
+},
+{
+"b": "Hyatt",
+"sec": "Airlines & travel",
+"sig": [
+"expand"
+],
+"h": [
+{
+"t": "Hyatt Regency Zhuhai Airport Officially Opens, Offering A New Gateway to The Greater Bay Area, China",
+"u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdUZ3eFBybG93blJabWtfRGEySUpyTDBrSkYycWQwOHpDYXdYQ0dxXy1wak9uQS1iU0Q0cGJGRmMtQVhCekVKMGFVMG5Wd1V2a0YwU2R0QVE2dUh0UHU1Nk1Id2J1bWN3SFltMC1UdzEwOFd2Z2U0MUUzb2dfZXJSSTNrS3NOU2JWLXZTRGgxel9XRzRBeDFGSXZCempOTDFLNXh5d3ZERW95ZE9rcFQ0QllmZzQ0b2E2dnBXVTNlYVJiUXk0UG1kWFN2d2tZVXRLWFUxR1J5bGxqZ0VSVUJPbXVXLTNOdw?oc=5",
+"s": "Hospitality Net",
+"at": "2026-12-01T13:24:30Z",
+"sig": [
+"expand"
+]
+}
+],
+"local": true,
+"more": 0,
+"cool": false,
+"score": 2.97
 },
 {
 "b": "Bayer",
@@ -2724,29 +2384,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 3.31
-},
-{
-"b": "Hyatt",
-"sec": "Airlines & travel",
-"sig": [
-"expand"
-],
-"h": [
-{
-"t": "Hyatt Regency Zhuhai Airport Officially Opens, Offering A New Gateway to The Greater Bay Area, China",
-"u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdUZ3eFBybG93blJabWtfRGEySUpyTDBrSkYycWQwOHpDYXdYQ0dxXy1wak9uQS1iU0Q0cGJGRmMtQVhCekVKMGFVMG5Wd1V2a0YwU2R0QVE2dUh0UHU1Nk1Id2J1bWN3SFltMC1UdzEwOFd2Z2U0MUUzb2dfZXJSSTNrS3NOU2JWLXZTRGgxel9XRzRBeDFGSXZCempOTDFLNXh5d3ZERW95ZE9rcFQ0QllmZzQ0b2E2dnBXVTNlYVJiUXk0UG1kWFN2d2tZVXRLWFUxR1J5bGxqZ0VSVUJPbXVXLTNOdw?oc=5",
-"s": "Hospitality Net",
-"at": "2026-12-01T13:24:30Z",
-"sig": [
-"expand"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 3.29
+"score": 2.66
 },
 {
 "b": "Pepsi",
@@ -2768,7 +2406,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 2.34
+"score": 2.02
 },
 {
 "b": "Nvidia",
@@ -2790,7 +2428,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 1.41
+"score": 1.08
 },
 {
 "b": "Anthropic",
@@ -2812,7 +2450,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 1.3
+"score": 0.98
 }
 ],
 "other": [
@@ -2915,6 +2553,30 @@
 "ES": {
 "brands": [
 {
+"b": "Lidl",
+"sec": "Fashion & retail",
+"sig": [
+"expand",
+"money"
+],
+"h": [
+{
+"t": "Lidl boosts its expansion in Spain with four new stores and €20.5 million in investment",
+"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONjVKbkpDUlVnTU9ySnkyVE9GQms5ekRXZThtX0g0cENhWGV0dnRfdTVvZTRuTFV1Vmp5OWpCS2xqRFUzQ3pibTBwUkZqd1d4Q182Vm1wWXRIbDRxSC1VaHNVMUxHTVdpSVhLRnpsWWNXdE1oSjYyblU0VEZSYXIxYUw0WkFLZUVnU1RoRmRSa25jcVMxdmNuVTd2dkZkR1gwSDFjZk83bXdfaGM5RXpSWmxkZ3NNaGhqZy10RDZ6RjJ3VWttanFwVld0UlgtUjlkUVHSAdIBQVVfeXFMTjY1Sm5KQ1JVZ01Pckp5MlRPRkJrOXpEV2U4bV9INHBDYVhldHZ0X3U1b2U0bkxVdVZqeTlqQktsakRVM0N6Ym0wcFJGandXeENfNlZtcFl0SGw0cUgtVWhzVTFMR01XaUlYS0Z6bFljV3RNaEo2Mm5VNFRGUmFyMWFMNFpBS2VFZ1NUaEZkUmtuY3FTMXZjblU3dnZGZEdYMEgxY2ZPN213X2hjOUV6UlpsZGdzTWhoamctdEQ2ekYyd1VrbWpxcFZXdFJYLVI5ZFFR?oc=5",
+"s": "Demócrata",
+"at": "2026-12-01T16:02:25Z",
+"sig": [
+"expand",
+"money"
+]
+}
+],
+"local": true,
+"more": 0,
+"cool": false,
+"score": 4.5
+},
+{
 "b": "Iberdrola",
 "sec": "Energy & industry",
 "sig": [
@@ -2944,31 +2606,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 4.86
-},
-{
-"b": "Lidl",
-"sec": "Fashion & retail",
-"sig": [
-"expand",
-"money"
-],
-"h": [
-{
-"t": "Lidl boosts its expansion in Spain with four new stores and €20.5 million in investment",
-"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONjVKbkpDUlVnTU9ySnkyVE9GQms5ekRXZThtX0g0cENhWGV0dnRfdTVvZTRuTFV1Vmp5OWpCS2xqRFUzQ3pibTBwUkZqd1d4Q182Vm1wWXRIbDRxSC1VaHNVMUxHTVdpSVhLRnpsWWNXdE1oSjYyblU0VEZSYXIxYUw0WkFLZUVnU1RoRmRSa25jcVMxdmNuVTd2dkZkR1gwSDFjZk83bXdfaGM5RXpSWmxkZ3NNaGhqZy10RDZ6RjJ3VWttanFwVld0UlgtUjlkUVHSAdIBQVVfeXFMTjY1Sm5KQ1JVZ01Pckp5MlRPRkJrOXpEV2U4bV9INHBDYVhldHZ0X3U1b2U0bkxVdVZqeTlqQktsakRVM0N6Ym0wcFJGandXeENfNlZtcFl0SGw0cUgtVWhzVTFMR01XaUlYS0Z6bFljV3RNaEo2Mm5VNFRGUmFyMWFMNFpBS2VFZ1NUaEZkUmtuY3FTMXZjblU3dnZGZEdYMEgxY2ZPN213X2hjOUV6UlpsZGdzTWhoamctdEQ2ekYyd1VrbWpxcFZXdFJYLVI5ZFFR?oc=5",
-"s": "Demócrata",
-"at": "2026-12-01T16:02:25Z",
-"sig": [
-"expand",
-"money"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 4.83
+"score": 4.21
 },
 {
 "b": "BP",
@@ -2990,7 +2628,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 2.09
+"score": 1.76
 },
 {
 "b": "Adidas",
@@ -3012,29 +2650,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 1.81
-},
-{
-"b": "Hyatt",
-"sec": "Airlines & travel",
-"sig": [
-"expand"
-],
-"h": [
-{
-"t": "Hyatt launches a new brand on the Costa del Sol with a $100 million complex and nearly 200 jobs",
-"u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObVU0blFvbnhFQ2RjeVd4TzVhU2dlN0JDZWpCYVlMMGN3bGtmM3FRUkVqbmhzUlRkMVhGTkVweVFIRVltcWRVeDdzNm11NG4xWlNDLUlVV0FFenZMdHdmTndQYm1seFVURVZ2cDBDeDFnbVg0RVE0dDdSOHVSbERwY3RmUjJYaUIxXzNzMmdsbmwwZnNkaXNrQWpQNXZJLXNuUldyRm1zQ0luWVNNbF9hU3R3cWRhaEFpcHFMd1RfMmstRm1qYjJ4NEpONNIB0AFBVV95cUxQbnVrQy1uVUdJaFFQQU5EUjV4QXdKdFJxSWtFdkptdi1GdFhaRDk4a0hPTkJiTzU0YUJoZ3ZGNEw4bVZYUXIzVXc5NXZIZ1ZsY3dCZkFGbDdFVGoxb1V4Q2htSmh0UUh2STJJR25HZFVIcXBGS1Vld3F0Y3ZTbkpfM0hvbGVDZERidHZZRnVhV1BfUEpzcGpHR295N1J0RnprLUIwcG1FbUdGRjJvQ25ZUV9QVHE5b0tMdTduOXhzeW9adXpLRi1uMWo0VGlLelZm?oc=5",
-"s": "Demócrata",
-"at": "2026-11-25T09:56:46Z",
-"sig": [
-"expand"
-]
-}
-],
-"local": false,
-"more": 0,
-"cool": false,
-"score": 0.5
+"score": 1.48
 }
 ],
 "other": [
@@ -3122,16 +2738,16 @@
 ]
 },
 {
-"t": "Spain approves changes to self-consumption and opens new models with shared surpluses and batteries",
-"u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbHRZUUJsd05uN0tXU0R6MmdUY1FjbU5kMG5Mak1scGdsaUZwVGZTMW5NdjNORUdWNHFDN1lXQ1hPUmhDdTVKN1lYRTBlRzBnNmgxN2tXblpZZEZ5aTJYSXllWkZ4R1lXYmF5QWZhc3NHbkRJZ1diU0JWOVM2dEhyY0Y3b0xyQ0FzUGI4b251aG1sUmx5UUN0c2dlTjVFNzYyYlRaeXowTktyZm9TX2t2YnBtblN6a1BFSENJT2Yyb0VOSGo0eTdJZVoweTU1S0RKVVFnYkJpZE8?oc=5",
-"s": "Energía Estratégica",
-"at": "2026-11-25T12:43:18Z",
+"t": "Jysk raises its sales by 32% in Spain and allocates 300 million to a new logistics center",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVXpRdUdmMmJaU0xzN0M3Ni1JNVRHeEZpUDR5Xy1xMWE2UWhrUEU1WVd2bF9tQ3ZqQ1ZpNDRaUzQ0aG1KSTNPNWtUV1p6T1pzY1F5cm1yaHJ0dXJPSk1mXzhPS09icnN5WlNnbDFmMlBnZ2luQ2I0NG5UR0F4ZzVBc2dyWWdBR2JpcVl1eFNKajBkWkFweUhYbUVBaTNnak5LSENVNmVQX1F6bF9BM2lkQ3M2alZtam1USU5IZ1ZWWmdsYVnSAcgBQVVfeXFMTkZkT1dOelVuekVORG03aE5xUDBNak5YUFVzZUc0YlVPTU1oRlgtYUdXUVRMM25kUWJKMHNnYUV1YkdDa3RmX2tQRHlCd3B1MzFYQ3lYUmhMUC16OHNWeHBwVXFHTk5lXzZOWEtoQndsVGRScWdPOGYyZjQtT1p2OHMyaFdGaWdONE1Oa19WYWppVG85RGtfOHB4aDN4VVBrSnRGa1hLUm9NaS1yNTN5M1pWTHhiV2dmMldkdXJramtqS2VYMVZqd0g?oc=5",
+"s": "Demócrata",
+"at": "2026-11-26T10:26:46Z",
 "sig": [
-"expand"
+"money"
 ]
 }
 ],
-"n": 5
+"n": 4
 },
 "NL": {
 "brands": [
@@ -3173,7 +2789,7 @@
 "local": false,
 "more": 0,
 "cool": false,
-"score": 4.81
+"score": 3.84
 },
 {
 "b": "Apple",
@@ -3186,7 +2802,7 @@
 "t": "Celebrating the Golden Jubilee... The Largest Apple Product Museum in Europe Opens in the Netherlands",
 "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVlFqTzdYQ183XzRoMDRBTl80SzZ0aGVGNHJib3hpWTlWRldMdURZWnp0OFQ1dmNMdW5BUktVMXctSjdOQlpHYTRWcV9yRnRrOUEwbmRYQUc0dVdJbFcyWFRpa0VrX1NIV2hCWUxUWlRRUVB5MmJvcTZHaHBoeWgyWlpSTVpfT2xmRGEzRTVBaUZlQklTRGxubEVsUjVscTJ3Z2UxUUlhaGpjT1ZISnp0OVBvcFNjUGpqaklrY0JXZ282dmlKUHNZZlZNeFpyRXNqZ1JXZm84dEFXR1hhSVpwMlJ2emNHa3FVSC05Yg?oc=5",
 "s": "آي-فون إسلام",
-"at": "2026-11-26T08:57:44Z",
+"at": "2026-12-01T08:24:47Z",
 "sig": [
 "expand"
 ]
@@ -3195,7 +2811,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 1.74
+"score": 2.91
 },
 {
 "b": "Porsche",
@@ -3217,10 +2833,29 @@
 "local": false,
 "more": 0,
 "cool": false,
-"score": 0.64
+"score": 0.5
 }
 ],
 "other": [
+{
+"t": "VAROPreem expands renewable fuels infrastructure with Nigtevecht terminal acquisition",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRm52RjMzdC12V0dwdV9MSi1FeGlvSGV0RlF3VjNuWFFJQ0swOGdSZExKY0RJR09xLUZzUlNIYjJheVRENGpWRlJtZm5VeXFiZlFsY1A0OWlNOHcwaFhsdEdvbDBRcDJRaVBiaU92RU1BZ1N1dndqUlRFMVd2UDlKenU2V1ZVd3N3ZERaNVBvUUZiM2VqLWl1czRrNlRKS3RHaGhrV2diemhSSVBTV3l6WGEta1Y5aUN4?oc=5",
+"s": "Biofuels International Magazine",
+"at": "2026-12-02T13:38:30Z",
+"sig": [
+"expand",
+"money"
+]
+},
+{
+"t": "VAROPreem Completes Dutch Terminal Acquisition, Boosts Fuel Storage by 25%",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmV0UWVRLVVoWDloQVcxTVUxQWk1ZDBWbkJJeHlMbXMxVXd5S2s2eDBBM0kwSVhlMnF2R01sb3JYd3NfYmxUeGt2X1c1MlFScVFXVzRsZFl0MFZESHpLQ0FxRTl5M2lFUVNpZHUtREptNjJrYjJpaUZGNFZZNWFmWHpIM1BtdHRJcEJwOFdDQ0tUNUoya0FoZ3FnMmxVYjdnZGp3cHpIN1V3a1M4SGRUNkVB?oc=5",
+"s": "ChemAnalyst",
+"at": "2026-12-02T17:03:11Z",
+"sig": [
+"money"
+]
+},
 {
 "t": "Netherlands raises work visa salary minimums for South Africans from July 2026",
 "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWWUtYlVmRVJyTUxsaVZZWVNPVmMzUHYwSUliR0hYSEJQSDJpRjBkallKNFNyT1VaYlFoeVh0VmhjMjI3Z25MVldmSE9MT241d3FuaVo5QTJ6VmxyQ044OE5weHdyZHFaTDZwNWtDSDlxODl1a0Zxc2kyMGFRV0xQNW51QWVrd0tQS1BIR3Nvb1B0UlJKVVF3S0VVSnF4aEV4NllxYkNjbzk?oc=5",
@@ -3231,12 +2866,12 @@
 ]
 },
 {
-"t": "Dutch regulator blocks gambling shirt sponsor on Inter Milan and Club Brugge",
-"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLXN3RTltTzdDOTUxOHVRdDZSMGpXdlpsdnJMcWVSQ29qNmcwdHFiRlBQZ1I5bGZ0ckZMUGpsTVlDbGlzTldkOFp4VGMwMGRZaGpYUTVnTWdLeXVMWHRDejZmbDQ0Y2tfRm5KeWM3eVFWZ21XemVWOXg5N01JV2NGNFprZHRZS0UxdXYwT0NnRkM?oc=5",
-"s": "WellPlayed",
-"at": "2026-11-26T02:27:40Z",
+"t": "Netherlands Motorcycle Market 2026: Electric Sales Surge 29.8% as Yamaha, Yadea and CF Moto Lead Growth",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHNFE0ajdkVHFNTU9SalNYU3dTaGhpYnRGcldCMk44MEVhaDJVVWNJMk9MR2NOOVNwNzZiWm5lbWRuMmpJWkdoWE14YUJqUEZzdEZDU0xvNUZhUW9hbGI2YmZhUXc2clBnUFo3UW9Yc1NUU1RYYWc?oc=5",
+"s": "Motorcycles Data",
+"at": "2026-11-30T07:03:39Z",
 "sig": [
-"sponsor"
+"money"
 ]
 },
 {
@@ -3267,41 +2902,21 @@
 ]
 },
 {
+"t": "LionVolt raises 31 million euros to power Europe's battery independence",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjhNSmFlSGNiUXU3NTFMdU05d1I3NkNRNTA0M3JQT05mMmN6cUpUdWttZzFXdmNnMTM0c2tyMzlyZGhSRG85VVRhSjNPS0E4ZldSekF2LVE3MzNhNjZtTmNtYThUdkRsUmhVY0lRbWdpQ1JxMjBRMldNbFB6M0N2U0xDRDNPLVJacnpUT3NSVklTX1gwS2dMSXI4X21TNWc?oc=5",
+"s": "Renewable Energy Magazine",
+"at": "2026-12-02T11:32:47Z",
+"sig": [
+"money"
+]
+},
+{
 "t": "Dutch startup SPCTR raises €2.8 million to bring real-time tumour margin assessment to cancer surgery",
 "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPamk4dkVsX1pjV3hKLVZNdS1sNnJJNEw0SmRfeGtYSG9USENMODVzTkRRTWJCZWxGdWxiMzNVM1pNNmd5bTlOVS1uV0Z1NVZhUDJtajdoWm9aYmR2alp0TFRmR08yRXpSanFTb19Qay1qOHlJa3JDSnplOU50MVptVFdYVVBqTjBmdVBHWFVCQzdlUHE3bEdFdVJObkg4S0F4OHY4UnEwdVFLQnRrRUlHcGFBb0VxeG9VRk1STzFienpFUC1HUW1WZDNINHBGNzZYTVNCRg?oc=5",
 "s": "EU-Startups",
 "at": "2026-11-27T08:31:52Z",
 "sig": [
 "money"
-]
-},
-{
-"t": "NS launches second-hand train sales portal as EU closes competition inquiry",
-"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ3BiLVQ3MWJDcGhQcUJrS1RkSkFzVEp0N3B6c0pfSjVVajNvMkxGd0FkMW5QWVp2MzM2ZjhOSndCQmgtR0ViaHVGWXNYX2czNmkzZ2RoTHZLclNJSExzTTJQWXhsaUpPNUJtM3BaYWRrVG9yZTJfdHJyQU94WmVCZUw1aklaVmFzaXRwSFFqT1d5aDNMX2tQTzN5ckVKTjk0YmNjemNQZXFmZF92VTNyNUFFVzlTSkZPR0xjRU9yeDNyWUk0RjBZU1l3?oc=5",
-"s": "Railway Gazette International",
-"at": "2026-11-25T15:19:24Z",
-"sig": [
-"expand",
-"money",
-"cool"
-]
-},
-{
-"t": "Beyond Oil Expands Its Presence in the Netherlands Through FryFlow and Receives Initial Container Order",
-"u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOejJ5VGl5Y2x2LUFEaEcwc3BsV1gxdjBaSTcxLTdIcVlhZmwzWF9VTzhybkxCakhoSFhGbjlIZTJFMWhIMmhuX3NNVGhVLUg1ZWxLaUZseGh3d2JBLTNOcTFMcTZoa1NRMU5WSGZoMkJhTm5QQmJ5Z21CbEg4VXNYeHYtVUZmVE9xX3VuQWxRRG1UVEphaFg5Umo3ZUZ5WndWZ3dxNk1kcjZka0FnY252T2pQai1aOUJEVi1pazJDWGVVeEd4ZUpkTEVnZ240WHBTbVZLcS1uWWRfY09nUlpKT3VsWnlKbGJQQUphaXhJcnFrVElvUjBLclAwTkVDQVhUem5uNC1lZ1J2ZVhlSnfSAY4CQVVfeXFMTnoyeVRpeWNsdi1BRGhHMHNwbFdYMXYwWkk3MS03SHFZYWZsM1hfVU84cm5MQmpIaEhYRm45SGUyRTFoSDJobl9zTVRoVS1INWVsS2lGbHhod3diQS0zTnExTHE2aGtTUTFOVkhmaDJCYU5uUEJieWdtQmxIOFVzWHh2LVVGZlRPcV91bkFsUURtVFRKYWhYOVJqN2VGeVp3Vmd3cTZNZHI2ZGtBZ2Nudk9qUGotWjlCRFYtaWsyQ1hlVXhHeGVKZExFZ2duNFhwU21WS3EtbllkX2NPZ1JaSk91bFp5SmxiUEFKYWl4SXJxa1RJb1IwS3JQME5FQ0FYVHpubjQtZWdSdmVYZUp3?oc=5",
-"s": "The Manila Times",
-"at": "2026-11-25T12:40:32Z",
-"sig": [
-"expand"
-]
-},
-{
-"t": "London FX startup Bound picks the Netherlands for EU launch after $50M credit line",
-"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWXNkcTRjbFZwVnFqQTM0c09PemFlbFIzX2hLWVdmOTZILTVlN0hyVEVab3htVlZ4eVkydm42WnBCTGNiSkNRX2xaSWM0TnhnSTV2LWpJTkRkNXhSY0hnbzJHU0ZGRmhzOTVTREZLNmZPSTZHTVRTVEdXcVdId1QxN0IxZk5idw?oc=5",
-"s": "Tech Funding News",
-"at": "2026-11-25T10:27:11Z",
-"sig": [
-"expand"
 ]
 },
 {
@@ -3338,7 +2953,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 2.62
+"score": 2.3
 },
 {
 "b": "Maersk",
@@ -3360,29 +2975,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 1.32
-},
-{
-"b": "ABN Amro",
-"sec": "Banking & finance",
-"sig": [
-"sponsor"
-],
-"h": [
-{
-"t": "No More Ziggo: ABN AMRO to Return as Ajax Main Sponsor From 27-28 Season",
-"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOejhtZkxTZm1ybUE1X0NlUEtpd05LbGRJeEpHQU1wOS11YWdYWHNDOWoxRE1YM2wxQXNYSEpyMnZqRnFHcmhMQzhiUmZwWHllaXNZekh1ZHNlS0luMHJuaXNDOFNUc1dDNmpRbEVlb0pCbmtkaXhZcl9WRUJyR3o3Rm0zSl9zYXJPbUNobmE2SVE2TkZYSHF5anhXRFh4RWRjc3M5cmVzZmZ6MWZLVl9GeGE1aTVPd2V5UWc?oc=5",
-"s": "Footy Headlines",
-"at": "2026-11-25T10:06:00Z",
-"sig": [
-"sponsor"
-]
-}
-],
-"local": false,
-"more": 0,
-"cool": false,
-"score": 0.95
+"score": 1.0
 }
 ],
 "other": [
@@ -3479,57 +3072,10 @@
 ]
 }
 ],
-"n": 3
+"n": 2
 },
 "HU": {
-"brands": [
-{
-"b": "Magyar Telekom",
-"sec": "Telecoms",
-"sig": [
-"expand",
-"money"
-],
-"h": [
-{
-"t": "Magyar Telekom Expands Budapest Data Center in Multi-Billion-Forint Investment",
-"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdjRRa3REOXMtR1RoSWpkdTdTeXJWdFZDTmJfV2tLZXNxS1AtLUhFZUtxTVJwY3pOcXJOV0JEblg2TUFEMTEyYVlDU0NyNC1yVldwNlhjX1g3UHpPM2xIUENRTVNOMi1OQVdNc2xxSUNiY3hCWTF4VGhjWWJMdldHTGk1MkxWQVpUaUcxVTJDQmFGanpzcktCQlpISTZXWWl4MmNBZ0Rn?oc=5",
-"s": "Hungary Today",
-"at": "2026-11-25T14:36:40Z",
-"sig": [
-"expand",
-"money"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 3.01
-},
-{
-"b": "Klarna",
-"sec": "Banking & finance",
-"sig": [
-"expand"
-],
-"h": [
-{
-"t": "Search Less, Save More: Klarna Expands Price Comparison Tool Across Europe to Help Shoppers Shop Smarter",
-"u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUm1xWjRiTFRSTEhtVW9zSWphbmlOUVVvY3NLYkJoTzY1WHNWY3dIbEUwRHhyUS1XRlA5dE9oNmRzSjMxaHg0VGtWSUV3S3R5RGxLb1p3dGhJTXZMeGFVZDk4WExOMUcxWlQwV0N5ZlpKdDl2bVpuMlBaeXNkQVhHMlFIRFppLXIyYXlEUTNDakl2dGFLcXBTdU1uVlgyRnBSalJCRFJwc1g2LUhtSzdOVlZ3U3RwaVN1dVp4UGlPaTZmNmY0M1UyX01yb1RtX1k1UE1yZWx0YWZMbnNHMk55NlVPTklKLUs0bnFQaWE5VjZzdG5WQ0EwWFBlc2pRMUpO?oc=5",
-"s": "Via TT",
-"at": "2026-11-25T16:53:00Z",
-"sig": [
-"expand"
-]
-}
-],
-"local": false,
-"more": 0,
-"cool": false,
-"score": 0.5
-}
-],
+"brands": [],
 "other": [
 {
 "t": "Hungary’s Nesprit announces first close of second fund, already “many times bigger” than its debut fund",
@@ -3585,45 +3131,9 @@
 "money",
 "cool"
 ]
-},
-{
-"t": "Hungary will not participate in EU’s funding of Ukraine – Magyar says at press conference with Zelenskyy",
-"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLUVEUUFoVDhhMzFpa0IyWHUyQk82VlRjWU00THpoSTBHLU9WUXZ3dUI5VTNUZjYxallBSUd0aVVodG50SzFpSExOSWFCY2sxXzZjbldiVDNPX1ZjemZpNGMwbXhzNVczUFNjbEVCSzJVTUsyWHFHQW1tUUNCTTVoUlB2Rnk2elEtU0hnMzBZNUo2WFNRMHphNWlQemVZX3o2ZEcxaTQ0dExFZF9FRExFMnAwTzhtUTV4Mkl2eUJkZEQ0bmpPTmFyMDRMa3LSAcwBQVVfeXFMTS1FRFFBaFQ4YTMxaWtCMlh1MkJPNlZUY1lNNEx6aEkwRy1PVlF2d3VCOVUzVGY2MWpZQUlHdGlVaHRudEsxaUhMTklhQmNrMV82Y25XYlQzT19WY3pmaTRjMG14czVXM1BTY2xFQksyVU1LMlhxR0FtbVFDQk01aFJQdkZ5NnpRLVNIZzMwWTVKNlhTUTB6YTVpUHplWV96NmRHMWk0NHRMRWRfRURMRTJwME84bVE1eDJJdnlCZGRENG5qT05hcjA0TGty?oc=5",
-"s": "Ukranews",
-"at": "2026-11-25T13:45:01Z",
-"sig": [
-"money"
-]
-},
-{
-"t": "Company of Heroes 3 - Official Operation Torch Launch Trailer",
-"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV3BLalV5c1o5UVRvRGdBNWViODVqZG1KcVFySGZ0eEVLNW1hRzJKNzgxMm83UklHYldzdWdpdllFOFVJZzlqNU1pSHI3cGMwMXpLOUhBeGVxcC1nUVRhZ0JKQ0Q5ZGZpaGEyamRFNDR5VEEtdDNIbGhDbTdoQ09DLS0yakdYTGIyQ25VSG1LUQ?oc=5",
-"s": "IGN",
-"at": "2026-11-25T17:00:00Z",
-"sig": [
-"expand"
-]
-},
-{
-"t": "BrenX to Host Investor Webinar on Europe's Planned 1 Billion Euro Industrial Heat Auction and Recent Business Developments",
-"u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMFlLOEVZaHAteGQ4U3lMS0xaeHE5aFFySWludDYtYWtOTGJWZldIM3VkeG9QX3d2aUxNWjhSYTRDbWwxazNJVmN5MHljVkRBcWFCdHJwbzJodkQyZ3ZZa1J6QWY2dWFCOHJ5RVZKOTE2WWd0b1ZYaWtsbGRNZEE2ZC1sNkNVVTNhUzBuZXl2UTNCN2g4V1djaF9pZ3NnTWxDWktaU0FUcnBkVV9NdkxHaHpEX0JlaFB0dk40REw1MTZXalRoSGp3UnI0NElzNkJUYm9iMERfcnRkQzlqbURBWms5U19kMXpnTmFTX1I5a1Bhd2pLQklBbw?oc=5",
-"s": "TMX Newsfile",
-"at": "2026-11-25T13:30:00Z",
-"sig": [
-"money"
-]
-},
-{
-"t": "CanCambria Energy Announces Listing of Warrants on TSXV",
-"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSHk0Q0F6aVpObGFUbm9lWDJCcnprM0cwWko5eTFOUE85ZFZKa3hENGtLNVU4NmFxWnpqejZVdjF2OE9uVmpXLVR5VnU0RVhTLUR4bzJNbEtyT0ZzRzFrSDVUM1g5N0htcFRMSFM2ODhfMWVWTkhkWGZYZElpQXdOcDgzdXJSdHV4TG9KN2FPV0NYRHpraUFvbzF3ZUIteENGNkFKc2VJUnBYM20zcnAybE9id0xSWnNwcUE?oc=5",
-"s": "TradingView",
-"at": "2026-11-25T12:00:00Z",
-"sig": [
-"money"
-]
 }
 ],
-"n": 2
+"n": 0
 },
 "UZ": {
 "brands": [
@@ -3647,7 +3157,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 2.15
+"score": 1.82
 },
 {
 "b": "Hyundai",
@@ -3690,15 +3200,6 @@
 "sig": [
 "expand"
 ]
-},
-{
-"t": "Uzbekistan connects investors with 225 local manufacturers through new platform",
-"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOGs2bDYxWUJ1UFlqbTB0NnJ0OF95MzFsN0E3enNKUTNiZVFNRC0tQUFQdk1KaENacmZLejF3TG9nbnd6SDdzUFc2RkRySnRVQkd3TlJqZ0pWamI5d2J1MXZiZVQwV043VkVRc0tBeGluN29WNmxtZ3dMcFhrSmx4ZG5FUjRKMjNfOE9PNVRkSDE4NnViOEptUGVXQU53aU1NWG5JNzdzVmJPS2Z3QjR2Sg?oc=5",
-"s": "Daryo",
-"at": "2026-11-25T18:04:48Z",
-"sig": [
-"money"
-]
 }
 ],
 "n": 2
@@ -3725,7 +3226,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 2.02
+"score": 1.7
 },
 {
 "b": "Klarna",
@@ -3747,7 +3248,7 @@
 "local": false,
 "more": 0,
 "cool": false,
-"score": 0.56
+"score": 0.5
 }
 ],
 "other": [
@@ -3806,15 +3307,6 @@
 ]
 },
 {
-"t": "Hagag Energy expands natural gas distribution infrastructure in Romania",
-"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeXV2V0hUUnhkWWM3bGFjd3BoZFFVQldUUW9LZ29WRE14aHFJU19rbEQzUU0xRzlVa29KdWhkN2hUYzNTVnlyejY5elpPYWZWQXBSbzU0NlVFM290UTdVbnBzY0tOTFU0WURVLUxCVGRXSWF0QWxMWTRUSk5xdktDQkt3TWxkYXB5Y3c5VllzN2pQeHg4SnhTNHFla25WUEZsNlRJX1pXT195aW1xMmc?oc=5",
-"s": "Romania Insider",
-"at": "2026-11-26T07:11:56Z",
-"sig": [
-"expand"
-]
-},
-{
 "t": "Romania's Sphera Franchise normalised net profit drops in Jan-Sept",
 "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc29mU0sxM19VMlNWMFZjUTd2SHctc3JMTUZXakw1M1B0bkRmUUo3Wm0xWld3dkhaRHl3bGZhRVBtdjByNmxKZ2RiajJ3YUl1bDk5MDJmTk9vLWU1NlFxLTZCeW1vV3ZSNWI3clF3c1pGNGhGZnJ1MHhlQ1hGdDEwUC16UzBHS1NyYXZMZENHc2RqRzlsWjUwWk5FQ29aNDg?oc=5",
 "s": "SeeNews",
@@ -3833,12 +3325,20 @@
 ]
 },
 {
-"t": "eMAG increases stake in Flip to 90% as recommerce platform expands across Southeast Europe",
-"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTEY3czlOWHUtcS1VVUxCcl96VE94MjRTRDZJVmozVnBjM28yNWk2dlVRLTJXdVA3S09ITFR2czlQY0ZzRUpTMDN6ejJQYVZZbDN6UHFUT0JyWXJYcElOTHV2M0ptZ1I2VUZKQnNYdFpZZEpfbWZZVjBzN2U0bkxkYlMyYktrdjdPZmhVb1Vabi1OVkxiVnlvOS0tOE1zU2VXMVpaUS00MXlCaUFaSW55dEpOZVRMS3haLWJFVkljX2JzYWxkQmRRR2NLQk8?oc=5",
-"s": "Business Review",
-"at": "2026-11-25T08:06:05Z",
+"t": "'No. 1 in Ballistic Plates' Welcron Company Limited Expands Export Reach With Armored Vehicle Protection Equipment",
+"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MOTYzZVFlRjVKc0FWYWhSaDRYRkJ5VUJPWHJvcTVUb21MQ0ZwbDlGUGlQajBxZHBKM05DZUR4alNDX1FFOXVfSXdiNzltY1dBVUZ1M2F6SVQ?oc=5",
+"s": "파이낸셜뉴스",
+"at": "2026-11-30T01:35:32Z",
 "sig": [
-"expand",
+"expand"
+]
+},
+{
+"t": "PPC signs major acquisition deals in Romania, Italy",
+"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaFlHY1laX2RrMEVsTFl6MWJaaHg4SjZhVDNrdmRFQkNuVExkNVdGOS1zaGNvNHZIU1RDWUJVMWxKUHpCWkVLVjQzcUtqbTNjREVxYzBwTUREaEJwdnlscmZPVW9uMjZsUkJBVGVtUF9KSk4wMHBvak9NYy1hNXhtRkJvY1E0NWxOMWZpbURR?oc=5",
+"s": "Balkan Green Energy News",
+"at": "2026-11-26T15:58:00Z",
+"sig": [
 "money"
 ]
 }
@@ -3867,7 +3367,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 2.44
+"score": 2.11
 },
 {
 "b": "Tesla",
@@ -3889,7 +3389,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 2.08
+"score": 1.75
 }
 ],
 "other": [
@@ -3898,15 +3398,6 @@
 "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdmdVcWpLbnNjQWtKRzZVWjhjRHQyaFRkVHB1aGMyUkQ2dGdLQXNBYlRqQWh4RHNFRkxJbVJTa1NPR193RU5DcldaMFNqYkQwak9VVDZ0OXVmQUxMZk01NDNnbXdnTUZMck1fUGxaTXR6b1pIdldUMnc0cHk2TF9rdjU4Rjdwd3B6VzNjZmNpSHppYkxVOEE?oc=5",
 "s": "defensearabia.com",
 "at": "2026-11-29T22:24:37Z",
-"sig": [
-"expand"
-]
-},
-{
-"t": "EXCLUSIVE: Serbian light aircraft manufacturer Aero East Europe unveils prototype of Sila 950 C, their first four-seater",
-"u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQk5raTRlN1IwR244bUV5UGVhUEhMY0hoMXdjY3hZeUFoNXhPbkstYUR5UUQ0Tzh0ZTdmaDUzd3VrMjZGTTNJOENKaF9mMnVRQzVXSlBjQWJlZWZjRTNtbFZwZTBFYWNWeTBKTThCaUpaMzduXzRqY3VwT3BTMUJ3UFJWc2tNTFh3LVRURlZUanVBZFVLd2hjbC1pTHJIdzdGeWlXVHg3elF1WmYwUjdQdS1ROHY4ZnpBTTFydzhZN0poSHpBSzZpNFhzSUVYSGhTUjAwdXZuY05HUzAtdEtLVmVnRU1WeWx2?oc=5",
-"s": "Tango Six",
-"at": "2026-11-25T12:02:32Z",
 "sig": [
 "expand"
 ]
@@ -3961,6 +3452,15 @@
 ],
 "h": [
 {
+"t": "IBM ends US visa sponsorship for consultants, offers India roles",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaDJXcGhaNTZWQTg3OTlKM1NJTVZZMXdXOS0xbFlTeXRfVnVKcU4yd1RkZTFTaWx4NkZydHR1elhOeDRMLXoxUTJ3SzBmbVFPbUtUYWllQjUtbm8yTVZLTmlKdnlIQXBJTXBOM09QWEpzNDNheVBMR1E1N0pDejNzcm13TlQ0bDNybkFfaF9VdVFwaW9tUmY0cnB0amYtVFE3dWtJY0t3alVuZkpSbVhWQQ?oc=5",
+"s": "TechGig",
+"at": "2026-12-02T03:11:15Z",
+"sig": [
+"sponsor"
+]
+},
+{
 "t": "‘Relocate to India or quit’: IBM ends H-1B US visa, green card sponsorship; what it means for Indian techies",
 "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaHN2Y1B0SnFPclJtMnhfSkpXV0tZRnlaNWRuY0hFMTVPOEZaRGxCbjFRSGFnTHMtOFAwTFpHQjg1ZDBRNkFkMUxpMFpXMEIyV0lmSWhQQTBnRVNRZ1BIZVduYXpkUTZMLWdVLWpnTFZkd0JlbTQ4VzdUWFd5cm9iZnFuU1psRnRfUW1ZUXR6MHNBZTRKaGt5NFdHZGVFSU5JdTgtRmwzODZVcTdpYmNDQWVIVjk2NnBuUEZIMUR3NUNUdEM1QkZERnEtV2hTcFAwcVVlWDdNb3BaUmJmNWs1RmxrTDVkZV9YRENLS3haT0loNG1Ba3fSAfsBQVVfeXFMTm9nd2JkSERkdkFORHRKU2hRWXNnZW4tZWVhZXBzLTlQT3dpd21xNFc1dTNMQjRIc1hZV2JMTW5RMHJjTmd3YXJJOVhOUGdkT3FaalFOeXRPcWRTQ0RnOHR3NkEwM245VUoxUjJmTkRlWGNWMFJQQl9nZ19sSVdyc3NUVDlidlF6b051b1pielh3c3FPaVRhVVpBQmNNc1pqaUtGZHBnOWJDN0ZTQTFSWG1VS1Voa01xOXRiWjEwcW1wLWRrQVkwQTVXSGZNVjVmMnRMSzJuSHJXejFvZ1p6eHY5MUszaVo4UVk0T3FlZi1OOHJYbERzR2tzTWs?oc=5",
 "s": "Livemint",
@@ -3977,22 +3477,142 @@
 "sig": [
 "sponsor"
 ]
+}
+],
+"local": true,
+"more": 7,
+"cool": false,
+"score": 15.43
 },
 {
-"t": "IBM Ends US Visa Sponsorship For Most Consulting Roles, Gives Staff Relocate-Or-Exit Choice",
-"u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYk1XVWY5a05vblFFSHZIVU5VSkZadkFyMzN6cGRKdHVmM2J5Wmc1MElMcDlWd2w4WWhSeUxobHE4bnVhc1U3aWdqODBmTW9Za3BjeE40blVDNE9MSTE5cUhybkVDLU05ZjBHUzllS2dTUEJINVd1VTR3SXMwWDliVDFlbDhFWDNERDZLYlFhUFRrdVlPSW1aMThVTlpvdnNXUklVekNsMVRQZGhmSERGanFzZVBlX0tOaEhhTlV2YmkzT093SVNHTmVTWUdRZkhsV3JtWdIB1AFBVV95cUxOYk1XVWY5a05vblFFSHZIVU5VSkZadkFyMzN6cGRKdHVmM2J5Wmc1MElMcDlWd2w4WWhSeUxobHE4bnVhc1U3aWdqODBmTW9Za3BjeE40blVDNE9MSTE5cUhybkVDLU05ZjBHUzllS2dTUEJINVd1VTR3SXMwWDliVDFlbDhFWDNERDZLYlFhUFRrdVlPSW1aMThVTlpvdnNXUklVekNsMVRQZGhmSERGanFzZVBlX0tOaEhhTlV2YmkzT093SVNHTmVTWUdRZkhsV3JtWQ?oc=5",
-"s": "Outlook India",
-"at": "2026-11-27T02:53:37Z",
+"b": "Honda",
+"sec": "Cars & motoring",
 "sig": [
-"sponsor",
-"cool"
+"expand"
+],
+"h": [
+{
+"t": "Honda eyes India for EV expansion, ditches US: MP Milind Deora",
+"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYmUzampVa1E0UHBMcEx6YXAxVDJMUG8tWDZQZXBGc3hnTmJFYXdKWGFDRV9vNlRpaWtTMWw2RzBZV1M5LW15c2RDeFkzT01UMTRjclpTSkUzTkNjckZONnlvUG93LUFrWG1SZS1hTTdySXFlaFltaGpXQ0NxUUZTWDdwaUp2VElGTUFxY3JFaTU?oc=5",
+"s": "Telangana Today",
+"at": "2026-12-03T07:02:26Z",
+"sig": [
+"expand"
+]
+},
+{
+"t": "Honda Cars Looks to Accelerate Business Expansion Plans in India",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTTFCaDg0blFWeEg0YTZfWGJaaTZsWVBfa240b2ZjTXktQ1VMQWhDbU00V2dIZ3N3U0pja0FoTk1BOXllUjhqQnRpLVd3SUQ4WFF2ZUtKNUFHNXZYay1FbHl5RnV6c2R1V1o3cENvSTVTN3ZLcGV3cTUwM2pWd0pNZ01jSFk0MEJxOEIxOUw1TjBnY3J2bks5Z1hwVG1raXhvdUNDTtIBrAFBVV95cUxNVU10MlpnelR4bDJlYUd5TTNPTVlweUxteVBmb2RxZkJvTGxXRXdmTUpiOV8zQXVOOEt2ZTFDM1BzOVR6VkxNYXJCQnExdTcwckxLNklMNllhOGpPOVU4Tm9wX3FhUjV2NFhxbGVISHpkNm5BYndkdV9JODdxdGJnbFVPRDREdUFMT21iV2l6YVlWNFJQM3hLZ2VwR2pmS1dISjlZbmhUV2F3eHBz?oc=5",
+"s": "Autocar Professional",
+"at": "2026-12-02T08:56:08Z",
+"sig": [
+"expand"
 ]
 }
 ],
 "local": true,
-"more": 11,
+"more": 0,
 "cool": false,
-"score": 21.47
+"score": 6.7
+},
+{
+"b": "Coca-Cola",
+"sec": "Food & drink",
+"sig": [
+"expand"
+],
+"h": [
+{
+"t": "Coca-Cola launches zero-sugar, zero-caffeine beverage in India",
+"u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdFNNUDhTTFZFTGhBUThubmpJblFuRE1hc0RNRmRSUzJsX3NEbmFOZWIyUkRlelJWRWFkVG1MeFpqZUpjbWVDOVRQVWdDVExDd2JKQUhub3JQVlcwX19oZEJoWFl5LVlwdnRZZDQ4LVJzV1RDeTdyMEZraVpKN0VCOE9ZS3hiTnViTlhVXzJVUWVEaGV2c083N3FqVFYtLTJhaWVXa2VTOUtQX2xTR1llTllDRmhQbVFuNXNpRjRlcndLOFYxV0dWamYyNFlmWUlaUDJQOXFLRkZaTDZRZDRqVm9rakpONU05NllSRktVZG1FUjU3NHpETkJvclZTRmd2QjJN0gGIAkFVX3lxTE5RREhITS1wTm9Pd1B2UWJUR1kwR0xJdFVjS2pGemZDWFVTQUZ2LTNQV29YMXhzSE1zUWN2TFhDeTRjZDhUV2taOFJQaWFGOHF4WVpxUGVjWTRuT2VPMGFNNk1FR3lxM0wyWGFsRmtKX0pZZW5PUzlsQlJRelVnZlpEcUNweVVzVEdGR3lNbEhrbWdTa1o3Q1VQVWN2Qjc1T012a2p6bkpSZ3NPTmprZlNQeVlfaTYxSW8wLVZ4RDBHUW4wajFDWHZiaWZ0QjE1LUc0X0NqOEt5ZHZEVTdJNG5Rb29ITHpTVVNudzJJdWFyaHpaNEtVVm94YVNSdFE4SDZDQmdwcnpXUA?oc=5",
+"s": "ET Retail",
+"at": "2026-12-02T16:27:00Z",
+"sig": [
+"expand"
+]
+},
+{
+"t": "Coca-Cola Launches Zero-Sugar Zero-Caffeine Cola in India via Zepto",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSnpiWmltRjRHUFdYNEVoams4T0k2Rnk1ekNKbTlleFE4SFl4bi00M1J5cE82cGJpZ3k2dTViNm5UUDhyckNtZ0xQTHlDblE0a2FtekRQMEJYWlI1SWRpZUx5RlBhLVlJRVpQQy1PNF9jYTNDMHJhTmgwcnloNkFuRE5EU1BiT2dNNW9xQmpROGxENy04b2Q0UDNEYmp3VnpEU3BXeGpqX2VfWm5kTnRkU0tsbF_SAboBQVVfeXFMT3JEYXlicTFmSngwbndHQjBxcDVuWFFaaUw4ZFVVMzBiRjZCWWlLemJVUUZnTEhkMENSOUE0NlZYWXZOc2JOYXVFOEhYcFluWXJrSzVPM2lGLWhXUVA5M3N0UC1FdDJkWm1TcXd3S2tWZENhd1pQei1jeTB0cVViVnh6d0VieEUwc0ZoWmpXM3JnU2FGbmR0WnZhS3pfMFlsdkJwWnQxb1FoUkVHcFM0aExZd1hVSS1zQ1hB?oc=5",
+"s": "Storyboard18",
+"at": "2026-11-27T08:01:02Z",
+"sig": [
+"expand"
+]
+}
+],
+"local": true,
+"more": 0,
+"cool": false,
+"score": 5.01
+},
+{
+"b": "Carlsberg",
+"sec": "Drinks (alcohol)",
+"sig": [
+"expand",
+"money"
+],
+"h": [
+{
+"t": "Carlsberg India IPO: 30% profit growth, 44% capacity expansion – What Jefferies says",
+"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSklqY0dGUHFuUHAwc0NDcF9iRFM5R2dBLUxPQmhiVG9oaVBibEFtZi1JOGdzWW9SUVcxdUh3Q1QtbkdOTmYzWGdzU1NPV21qeEZpajJ6dmloaUNndDh1V0F2dHNzZnJVRWpxR1lWU2dwRGNzUTV1RFJTQ1Z5YjNKYmRFd3N5bDEyMUVYR1VaeFY5djRLTUhsVDBGUzBaMC04TGFnbGYxRjQ0RGRKeHVwN3J4Wjk1MV9jbG5zbUduY0twOVdDVmowbk9RTC1lMjNGWlHSAdgBQVVfeXFMTWJfLVVPZ04zSHdqMkdVa2t5Z1ZFM094Y3hiU1hPZVFqLW9sMDJVUm1FQzJFQjBwVlVWZi1OcUNLQ1BlNV8zM2dHU1FKN0pRZzV3TDNtYlNSd053aHpmNjNCbkUwcUI0alFRdmM0akcyQXpwU2xqRGRRU1VrNUZTaUdnbGFIWnNiYWdmV3dRNHUwaWUxdVRlcWRvZG1acVdhc1RWSl8wd0p6czA3MzI0NmI4dFJGUG5JUU5Pbl9hMWFZRnUtMlc0VnpYc1lhakZCTF9EendpZEFI?oc=5",
+"s": "The Financial Express",
+"at": "2026-11-27T08:21:38Z",
+"sig": [
+"expand",
+"money"
+]
+}
+],
+"local": true,
+"more": 0,
+"cool": false,
+"score": 3.21
+},
+{
+"b": "Lenovo",
+"sec": "Tech",
+"sig": [
+"people"
+],
+"h": [
+{
+"t": "Lenovo Appoints Shilpa Marodia as Marketing Director for India and South Asia - Global HR News & Updates",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZk1CVm9hRms2d1hXZGNTdmwyWXBLMW9ILTdUbWxyZlUxNmhuSnloZXJvSkxwblJDdktxVUVtTkNfa2VXMlNON0d5QXF0a0M3WGRpTXB3RTBIMGM0Y01KWFFKQUFsVmQ0eEVrVHhHV0pNQlBHRVNvZGVod0dETmZqMHdYbWtsVi1lWkwyT3J5cW11cXA1QVFReTkyQWMxZw?oc=5",
+"s": "https://hrtoday.in/",
+"at": "2026-11-28T05:40:28Z",
+"sig": [
+"people"
+]
+}
+],
+"local": true,
+"more": 0,
+"cool": false,
+"score": 2.47
+},
+{
+"b": "Air India",
+"sec": "Airlines & travel",
+"sig": [
+"money"
+],
+"h": [
+{
+"t": "Beyond the IPO tussle: Tata Sons clears Rs 29,000 crore funding push, Air India gets lion's share",
+"u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMkxheWc2RzJWR1JNVVU2TGU2dDBXOTVhTjRoakc4SnktSjJ5RV8zaFE0U09pOXVHdkdDN1E5VkZZUDNORmN1SFBpNk5DaTVEVG5PRnlqOVdQalM4ckdSS3ExY1JEWE9jWEUyTW9icFptMFlXWlpDQXlTRjhmdDJ3TFR2Mi1NVFh2SENCRUV0RG9wSUZxT3pyS3phVW9nZ05rYTdYT0p3R25IUjcxcU9xWHBzX2pZVlYxT0hmYloweXBxclFOaEF6dlVKSzc3YjZXUDFIeGxBdU9oRFVsUHJYdNIB5gFBVV95cUxNeHhGb3lENHdDbndMa3M2bi1ONzZRVmx0SnZLdG9hRTFiWmxJdDg1QnkyRVdDYzRRbE5MUkRaY09jZGFpUWtncVNIT1NGY1FlS2FPS2Etek1jMmdWQnZwQ2FEN18tbHRzUWxacFBoTXJEclU5M2o1SVVnaU1ydlE2bFZ3YThQNW9jY0QwdTZMdEduLUhuYXBzOWEtdElpUVdyYXJFOXAwdUVXajU0NEFsRlllNDdMZ1pmQkpvU1JPb1NfYlRsMloxMWRLWVpBdVY5aTAwRDFPVXdSRFZvUXptZ3hNbGFsZw?oc=5",
+"s": "ET Now",
+"at": "2026-12-01T09:13:58Z",
+"sig": [
+"money"
+]
+}
+],
+"local": true,
+"more": 0,
+"cool": false,
+"score": 2.42
 },
 {
 "b": "Visa",
@@ -4020,162 +3640,115 @@
 "sig": [
 "sponsor"
 ]
-},
-{
-"t": "IBM Consulting ends US Visa and Green card sponsorship: Three weeks to decide after green card sponsorship ends",
-"u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQ2IzSTA3WDlmX0o1em50TFN4cE1MeDZxemctRGpxYnN5ci04WDJ2N3BLSTcwbURvRkNVcVk0WUFPRlhoZHVSbjRzWm5vQTk5eDJscm5SazZMdUNleDZMUnh6ZVZudi10M2FtY3V3WGM5NGMtUFVPUHlLaUc4UGJmN251dzNmVkY1eGxrZVZtQ3N3b21wTTV3LXVDd1BVcVBNQkZXdkx0NVZqTVB4eGVuVElEcUhrbFl3NTJJcU5BSXZ0X1F6bHowdUJlbmdJd0x0UTZkeE16bjFCemFoaDRxMXhCMk9Qd0x1ZDFjUWYySWMzRHl1Y29xR2ZUdjAwclRlZ3c?oc=5",
-"s": "Education Times",
-"at": "2026-11-26T07:42:00Z",
-"sig": [
-"sponsor"
-]
 }
 ],
 "local": false,
-"more": 1,
+"more": 0,
 "cool": false,
-"score": 5.29
+"score": 2.25
 },
 {
-"b": "Carlsberg",
-"sec": "Drinks (alcohol)",
+"b": "Unilever",
+"sec": "Beauty & consumer goods",
 "sig": [
-"expand",
 "money"
 ],
 "h": [
 {
-"t": "Carlsberg India IPO: 30% profit growth, 44% capacity expansion – What Jefferies says",
-"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSklqY0dGUHFuUHAwc0NDcF9iRFM5R2dBLUxPQmhiVG9oaVBibEFtZi1JOGdzWW9SUVcxdUh3Q1QtbkdOTmYzWGdzU1NPV21qeEZpajJ6dmloaUNndDh1V0F2dHNzZnJVRWpxR1lWU2dwRGNzUTV1RFJTQ1Z5YjNKYmRFd3N5bDEyMUVYR1VaeFY5djRLTUhsVDBGUzBaMC04TGFnbGYxRjQ0RGRKeHVwN3J4Wjk1MV9jbG5zbUduY0twOVdDVmowbk9RTC1lMjNGWlHSAdgBQVVfeXFMTWJfLVVPZ04zSHdqMkdVa2t5Z1ZFM094Y3hiU1hPZVFqLW9sMDJVUm1FQzJFQjBwVlVWZi1OcUNLQ1BlNV8zM2dHU1FKN0pRZzV3TDNtYlNSd053aHpmNjNCbkUwcUI0alFRdmM0akcyQXpwU2xqRGRRU1VrNUZTaUdnbGFIWnNiYWdmV3dRNHUwaWUxdVRlcWRvZG1acVdhc1RWSl8wd0p6czA3MzI0NmI4dFJGUG5JUU5Pbl9hMWFZRnUtMlc0VnpYc1lhakZCTF9EendpZEFI?oc=5",
-"s": "The Financial Express",
-"at": "2026-11-27T08:21:38Z",
+"t": "Secret Alchemist Raises $6 Million From Unilever Ventures And DSG",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CV1poNVlhbXpGWkluOElQQ1NsUi1OVXh1bHFPbXBMVEJEZVlmTUUyZlAtX0xYQXBwTm1LZHJCUEh0R2xTRXkzY3ZvaHFwbTVQYXdCX0FoY1ZwYk4yVmppY2EwRzBneTI0LTZIa21yMlMyUDJMMnc?oc=5",
+"s": "Business Connect Magazine",
+"at": "2026-12-03T07:05:30Z",
 "sig": [
-"expand",
 "money"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 3.53
-},
-{
-"b": "LG Electronics",
-"sec": "Tech",
-"sig": [
-"expand",
-"money",
-"cool"
-],
-"h": [
-{
-"t": "LG Electronics India falls 3% as parent launches ₹2,320-cr stake sale",
-"u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVmtDN0wtaHlZTkNSLTRHeERLUU5CSTU4RG13Smc0SVdydGp5bjVob013NHFCS0RLaTJhbklDWE9mUHlfVU9TblJHMlpHRFQtMXpHWXVBRV8xR3FDMGx4cnRvbXRUVjY0X0ZoRUxNM1dlSDd2R2N6REJuVmFEcG0tSEhZc1l4Tkw3Qm1Rc21WR3RicFVqNWF1Mi10UklPcndxX2ViVjZXTGJQaFdjLWgxaXVQVWxrcUpjX3NBSEtHNTctemc0cU4yb0xNMGY3MWPSAdQBQVVfeXFMTmFtU0p1WW5CVUJlemVxVDROSkdhaEdET1hUR0s3TUxvYjd1WmgzMG1LbGhwYVBnal9yRlJ2V0pQQTZCS1RXa014QXNqN2YxcnBUcjdDNVZXc1Jxelc5WDlDbF9NbGVGTXlmdE9qdzkyckN3LWwzb1otV2V4OVRoVURETkl0ajFPdzZwMmpjazhabmY4QlBOdURnLVV5NTRJY2d1cUU3ZHVqYXd6ZzZHZmR3dFhZUWVpdGUtRWdoZzBHN3RuMW1UTzJwWHl4RFgtSUp5RkM?oc=5",
-"s": "Business Standard",
-"at": "2026-11-26T03:58:00Z",
-"sig": [
-"expand",
-"money",
-"cool"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 3.18
-},
-{
-"b": "Lenovo",
-"sec": "Tech",
-"sig": [
-"people"
-],
-"h": [
-{
-"t": "Lenovo Appoints Shilpa Marodia as Marketing Director for India and South Asia - Global HR News & Updates",
-"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZk1CVm9hRms2d1hXZGNTdmwyWXBLMW9ILTdUbWxyZlUxNmhuSnloZXJvSkxwblJDdktxVUVtTkNfa2VXMlNON0d5QXF0a0M3WGRpTXB3RTBIMGM0Y01KWFFKQUFsVmQ0eEVrVHhHV0pNQlBHRVNvZGVod0dETmZqMHdYbWtsVi1lWkwyT3J5cW11cXA1QVFReTkyQWMxZw?oc=5",
-"s": "https://hrtoday.in/",
-"at": "2026-11-28T05:40:28Z",
-"sig": [
-"people"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 2.8
-},
-{
-"b": "Coca-Cola",
-"sec": "Food & drink",
-"sig": [
-"expand"
-],
-"h": [
-{
-"t": "Coca-Cola Launches Zero-Sugar Zero-Caffeine Cola in India via Zepto",
-"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSnpiWmltRjRHUFdYNEVoams4T0k2Rnk1ekNKbTlleFE4SFl4bi00M1J5cE82cGJpZ3k2dTViNm5UUDhyckNtZ0xQTHlDblE0a2FtekRQMEJYWlI1SWRpZUx5RlBhLVlJRVpQQy1PNF9jYTNDMHJhTmgwcnloNkFuRE5EU1BiT2dNNW9xQmpROGxENy04b2Q0UDNEYmp3VnpEU3BXeGpqX2VfWm5kTnRkU0tsbF_SAboBQVVfeXFMT3JEYXlicTFmSngwbndHQjBxcDVuWFFaaUw4ZFVVMzBiRjZCWWlLemJVUUZnTEhkMENSOUE0NlZYWXZOc2JOYXVFOEhYcFluWXJrSzVPM2lGLWhXUVA5M3N0UC1FdDJkWm1TcXd3S2tWZENhd1pQei1jeTB0cVViVnh6d0VieEUwc0ZoWmpXM3JnU2FGbmR0WnZhS3pfMFlsdkJwWnQxb1FoUkVHcFM0aExZd1hVSS1zQ1hB?oc=5",
-"s": "Storyboard18",
-"at": "2026-11-27T08:01:02Z",
-"sig": [
-"expand"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 2.03
-},
-{
-"b": "Uniqlo",
-"sec": "Fashion & retail",
-"sig": [
-"expand"
-],
-"h": [
-{
-"t": "Uniqlo eyes faster expansion in India, to increase sourcing for local and global markets",
-"u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQU9WMVhndWx3VUJrMkRxeDZmWFVidjdqeU5kTjlab21jWW1zdEU5YzNDZXExMFc3TkNOVjZJYzRHbERybk9CeUJUV0xULXZ0UU5oTmhoU1lMYUJEN0NucjFpMldYeUdTY3d1djV4S21xenRXUVRnWlJEZkV3N0ZNTDJLaDg1MXhONldZci1tUUlaRktsMnV3OVN2enZDRFBxRVlLNzIwR0Ewa0lwZzktTWNUenpxOHVrbk9abnRKbmtBal9xUlBxU3hfekhoNTFkX19ZMEppdnRlOXktUndiZEM4emJoamx6WERYVFVDd0ZCYVpNT2JKd1NPeGpKMTDSAYQCQVVfeXFMTlM0R2d4SE5zOEpHLWJUVGd0S3N0THJvSVExRTlVT0FXV2tEZXdPX1hxWG1NM3hCbkV3cTRMYVlyVXhHbWpDdDdOd2dEOXVfLU9wZ1R6NE9Tbi1HaDRueEZKZFBfbmNrbjBNS0dLQWZmbFFmU2R6bkJwN0JOSDBUY2JObUpnaUc2Q0VSUFoxTkR2SHV2WUtNdnV6TFVZYndGaXBYWlpWTkw0SURBOUloX29mUkh5RzV1SGFuZnNzMkpnaXktZGJ0X1MzRFltV2g1ZVZHaHdhdVJKZFlsOUJmMEZLZDNWQ3dXbXZXMGxpbm9iSmNjR25ZVlpuUEpjWmVNOXNZZGU?oc=5",
-"s": "ET BrandEquity",
-"at": "2026-11-25T11:51:32Z",
-"sig": [
-"expand"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 1.47
-},
-{
-"b": "JSW",
-"sec": "Investors & funds",
-"sig": [
-"expand"
-],
-"h": [
-{
-"t": "JSW Motors launches brand identity ahead of December launch",
-"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81NmhNMVptMFl2aXl2QXpyZmRCNWQxM1ZZV1ZyZUhJal9HNWczVktPcUFwMV91MjE1bG11TkgxTG5uT3RjZnFfRVdjTlNrTldYWlZrdk5odUlqNWJtY2Z5WVpxNUtpaWlia0J1YUZ4TWFzbGlmVlJfUmNrSzUwUGc?oc=5",
-"s": "Manufacturing Today India",
-"at": "2026-11-25T06:38:16Z",
-"sig": [
-"expand"
 ]
 }
 ],
 "local": false,
 "more": 0,
 "cool": false,
-"score": 0.5
+"score": 1.49
+},
+{
+"b": "Prada",
+"sec": "Watches & luxury",
+"sig": [
+"money"
+],
+"h": [
+{
+"t": "Prada Group becomes 1913 Group after Versace acquisition. Here's why",
+"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNTk3RmkzNnFvVTZSZnQ0RjdRemtfVUtwcThwSFpzQXgxdUZUOGN2UlRLRlVHUDFqbDVmcWZYZFBuTWw0U0dQRm9aSUIyZVlFVnBiS29uYUtyeGJnR3Nia1VaQkZ1YzYyVEVLb21JME9vajhtRlpQdFVheVZSMVdUNmlZVi0xNmpnUW1ZMlluUmhIM19HcGkxVDlPVUpRZWtaSTlnSXdUVXVSaW5lWVVISXBtRmxqUXRCWDcyajlwR3BrTEpFd3lHUkNR0gHKAUFVX3lxTE01OTdGaTM2cW9VNlJmdDRGN1F6a19VS3BxOHBIWnNBeDF1RlQ4Y3ZSVEtGVUdQMWpsNWZxZlhkUG5NbDRTR1BGb1pJQjJlWUVWcGJLb25hS3J4YmdHc2JrVVpCRnVjNjJURUtvbUkwT29qOG1GWlB0VWF5VlIxV1Q2aVlWLTE2amdRbVkyWW5SaEgzX0dwaTFUOU9VSlFla1pJOWdJd1RVdVJpbmVZVUhJcG1GbGpRdEJYNzJqOXBHcGtMSkV3eUdSQ1E?oc=5",
+"s": "India Today",
+"at": "2026-12-02T10:20:19Z",
+"sig": [
+"money"
+]
+}
+],
+"local": false,
+"more": 0,
+"cool": false,
+"score": 1.23
 }
 ],
 "other": [
+{
+"t": "Signatureglobal (India) Limited (NSE:SIGNATURE) Enters Motorsport Sponsorship Agreement",
+"u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNeks3RTYwOXlSRXd6OFNZTE5vSmk3ZlpHdkFjM3RsUjYyYXhTejYwQW9nNmlmT01fYmozQmxYdXJma3Nxc1BKa1dUNlVYZVhKVGdDa0VKVkttbV9zU1FvMzVzQmN6aHFkckwzUEgyS0t4YmFVZllHR1BHeHRsYVk5Ymx6b0JrdFpfUmxpYnE5WDJRdERJS1lMVHNnLTR2QVpuTEExNVk3T0hJYVhwT2oxLUNCeThUSk5zUWp5X0xhSjVZMjR6ZGVma3ZFLTIwVGdub0RyM3ltcTJsN2k3RW5YNnp0VnFRdXM2RTZYWkJaTmUtbklydGZhR01QZ3JnZjJ0cm5sNjAwMFlXVFA0TVY0?oc=5",
+"s": "Kalkine India",
+"at": "2026-12-01T11:20:00Z",
+"sig": [
+"sponsor",
+"expand"
+]
+},
+{
+"t": "FurrMate raises US$108,000 to expand plant-based dog food in India",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONi1vaDRFSXIxc0E1UjBHSG4wSENHdHBhVnlDR2txWXgxWkNNckJ3X2xiSnRBRG0xTlhQVHJTSkpoMGUwMzk1R1BwYlNWZEo2SVNBQXFCWGZmREJjRVZPVmhWc3I5aFBvbFowODB4QkwxR0hqRUFkaUlYc01iMkFCTkltcDhuODFlMkVpbldGM0laNHVrRmFFOGFYTUQyV01nWGk0?oc=5",
+"s": "Protein Production Technology International",
+"at": "2026-12-02T15:54:40Z",
+"sig": [
+"expand",
+"money"
+]
+},
+{
+"t": "Tripura: Matabari MLA to sponsor North India pilgrimage for 75 devotees | Akashvani News",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNFgwMmpHdGkzV1NfSHBiS3I0eVVMcjY4NlpobUZHNDBHMUlTbEJ0X2lEc2laNnRDcWg4YVpOdmxPRVhqZG42bm1KU2dLeVY3TW13emtYLU5iZHFreDdJUGoxOEJWeVJmaDluLVhkOG1SZElRSDVUbGM3VmNQRk1ETm9FbWs5dUxEYWNud3A3NlA3Q1BCcHhtdzRIMEs?oc=5",
+"s": "News On AIR",
+"at": "2026-12-01T19:31:14Z",
+"sig": [
+"sponsor"
+]
+},
+{
+"t": "Who is Nilesh? Shark Tank India cameraman for 6 years now launches perfume brand ‘S369’; brand earns lakhs",
+"u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeVU4a1E4SmxyYmIzNml1MmdxYzVkamFWMVViQkVSa0lDamQ2dFVuaUM3YUI3UEpiNEtrc0E2Wm5iSGhwRVVoZkJGVktVZkNjNTI5UXFNSk9zU2xaVTNoTW9ORWE4bUJkaDRGbzJMei0wNms2YjJxTllsZjkwb2lJYTBwZFlCUEQ5TEtXbVBTSldKUzhKVl9fdE94cHA1TWxYVUtfUHMtNmFzZFRxZms0aDNsWFV0VnJzSHBSM3lMTDk5cUFoMVpfd1lyYlhqczhSTXA3QmFERHEzZnA1U1B5YmQxWVNDak10aloyaExncS1QcHJw0gH6AUFVX3lxTE1tVS05bGJ4NUZPLUQwQ25vS3FqQlFsYk1WQWdvbnJpYkk5M1VmeDZFTzJZZ3ZDZjRtUjVabEFxWW1VU1J2RE1fc0JEemNVTk4xMzZGaFR1M19xTlVmMVhSX3NucVVhbXBuZUpDZF9QdnpHUmh4RHhjVDJhaDd4WXQ0VjNJbFAyNmg1dEZTaUUxNGI2TUhEVi1UNlptVkhEanU4emlTRHpSRmpKUzUwZkJzSDFEZm9xamxVWlZrT0JFblNkVGRzdTc3bGRSVDRITG1HLTIxNHpOMFQ0dkJEenA4a2I0NG5XblIwa1gwaER2R1hjaWU2Y1FBcUE?oc=5",
+"s": "Livemint",
+"at": "2026-12-03T07:18:58Z",
+"sig": [
+"expand"
+]
+},
+{
+"t": "Rebel Foods Launches The Sandwich Factory Pan-India, Bringing a Sandwich for Every Palate Across 75+ Cities",
+"u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMDZpUVczaDVIVm1mMlItLW93NE5nSWdGaW5FX2VwWnNTcDEwOU5RUnlyazI2T1ZsN0lWb19IbFQ5TTJEa1htUVF3OU45RFlMRXpUc00yUlFVVlVqcnBpblBGMWcxcnlmWmV5b2JaeGtvMGZRM2JBV1FBc2hiZGFrOFRBdUtHb0JLbkV6MEdHM1VjNzc5R2lVMUJ0dHU3bkhzaW5CNkFRR3NUaHltSTdoV2dqaWxVdXlYTHNkRWVfdkt3NVNWaFVvai1XODhoNHFnUXpyVEg1SEpwbHRD?oc=5",
+"s": "Passionate In Marketing",
+"at": "2026-12-03T07:14:13Z",
+"sig": [
+"expand"
+]
+},
+{
+"t": "Olam Agri opens first biofuels manufacturing site in India with US$75 million expansion",
+"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVGdpNUZNLVRIc1RDbWxCYjRpTzZmZVFwenllbng0RTR4VnJIOWg3Q3d4dkx0NGl1OXhjNFU3bkJ4SkFGdko3N01zYzloazg2V3pTYURIX1hjdEZubERweGFGaGFvcmk5WDlmamNqMTQ5QmR2Rnl1UHhUajFjMDF6VGZhNmRnQ0RuTWhFNlpybGFTYkVxWHQ4MFQzODNKV1VkU1NrZF9aMElDRGdpbXYyaDN3VXJQbkE1UDFncGd6UUk3ZEROLXM3cA?oc=5",
+"s": "The Business Times",
+"at": "2026-12-03T02:39:00Z",
+"sig": [
+"expand"
+]
+},
 {
 "t": "Airpro Technology India IPO Opens Today: ₹35.64 Crore SME Issue at ₹99, Check Lot Size, Dates and Listing Details",
 "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM0t2UmVmbS1mbUhDYWsyNERDNVBLVlN5VEFVeFNFR1lWYmlWQWJ4VDNZRW45TlAyREdPYktGZ2ozWDRPUnQ1SHFsNGNYdlI3bTZlSTRsYTZuR3pNX1JKYzJJX0NqS3Bnem5rRE51WmlDOEYyWnF4RkhlQ1JWdWRlSUlqbXdvS3VCa0lJdg?oc=5",
@@ -4187,6 +3760,24 @@
 ]
 },
 {
+"t": "AAPE BY A BATHING APE® Enters India with First Standalone Store at Ambience Mall, Vasant Kunj, Delhi",
+"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb19Nc0FOZm01VkliOEV6eDlrMGVqV3F5LTliLXpmbTdvZUV5NWswMlQyZFBrRG5nSjlEdjNIRUZCWllQVmV1ZVhubUtqUlg2UFZQM2hhVllXVlRvZmdLV3ZqNmhVTnhWcEJNcnZOc09iVDRzQ3I5SjlTWWRYa1IwNjhwS0x5STJ6ZERtbEljTmdiYTgxRnZFM0xpaGFLM1FyaEo4aHhrMWFDQ05WTzNPVDJHX09PRHlDZ1JQV2R2azZqQXNCV3VYOUZHTEt3TE8xLXc?oc=5",
+"s": "Passionate In Marketing",
+"at": "2026-12-02T08:43:35Z",
+"sig": [
+"expand"
+]
+},
+{
+"t": "Chalet Hotels plans 50% boost to workforce by 2030 in India expansion: CEO",
+"u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQVdXTTNzSzBTVHRKclZFMTVmNllSMEpUem4wQS1DSmxGaVI2cGpoZ2JkSjZFODRYTXNMNlNPazFORjlWWmFGcXNiZmFZSjhOOVoyZUVUa2pZMHc4WEtHZEdRc1hrX3dIYWFlWEV3V2tKQ3h0MUpJZWtVSmlhbHZrQVBHT1kwV0tzTFRwOExsNVEtNHBma2lIREFTOEJUa01yZ1Z0VVlnWEtsU2UyRk9KVTAtWldQV05nN1I4WVZfMHdoLXY4eUxhOXBjTDVVUFVmQkNKaDhyOHLSAd4BQVVfeXFMTVgyd0NvZlF2bm9iWTA5ZlBmTWluZnV0UU05Z0hfT2JWZ1M0TGRZSkRSdHd1eUpYTEZPR3dFLVM0ck1ydzRXYXNDN2pxU0tJTXR4NVUybkMwRWw2bk5ZTTV4SHkwTmVILTBmbF8yaW9mTkh2TThVMzljRmlyM1pyZzFOX0lreHRLLUtVLW9EbGx5LWdVVnZIX05tRi04ZTY3Q19PMWNUM0dCMEI5VVh1dURMR2RVd2x3VUxFWmVTRUtVc21TYjNFNjBmSjc3M3k1VmhWNDg4SmFuUmhZRDJn?oc=5",
+"s": "Business Standard",
+"at": "2026-12-02T07:30:27Z",
+"sig": [
+"expand"
+]
+},
+{
 "t": "Carbery expands into India with strategic investment",
 "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZDdseWREOUFfSTY1eEdQeWJPOVA1YWpIV3pOc3VHbm1rTGRWZ1RhLU9ZXzZibHJiQTZhc2J4QXFTRHJIM2dVUUV6UXZ1YmIzUUduNko4LWlQTC03UjhEMGJwcWNQN3FrRDNfcnpZWUNueTlQQVhsbmU1Q3hEVDhhZkpXZXNadC1FSWQ0MHZSYmpOSVpv?oc=5",
 "s": "Agriland",
@@ -4195,82 +3786,9 @@
 "expand",
 "money"
 ]
-},
-{
-"t": "Unipro Backs South India Educators’ Summit 2026 as Gold Sponsor, Supporting School Leadership Dialogue",
-"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdXJEUTh0RXpEcl85Z1pZUEE0aGg3NGVsU3Q0SXlMdG1SQUtvTXU3OUU3bHI1cWNLNDhqMVEwWEJkaEV6YTRMTy1IUTJKME9ReTZnSFROTjRIWlNMeUxrdnZVRHRxSWxyRHBPVlp6Y0kySEcwVzRnRy1EOHdtZ1dFTHlSOW5iVnI0Ul9aWGdUVnVrYWFPejFGdzUtWGlCMVFkNDNIeVIxeGJmdkJ5T0hYeWdxb1dMaVRVUEM1SzBaRURDWkc0ZnVEZlpMY2NsNU50blE?oc=5",
-"s": "Education Today",
-"at": "2026-11-28T03:05:16Z",
-"sig": [
-"sponsor"
-]
-},
-{
-"t": "Foodlink F&B Holdings (India) IPO Opens: Issue subscribed 18% so far, 9 key things to know",
-"u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWkM1VVlmWlljMFpnUnFtLXBYVnFBdjVmbWZBZ1JSWFRBSFkxSnh3c3BvaEVLYWtBNmlGRUdrb2dsS0ItYmlqWnBZeUlJRTFsbFJCRHFHUVJjN1lpel9JX3FwTnhNRWM4NHVwNG9ucVIzdGd3YjlJQW85X21oRExjNGh6QkVlYTJLbVZCcmFyMkQ4ejItbXZrM1JCVWJSM3N2NFUxbFZBUlFDY2tLNGoxRTZROGFWTFA5cVFCLVlqb0drYjM0VVVDczkwc3hsMU96LVNN?oc=5",
-"s": "Zee Business",
-"at": "2026-11-26T05:47:08Z",
-"sig": [
-"expand",
-"money"
-]
-},
-{
-"t": "Provogue Taps into India's Youth Pulse with Associate Sponsorship of Roadies Rebirth Season 21",
-"u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeV9VUlZpU2VKYUlveFJqaDhQY05fS3B0aGpnR2lLVGZfb0RWTEgzOUp5aUloZE80bmdBb01JSi02dnRBX3VudlV6STV0bWRCMXM4cC00TUJuOE5iZUFGeXJDc0FyQU4xY1dfUkg5WjlpVU9XQ095cnlKZ01ub20yUWZiTkd4V2RPanpHMlpmblJlbXgwVl9neDV4T2FYYllnUU83NDZoSEdiZ1hqYl92bkJCZk04SjRjZkhRak9Wck82akx4eGZzYTU3aHJNUnJJT2wzU1haYmxTa2Fi?oc=5",
-"s": "ANI News",
-"at": "2026-11-26T06:09:00Z",
-"sig": [
-"sponsor"
-]
-},
-{
-"t": "Trevel Seeks $2.5M for India Expansion, Targets 10 Cities",
-"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRi1sZXVsZEdrUXVIWExITE45ckIzSkI0V0xoMkxCWm93ZmdkTXBzMzZqekRtYl80S1k5azE1UzVGX3djbHpMaTFwdEIxeXZ6eWpMbEZmQmMyYi1INEtjZWVDRXROcXJ3WU9MbmJTYVZJR3FNRF9mN0xmU3F1SUZqNDM2QlAybDZMLVh0ZjRJUlFqQjRpMnZkeW1kVkxFMExwVm5NMFdncVNuXzTSAbABQVVfeXFMUHFacE94U2pwUFQtSWV3Mnk4amVFSzNfWkdzODVEdzRoQnAwOUFDQV9rTjVJOUJqbUhPTXJ6dTV3REs1V0RGREJzeXlYS3RJTTJrSXJDUzZyN1FvS3h2dVlMTGxXRWNIc01IQlU1Q0t4NUh3aHNzS0x5NXlQWUtZdUUweG5tS0RmZmVjQ25kYkF4MXo1VktHd1QtT21LUlJZeE5PNnMwazlBTi1oU0ZZNFo?oc=5",
-"s": "Rediff MoneyWiz",
-"at": "2026-11-29T06:59:10Z",
-"sig": [
-"expand"
-]
-},
-{
-"t": "Tripura: Matabari MLA to sponsor North India pilgrimage for 75 devotees",
-"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNFgwMmpHdGkzV1NfSHBiS3I0eVVMcjY4NlpobUZHNDBHMUlTbEJ0X2lEc2laNnRDcWg4YVpOdmxPRVhqZG42bm1KU2dLeVY3TW13emtYLU5iZHFreDdJUGoxOEJWeVJmaDluLVhkOG1SZElRSDVUbGM3VmNQRk1ETm9FbWs5dUxEYWNud3A3NlA3Q1BCcHhtdzRIMEs?oc=5",
-"s": "News On AIR",
-"at": "2026-11-25T21:49:41Z",
-"sig": [
-"sponsor"
-]
-},
-{
-"t": "Tumi Launches New Store in DLF Mall of India, Noida",
-"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUXNfRG9EZDVTSnBRYlpORjlJVkFZR2FNR1JwenlCTFMxRGRmeV9wQzB4RlRyMGM2ektGMVZEZWlzZ2EtRnEybnVEQ0dIN3ZRdUZnUENqeDJ6UWJ2SW9GNm80UWRwV0NTSUwzOGdqdV9oZndxMnBLV2FJT2lzdkpTTk9wSDlLQVRid2d6OEVqYmtFVXVxRHg1MG9ZSXBLalZMTXF3?oc=5",
-"s": "Indian Retailer",
-"at": "2026-11-28T06:09:33Z",
-"sig": [
-"expand"
-]
-},
-{
-"t": "Nykaa Exclusively Launches Global Honey-Powered, Cult-Favourite Beauty Brand Gisou in India",
-"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTlpQZlhQNWQ2TmJ1UUFsWFl3MFAtVFRna3pFSlJKbkxCUGVOaDBYX1djQUlIc3QxcWY4MVduOWVnVFdGbVNGank0VjI1OXAzSDY0dkRDSzdqMmhRYnBWV3NzOTZjdFdadVMxNUpPWHdSS2s3cTZBMmhkNDR0dENwSThQYlV1N04yaVNr0gGLAUFVX3lxTE9OWlBmWFA1ZDZOYnVRQWxYWXcwUC1UVGdrekVKUkpuTEJQZU5oMFhfV2NBSUhzdDFxZjgxV245ZWdUV0ZtU0ZqeTRWMjU5cDNINjR2RENLN2oyaFFicFZXc3M5NmN0V1p1UzE1Sk9Yd1JLazdxNkEyaGQ0NHR0Q3BJOFBiVXU3TjJpU2s?oc=5",
-"s": "Local Samosa",
-"at": "2026-11-27T09:51:07Z",
-"sig": [
-"expand"
-]
-},
-{
-"t": "New Car Launches in India in December 2026",
-"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1OTmxNam14MHJrMEw4bXZjakJVbG9vaktBS3ppT0s3YnA4bFZSMW9NbTZGWlRzQzdNU3JfT3hDOHVRWWJvclVWUHBHSGhlb1BvakpmUTRHcjcwWUROUDVNR0JFampNWHYzS2FQUy02YjlEZDhOcEExYkgtR1M?oc=5",
-"s": "CarWale",
-"at": "2026-11-27T08:00:05Z",
-"sig": [
-"expand"
-]
 }
 ],
-"n": 8
+"n": 9
 },
 "JP": {
 "brands": [
@@ -4294,29 +3812,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 3.16
-},
-{
-"b": "Anthropic",
-"sec": "Tech",
-"sig": [
-"expand"
-],
-"h": [
-{
-"t": "Anthropic's Autonomous AI 'Claude Duet' Lands in Japan as US-Origin Research Preview Expands to 4 Countries",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BcmFpMmJNWmVKVm5hN2N6RGZoVVBuOEdXNnRhUEJSRE9UTk9KNmJmMG5ReExycXhMNERoVDVYU2VMTW1ySXZCUEFKdWQ3Q3IxVElxY0NFSkdfNmZ2Smg4Q3VJMnlXTkVwTjJxa3FudW40clowTkE?oc=5",
-"s": "BigGo Finance",
-"at": "2026-11-26T05:35:00Z",
-"sig": [
-"expand"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 1.7
+"score": 2.84
 }
 ],
 "other": [
@@ -4412,32 +3908,10 @@
 ]
 }
 ],
-"n": 2
+"n": 1
 },
 "CA": {
 "brands": [
-{
-"b": "Klarna",
-"sec": "Banking & finance",
-"sig": [
-"expand"
-],
-"h": [
-{
-"t": "Klarna Expands European Price Comparison, Adds Canada Virtual Card",
-"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTXp0WkNSd1pFNjFEODVHODRmNndSbmhBQ085TzBtbHdYNUVYY0ZjVlB0Wkk0b3poY2hSc2MtM25wTWlGTmpoV0RnUlFBN1BJOHFBZTJKRG84OENrNG5mdERaLUtZRFRoZzRqSTRvTE9fT0NaaHNFVlF4bERFaEFpVk5Ba1ZUdUdsOExBMEVoeHlNLV9kZWd6MklKWU1fdlBnZDluWVdZd2FoTngtYzZxYQ?oc=5",
-"s": "PYMNTS.com",
-"at": "2026-11-25T21:12:08Z",
-"sig": [
-"expand"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 1.59
-},
 {
 "b": "Kirin",
 "sec": "Drinks (alcohol)",
@@ -4470,28 +3944,6 @@
 "more": 0,
 "cool": false,
 "score": 1.0
-},
-{
-"b": "Air Canada",
-"sec": "Airlines & travel",
-"sig": [
-"money"
-],
-"h": [
-{
-"t": "Air Canada's proposed Transat AT acquisition will prevent competition: Reuters",
-"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWjRRTjF5Y2loRGY4ME1aZlRPdVBQNGhFQS11aEh5OWhNRjZ2UUdoN3ZubWt0eGpOQ1YzWjJuMl95SlBIbDdkSmJBdjJxanVXbWNwSkNYaDVlSmZXb1Fud0xtT0JuZXhneWRjOGpxMERJdDN5angtdVVHa0o4LWJ0LWQ2Q3VnUWJWMlZXWkgxMHdIQkZTUnNONDRuV0dSOTBoUHJYeVBlX0VwY2NmM24taVhoa01MenZDcnRDbw?oc=5",
-"s": "PEI Private Equity",
-"at": "2026-11-25T08:00:00Z",
-"sig": [
-"money"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 0.93
 }
 ],
 "other": [
@@ -4578,41 +4030,19 @@
 ]
 },
 {
-"t": "Postmedia Launches Health Care Reporting Initiative Across Canada",
-"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb2l0a0g3MzZlaGduTnpFVVNha1J4dDl4V3dOcVdVNGt3WEVZclVYQm1YMzQwNmM2dDVzWGRpSE1nalBUVlJiZmM2ZkF2VUlQSnY2YVZ3d182aXhBVUx2X3Z4b1NmcjlsU0Z0V3BCM1o1Z2xVYmFJUk9DVUN1d3dEQjBoeUxxQU5BVnhVY0tyeDRTRkZEb0xxTkwyZnVsd1N1c3pYUnoxM1RsQkxWQ0FzYlRUMDhORFJlUTMtaHZPUQ?oc=5",
-"s": "Business Wire",
-"at": "2026-11-25T15:46:00Z",
+"t": "Canada’s Oilsands Poised for Mega Merger After Busy 2025",
+"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNzBKZ0lxUjU5ODh4a0RHTHR6LUljcnhZZzFKZlAyT2t3U1NjRmRZTmZNdENZd1psbmtlNUFVdkdnTFZEcUdENGVEeTh4SWI5RHJ5eC0wV2Y3ZWlUSUVlVGdxb0x0Z01raFpRbmM3bUdQUHhVVnE5MjgtYTZIamJZWmJPLU4zTEhDY2dvTHFB?oc=5",
+"s": "EnergyNow",
+"at": "2026-11-26T23:20:03Z",
 "sig": [
-"expand"
+"money"
 ]
 }
 ],
-"n": 3
+"n": 1
 },
 "BR": {
 "brands": [
-{
-"b": "BYD",
-"sec": "Cars & motoring",
-"sig": [
-"expand"
-],
-"h": [
-{
-"t": "BYD Expands Its Push Into Brazil’s Heavy-Duty Truck Market With Electric Models Weighing Up to 80 Metric Tons",
-"u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVEpXMnJjX2tXc3V0U29ZLVVmT1puV1E0cE1jT21mV1ItQ1VIc2YxVmlPbWl6STJCTzluY2l1eVZBeUM2NzJDZ2dUakRMdjZ5MFdXWGFWYWw3S1NCOEUzY2dBTjJ5RW4taU4tNXQ2S1ZjSXBmbEFqX3dpVFR5WW9fZVpVNHBfekhmdlRZZVc0cGo1anhnaHFyclRGVnNONEVhT2NaWENLbWtNTEtub3BMeElvLWZjRVpIcld6ck9ILVVDNHE2dzlFc0pUdWtWOVpGLS1z?oc=5",
-"s": "Latam Mobility",
-"at": "2026-11-25T19:28:38Z",
-"sig": [
-"expand"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 1.57
-},
 {
 "b": "Vodafone",
 "sec": "Telecoms",
@@ -4633,38 +4063,7 @@
 "local": false,
 "more": 0,
 "cool": false,
-"score": 1.08
-},
-{
-"b": "Petrobras",
-"sec": "Energy & industry",
-"sig": [
-"expand"
-],
-"h": [
-{
-"t": "Petrobras Eyes Corn Ethanol Expansion: Can It Unlock New Value?",
-"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb1R2R0ROajNlOHc2ZnZwSG93Q1llck9zTlJGUmdWWUc3NTlaSEVBdGpKMUFmdnhTSFlUd3pFeTE4QUQ2U3R1NmRoRmFRaTY3SE1yMnFzcVEzbnM4bHF4NzFiWXVxZXVZUF96cm9pSUwyWTVKMFdKbUxDWjNaeEt3NmpCZ0dmV3p0ZGZwNVJuck1td1JCVlVxaU14X3QycGU3bF9lLWlWUEptVDRBaXRBUllVcnlHQzFQ?oc=5",
-"s": "TradingView",
-"at": "2026-11-25T17:51:00Z",
-"sig": [
-"expand"
-]
-},
-{
-"t": "Petrobras Re-enters Ethanol Market with R$2.8 Billion Neomille Deal",
-"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa0RVSFRtMnd4amFFb0dodFJsYzFVOFc4R2hNWDFmaWFhLVF1X3JMSDFxYkZ0RW1OLTJuWmdOQnlLbFA4YXNhSmk1d3hwS1hoRHhCUE5XbzFmUXJhaktKTnp5LVd2M3JuX3F2cXBvYTJCc3hBbElOQWs2QXp1SjllX1luWllGM3Q3VFJseEFGT2VpZjNGamN6ZFdoQzdNc3JnYVp3N014S3JyTk5kdDdaY1JR?oc=5",
-"s": "ChemAnalyst",
-"at": "2026-11-25T08:54:12Z",
-"sig": [
-"expand"
-]
-}
-],
-"local": false,
-"more": 0,
-"cool": false,
-"score": 1.0
+"score": 0.76
 }
 ],
 "other": [
@@ -4714,15 +4113,6 @@
 ]
 },
 {
-"t": "Embraer opens new export route for KC-390 and A-29 through Brazil",
-"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZk5GN1dULS1kV2dnN2c4bUxBa1UyMDhyRkJFUEU3MUQ3dWFvcHE5ckNVODRQZE5YNFVHeVdxX2hvS0VrblB0M1duTjBSQXV3bFNJMjc5TlpPTDROY09yYUM4RVBreVJCS2lzWVczZGdxRHdDUjl3Wk9PMVNSMlhnalZ1bnowdS0wTGpfUXBsVFfSAZYBQVVfeXFMT29ySVc2T2Fta1VyZmJadWdrWTVJMUJfNnE5RXh2RG5XclBYQWF4THVrWGwyMXA1ZHpUb0RCeDlYNG5LMEFVQWtLNWM5RkV5eEY1SElNVjVLMUNfLWM2X1g5R21MVDVxM29tclg2WmdPRVpJU3h4ZDlzcFZJT2lVcjRWT19OOWtFanlmMzk5MngzSl9tTEFB?oc=5",
-"s": "AeroTime",
-"at": "2026-11-25T15:26:12Z",
-"sig": [
-"expand"
-]
-},
-{
 "t": "Avra raises $6M seed to scale its relational AI model in Brazil",
 "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc3hvWEdZWUdMRFhnREQyaXJwam8tcTlrNWtMODJqLUVGOHliYW9scWZjaUt3MTlqVlBabDRISGdoX25XdTFGNWdKc2tTNDVuMmJXa3lCRHhkSUZ4Vm5LdkxFRUZjUXY0cVBsSXVMZi16cHZhUkxwWnNCcUR3RnFSeDZvR19pRlI2aF9NQnY3X2R0RDhLVHc5cW5FU3U?oc=5",
 "s": "Dealroom",
@@ -4741,26 +4131,16 @@
 ]
 },
 {
-"t": "Strauss plans up to 200 layoffs as it launches another NIS 100 million cost-cutting drive",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wODg0V3BYYlJTMnpTOHQ4bnUzLU4tVTRCZWI3VU5KVzJGRVo5OGxMS3BDaVR0ZmdWUzdqSEFhWDd2c0g1UnUxTG1WSDZpR2U5QU9UcGFMdDBUUUE4TW11OGl1M3QxYnc?oc=5",
-"s": "CTech",
-"at": "2026-11-25T14:38:00Z",
+"t": "IKKB Raises $3M Seed Round Led by Canary",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUmVGbXdtekR3cFRNVS1CRmhnTUdSX0w5WktmMVhjbmotYUlMM2xqa3VERDFiVXIyX3hfeWZDUlU2U3JaeWlGMVo5cE94UmdkMGlON2xoV0NLYTJySEtfWUxfempyWk5zN3V6V0tuSDBQZ2k3SHlvLWJNaTQySkdVUFR1cWRLNzFq?oc=5",
+"s": "Wisevoter",
+"at": "2026-11-26T15:43:11Z",
 "sig": [
-"expand",
-"cool"
-]
-},
-{
-"t": "Strauss launches streamlining program",
-"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGlDS2hhWFZxRXVSM1prS3dHbHI0ZmZNdVg2LXFPalI3NzFzLU1IWUhIM3hUcUFKRjFvYUtKSkRoSXhQVzZ2VkdVWDg4UG9pNE9McmtDRmdRM0hlNFhDNWRwNVdxSjZyeUoyZTJIbXpSa3pweEgyQWNJWTlrTUR3TXVwOW8zbjZWN1Rv?oc=5",
-"s": "Globes - Israel Business News",
-"at": "2026-11-25T08:35:39Z",
-"sig": [
-"expand"
+"money"
 ]
 }
 ],
-"n": 3
+"n": 1
 },
 "MX": {
 "brands": [
@@ -4802,7 +4182,7 @@
 "local": true,
 "more": 1,
 "cool": false,
-"score": 10.3
+"score": 9.01
 },
 {
 "b": "Huawei",
@@ -4824,7 +4204,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 2.13
+"score": 1.8
 }
 ],
 "other": [
@@ -4843,16 +4223,6 @@
 "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWnNsMUU2bGVkZ1lmTFJvMXl5eEZIckJlYkNPTDEybVpSX09CZnFnX0xMOElBT3lvUEhpWTFGT0FhTDBYQy1zdllfZGQ0b3hRNWI5LUpMSVU2d1FnOGxhTU9RZDZkX1AtN1E1czk4UmVselpFU0ZxQnJwdFozd3hBN196SGJCbE56YWpvTGRXMzhHdVdoLVk0WEhla2JBMUtOV0djUHA3cGxSeXRrX0xqNEhIQQ?oc=5",
 "s": "BNamericas",
 "at": "2026-11-26T18:06:11Z",
-"sig": [
-"expand",
-"money"
-]
-},
-{
-"t": "PesoRama Inc. (TSXV:PESO) Dips as Rapid Store Rollout in Mexico Meets Convertible Debenture Funding and Quiet Trading",
-"u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNak9VS04ydUVWMmxaOXZQejRwSmpoRFB5bFZaQUJsd2Iwd3l3WU9XcEZqZHVnVTZOemxaVXZISF9LcGNBS1p4S0NfRFBoSjBFZVFhTXRTeEhsWER2cFZ3dDNwblNMTU16djhFOGlmN1hiMDdEdV9OcVhYQUhncjNPb0xhSjRzWXRlcmZGcFpOOVZqaUduY205SmZwdGc4Wng5ZjVwOHpObFlwU2dnLVpxUWNBRHBtTnV4S0Q4VHBRMkVERExRY3E3aGtvZGN0Wk5sWTREZTJpSU5PR19EVVpJ?oc=5",
-"s": "kalkine.ca",
-"at": "2026-11-25T13:06:00Z",
 "sig": [
 "expand",
 "money"
@@ -4920,6 +4290,15 @@
 "sig": [
 "expand"
 ]
+},
+{
+"t": "Jester Named Signature Sponsor of AffPapa Conference Cancun 2026",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcDBqMDhLOGJhRk5ienJIM1FDWEdHdW1vNk1LTWNKejFVX1hjcmZzUUNFWlZTc2liQW1pZU9oSWw3N3FKWkhra1pNeHRwbHB3VkhOT2lWUEpXTTZNVlA3akxaMjdCSGQ0NHZRdDgxeFdZRlBqTU9OTkQ1WjZETDBvS3I4eElzWnp0YkE?oc=5",
+"s": "Knup.com",
+"at": "2026-11-27T21:27:17Z",
+"sig": [
+"sponsor"
+]
 }
 ],
 "n": 2
@@ -4941,65 +4320,12 @@
 "sig": [
 "expand"
 ]
-},
-{
-"t": "Tesla launches in Argentina with electric vehicles starting at USD 41,590 while planning a charging network with YPF",
-"u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHM5bFRobkNaak9yZHhxUXZ3UjNsUzhtclQ0Q2x6M3I1ZHZnMlE4d3BIN0Z2ZW5fWEdTQ0ViejhfMUhDN2w2djhCTTJEVEdVTVlrTTlwalFEMTRJLXBlTzBHQWZkVXFsT3IwVXZfdDBrY1U4OWktUmJPQ1pXcXlXVUVNQlo2SG1vSWk2QmJ5cm1RTGRJckdnYU5YYnBBem85cWtfUnhpMGVYUDM5bTBWV25KQXdtYWNzemZwWmVzRU5NVE0xbDlfSkNJQnE2bS11cjZ1RTgtX1FXX1ZaSHI3aERCOGtNcWxMajJKNzNB?oc=5",
-"s": "Energía Estratégica",
-"at": "2026-11-25T18:06:56Z",
-"sig": [
-"expand"
-]
 }
 ],
 "local": true,
 "more": 0,
 "cool": false,
-"score": 3.35
-},
-{
-"b": "Tesla",
-"sec": "Cars & motoring",
-"sig": [
-"expand"
-],
-"h": [
-{
-"t": "Tesla launches in Argentina with electric vehicles starting at USD 41,590 while planning a charging network with YPF",
-"u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHM5bFRobkNaak9yZHhxUXZ3UjNsUzhtclQ0Q2x6M3I1ZHZnMlE4d3BIN0Z2ZW5fWEdTQ0ViejhfMUhDN2w2djhCTTJEVEdVTVlrTTlwalFEMTRJLXBlTzBHQWZkVXFsT3IwVXZfdDBrY1U4OWktUmJPQ1pXcXlXVUVNQlo2SG1vSWk2QmJ5cm1RTGRJckdnYU5YYnBBem85cWtfUnhpMGVYUDM5bTBWV25KQXdtYWNzemZwWmVzRU5NVE0xbDlfSkNJQnE2bS11cjZ1RTgtX1FXX1ZaSHI3aERCOGtNcWxMajJKNzNB?oc=5",
-"s": "Energía Estratégica",
-"at": "2026-11-25T18:06:56Z",
-"sig": [
-"expand"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 1.55
-},
-{
-"b": "DP World",
-"sec": "Logistics",
-"sig": [
-"expand"
-],
-"h": [
-{
-"t": "DP World Expands Logistics Solutions to Support Argentina’s Booming Vaca Muerta Energy Sector",
-"u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNRTBpOHRyanUtR211dG9YSURKd0thR0FLNk4wc2tMMVBQV21wOG11MmRaTzR3VWdmbVJUYXhkbWEtamhrRlhlY2otUjlsT3YwSnRkQ1lYYkszNUd4alAzVkwtaVc1bTFLcUJzQ3NCb3lZNmFZQ3p5NFdXeEJBcTYwOExYaFd5WlV4TU1RcDRRd1JmOHpHNDgzY0hXS0ROMElmVzR3VlBadjlUZm1DZ1ZhQUpZZnQtM2g0N2xfbkNpbnBzVGFSYlBCWVlBWm9Mc0VWb1B3VExYRHVwajlxWVdQWklVQTFqRV9IZHctWkNlUTNCN19VMjlpUg?oc=5",
-"s": "GlobeNewswire",
-"at": "2026-11-25T14:00:00Z",
-"sig": [
-"expand"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 1.5
+"score": 1.48
 }
 ],
 "other": [
@@ -5022,29 +4348,10 @@
 ]
 },
 {
-"t": "Stake launches in Argentina’s La Rioja province, its second regulated market",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNWdZS3JFRzk0c2pUcUJtTlVwZW5hZWQyUU51RDlaRER4OF82NTVvbjhheEdoQXBhekNadEJPaG8yWmdva1REaXoxZEV2UzVvLWdaSnhnNHNoa3lkbFNaM0pzajlWS18zdHZfZmVTV0dtei04WlJVcFB2c3p6aG1UbGZZUG5pUDc5MjZhbkg2bTVaNUhuemJFcEJzanhxM3d4WVYza0UxRGdQRWN3RUhlSGZSX205VzA?oc=5",
-"s": "OwnedCore",
-"at": "2026-11-25T07:08:16Z",
-"sig": [
-"expand",
-"money"
-]
-},
-{
 "t": "Barrick weighs Lama gold mine without Chile and US$420mn Veladero RIGI expansion in Argentina",
 "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOXhtaHI4VzBtY2JFMzNZRGhjSFpHNTRHbmJPYW9pU3BLMnhKSXg0ZjF6emhMU1g4d25DQWtfQzZuOTlsQnVfakZZc1MzSUwxUC1aMlMyUDRpTlF3U0Z2NjJwcW1uXzE5VWhuX2NmeUFrWFFSMl9RZjcxUVFHd2R5YmJ4Z3FFQ1V6NXRRSGM2ODNic1c1M0NnczlLUFhyX2pkRjNfak1FdUYwOEl4akYxZC1iYl9TTTA2SmdCZl9SWGlFUG1IaDdSaEVBYw?oc=5",
 "s": "BNamericas",
 "at": "2026-11-26T19:03:35Z",
-"sig": [
-"expand"
-]
-},
-{
-"t": "Argentina authorises expansion of Vientos del Atlántico I wind farm to 210.9 MW",
-"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLWFMS284RUdIQlBNY2xaU0xlR2ZXMDVWVmpILW14d0RncUhBVTRSN2xjeDNKMDZoM3V6OENUckZFbnJxR0VkWTlSTjJ5TmN0RWZSbEVlajFCWV9ILUZCb0F3N19UbGZBS1BsNmRIRFgyTEYzS1JtbWpiMGNBUk4wU2FaSENXcnVsYUhOSVduV2JXMHZiOHpRcEtKWFZVc3hYaU03WE51TQ?oc=5",
-"s": "energynews.pro",
-"at": "2026-11-26T05:03:45Z",
 "sig": [
 "expand"
 ]
@@ -5077,7 +4384,7 @@
 ]
 }
 ],
-"n": 3
+"n": 1
 },
 "SA": {
 "brands": [
@@ -5101,7 +4408,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 2.02
+"score": 1.69
 },
 {
 "b": "Aramco",
@@ -5123,19 +4430,10 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 1.84
+"score": 1.52
 }
 ],
 "other": [
-{
-"t": "Project Finance in Saudi Arabia 2026: What Lenders and Sponsors Must Get Right",
-"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTzFMQ3hOVW9MVXgtek5YZ3pnX0g5STJoNEJmMk5PR2JRMUtDRWN2X0ZDR3JQYlctSXVRSVd2eDdaeTJzVGxVOXhQVkZGc29oRWtmcjZrblN3YWF6TUtYNDlBOWN3eEFleFpRcF9oMWxyaS1GemZpdmd0YTVHOXk5Y2JmY1FKOEhueHc?oc=5",
-"s": "Global Advisory Experts",
-"at": "2026-11-25T09:29:47Z",
-"sig": [
-"sponsor"
-]
-},
 {
 "t": "Flow opens new residential development in Riyadh",
 "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZThtQUxaVGhPUnoxSGYzQnRjdURqdzBpQXlmbVVWUFQyZDN3cGF6MXZ6OVdzVWFreTlUb3kxRGxwbjAyUWtwMFRrSE53cUp0ZFBBeG5RejRJRENPbmh5OEYxdE4tZnRFQTZZdXV6ZVJVUTZ1Z0YxSzJDTk1ISm03Mkp2LW8xSlFNZ3ptSk1R?oc=5",
@@ -5173,39 +4471,12 @@
 ]
 },
 {
-"t": "Saudi AI startup 009 raises $1.4 million pre-seed led by Outliers Venture Capital",
-"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSnVQOGJPMzE0T1BUbFFrSW1qN2liNmxZVG93My1aYjVPbGlfLXFadUtwdTZ6a0cwbm51Z3p5ZUdIOGRnVjR1YlZaOUdqcVF0enVxNVFWbWF6OXRyaDdhV2ZXUWtjS2NxT0pBZE5KcFVyN2lwSEt2aW56dmYwU24xQ0NfSk9kVUlMTFNEU29hUVJfTzVER08zLU85RkJYbkxYX19hLTVia3dxOHM?oc=5",
-"s": "Wamda",
-"at": "2026-11-25T10:39:08Z",
-"sig": [
-"money"
-]
-},
-{
-"t": "INVE Raises $300K Pre-Seed for Saudi Event Tech [2026]",
-"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KWGRyQW13SDB1RUw4SmxHNjRfZk41aTJqUkRWNm5BSll0TDdUOHZiZklzc3k3dXc5ajhvTWlVN2hWZXFTSGlKUEthV2hZYU5VdkNtbUR4WGhtVUViLXRkM1pQRWE0cnBYcFBQZzU1R2pEcGgwWE9lN1htX25fM3c?oc=5",
-"s": "shattered.io",
-"at": "2026-11-25T09:59:01Z",
-"sig": [
-"money"
-]
-},
-{
 "t": "XEBO.ai Raises $10.5 Million for AI Customer-Experience Software",
 "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSzMwc0NPcHE2YVRSc2VWMjE0YW9kY2VYdkkzWWxnalJpYUNnSFBBWlRKT0g1a2I3bEtLeWJvSkV0NDA5UDZUWDRBS3doNnN1YUJnOS1jcjdORHZoTEg2b3RrV05mU29pdkZqMDd0SnR2dTBUdmNVZ01sRDRGWDNWMUlCczlzU3o5SnZ6X2tpZ0MyNV9lN3htRHBWR1o?oc=5",
 "s": "CXO Digitalpulse",
 "at": "2026-11-27T03:51:56Z",
 "sig": [
 "money"
-]
-},
-{
-"t": "OMS Energy Technologies Inc. Reports Gross Margin Expansion and Strong Cash Generation in First Half of Fiscal Year 2027",
-"u": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNRmN2SUFVRy1vT1ZxZmctbl81V3A0SEZfblpsc1VyaTFSWVNZVlI3cnIyQk4yTGRwLXNxR2lGV2N2UjRDMVNlVmdMS0NTaGFMR1lkajJlem1IR0Y4WkFuWFh4ekptQzNNUlBGMi0xbmtWMlNfaGp2aF9SbzkzanhpNjlvZGIxWmp2LTdMeTZWUm4wWFlINVkxQm85SDIzSFAwYU9PQjQ3OGJHR0tQZktQckphTGowelplWXMwMUdUdUpzdW9YRWVsQW5BVVVsY0l4UmtEd1JWREJoQTgwVXEtQmdiNk9zZTJGUHZ2eXlaeDVCa3JVZkxDdU5uVVVFWVh2ZjVHdEFDVWE3Vm9GX1RVcW16bWJqU1laZVBUeGlNU1BnOU3SAaMCQVVfeXFMTUZjdklBVUctb09WcWZnLW5fNVdwNEhGX25abHNVcmkxUllTWVZSN3JyMkJOMkxkcC1zcUdpRldjdlI0QzFTZVZnTEtDU2hhTEdZZGoyZXptSEdGOFpBblhYeHpKbUMzTVJQRjItMW5rVjJTX2hqdmhfUm85M2p4aTY5b2RiMVpqdi03THk2VlJuMFhZSDVZMUJvOUgyM0hQMGFPT0I0NzhiR0dLUGZLUHJKYUxqMHpaZVlzMDFHVHVKc3VvWEVlbEFuQVVVbGNJeFJrRHdSVkRCaEE4MFVxLUJnYjZPc2UyRlB2dnl5Wng1QmtyVWZMQ3VOblVVRVlYdmY1R3RBQ1VhN1ZvRl9UVXFtem1ialNZWmVQVHhpTVNQZzlN?oc=5",
-"s": "The Manila Times",
-"at": "2026-11-25T11:19:38Z",
-"sig": [
-"expand"
 ]
 },
 {
@@ -5222,38 +4493,6 @@
 },
 "AE": {
 "brands": [
-{
-"b": "Emirates",
-"sec": "Airlines & travel",
-"sig": [
-"sponsor",
-"money"
-],
-"h": [
-{
-"t": "UAE’s Emirates Growth Fund Backs XEBO.ai With $10.5 Million Series A Investment",
-"u": "https://news.google.com/rss/articles/CBMiREFVX3lxTE92Wm1BRHZOZ05uZkM5eU5rS01KMmJQQm9JMnBmZjJxX21nUU5CT0VUWDJJMWJJTzhBc3VQMmhnbnNhOUtx?oc=5",
-"s": "بوابة التكنولوجيا المالية",
-"at": "2026-11-26T07:23:27Z",
-"sig": [
-"money"
-]
-},
-{
-"t": "Emirates extends Dubai Hurricanes partnership until 2031 to support grassroots sport in the UAE",
-"u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSEhIY1YzcE4tTmJ3dTJtbHF6MjdGTzRteE1qQmdxLVBBU1hPLUlnY1hIVjV2SUZ2X2NydFEyRWN1aHZrMmd6dGVXWjYzNF9oZWUya0ZsdG14bzB4SjByT0EzRzh4a3VwNEVaaUVTd043VjU4YjMwYWZoRE1IOHlPeV9ldS1GV09aVEc1clkwQVJZNUMtel84Uzk5aUdrM29vcDg5cEZkV3dHVGk5WTdfTEo3OWQ2azYzWDluSzdHdURESjBFQTVXQ01BZVoxcnZkNWs5ZzBLR0hCN3RUZ25scVo5WXdUM1BzMERTVG96TdIB7wFBVV95cUxNSEhIY1YzcE4tTmJ3dTJtbHF6MjdGTzRteE1qQmdxLVBBU1hPLUlnY1hIVjV2SUZ2X2NydFEyRWN1aHZrMmd6dGVXWjYzNF9oZWUya0ZsdG14bzB4SjByT0EzRzh4a3VwNEVaaUVTd043VjU4YjMwYWZoRE1IOHlPeV9ldS1GV09aVEc1clkwQVJZNUMtel84Uzk5aUdrM29vcDg5cEZkV3dHVGk5WTdfTEo3OWQ2azYzWDluSzdHdURESjBFQTVXQ01BZVoxcnZkNWs5ZzBLR0hCN3RUZ25scVo5WXdUM1BzMERTVG96TQ?oc=5",
-"s": "Gulf News",
-"at": "2026-11-25T10:19:30Z",
-"sig": [
-"sponsor"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 2.95
-},
 {
 "b": "ADNOC",
 "sec": "Energy & industry",
@@ -5274,51 +4513,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 2.02
-},
-{
-"b": "Jumeirah",
-"sec": "Airlines & travel",
-"sig": [
-"expand"
-],
-"h": [
-{
-"t": "Six Senses Opens Its First UAE Hotel on Dubai’s Palm Jumeirah",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82X1RVOGpMTEt5Z040Y3NYMjRaaXFGWkJzbk4yajg2aHpRb1N0Y2d3eWc3R2g1cy1GNW1oX1ZPeGJoOUNOTkFMTzlNUVFQa05nS1ZvelozNDdyRFotQVg0aUxodFM1eEliZUs1bDluallzd3ZyLVE?oc=5",
-"s": "Oui Speak Fashion (OSF)",
-"at": "2026-11-25T14:27:43Z",
-"sig": [
-"expand"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 1.51
-},
-{
-"b": "Visa",
-"sec": "Payments & crypto",
-"sig": [
-"sponsor"
-],
-"h": [
-{
-"t": "Green Visa UAE 2026: Who Qualifies, Income Rules and Family Sponsorship",
-"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEpRRUpWZndqcFNFWEo5SlJVSDdMR1hHS3lpcmdXNUlaSnNjZHRVX0lPRjZSWlhvWm9UeVFLdEVrUFlOT08tWkZKRHRFcDB5bnV2YWtUX1M1UmxXeGplT0FsZ3VoOGtxUjBJVkRVWWZRUmpPMlJvd1FzR04wLVBTbGhhLUZaN0p6QUdqOER5NUtOd0tZSnc?oc=5",
-"s": "Global Advisory Experts",
-"at": "2026-11-25T09:19:47Z",
-"sig": [
-"sponsor"
-]
-}
-],
-"local": false,
-"more": 0,
-"cool": false,
-"score": 0.94
+"score": 1.7
 },
 {
 "b": "Etihad",
@@ -5345,16 +4540,6 @@
 ],
 "other": [
 {
-"t": "Dubai’s Sooner Raises $20M To Expand Homebuyer Financing Platform",
-"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ3JwcXNuTllxa193TlFFQW5SdjhGX2RfaGxDU3VyWWVWZ3VRUzdkNV9GaUs4ZkxhbkpZRzNSWlZ6UWVhUk5QNEFkdWVyOUphMTUxaFlyM3J2UkVUSEluMHo2LTREMlk2QnJYckhpenV4YW9paTRNYl93cnVWYzN0Y1AtVFNGd2dkRldqNlVtUmdlUEtJdkgzQWhWTDQ4NVBhU2pxRUEyYy10S0d4TU5tRXM0bFg4Q0pL?oc=5",
-"s": "Forbes Middle East",
-"at": "2026-11-25T10:28:53Z",
-"sig": [
-"expand",
-"money"
-]
-},
-{
 "t": "Dubai chocolate maker FIX launches limited-edition box for UAE National Day",
 "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSDViTHE4ejBGamJ5RWdCMWRQNVFuZUpqQURYX1dKWGdxUm1RbWtBR0Z0Z1dzeHV2T1daVzdtOEhQcW5QRDVZb1N4TzhFOGdDQmd4b3Z1eTRtTUptUklwVnJDOUN6dGIzUy1OcXZRZ1B1UXZ3OFB0alIzcUpBUW1CbUFkSjljMzFnTjlaS05nR085LTBrYm1oSlB0MU9iaW4xa1JnNHM0U1BISEF0ajRVNjRKYTlEUHNndlZfdTItaEc?oc=5",
 "s": "Gulf Business",
@@ -5370,25 +4555,6 @@
 "at": "2026-11-26T11:59:43Z",
 "sig": [
 "expand"
-]
-},
-{
-"t": "UAE's Sooner raises $20 million to expand home financing solutions",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWpDWGpCbmdRbkVmcklDbHlUYk53TFlXX0VLM1o3UlBaUWhuZTNaV1J1aWs2NU1NVWJKQUh5RnhuT1ktT0NncDE5Rm1HSkdlNXlIZngtTjNDSDVJeVN0SWo2WnE0WEUyMGtTUjRCMDFhODFFVmstVXJQbkk4VjhBVmY5eFhUQ0dIdWJxdTFZV1BtWVFR?oc=5",
-"s": "Wamda",
-"at": "2026-11-25T06:03:36Z",
-"sig": [
-"expand",
-"money"
-]
-},
-{
-"t": "UAE Names 3 Relatives Golden Visa Holders Can Sponsor Regardless of Age",
-"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSHlBWWcyaTNzY1VKemoxY1JmQWFZNGx3VkVLaC1DOE5kVWJhcElPYlhXRVEybk5yeDNHd3FkZ2VhZV92ZFBWYy02MzZaSC01UFIyNFlqNHM3Tm1xd19YQVZ6bVBhejFTeFdJX3hXTVhYSWI1WHAxdTUzUHJuMUNvZTV5VW0xS1JKOVpFdWg1Q0dqZFIwYWVTYjJnakZuZHlCblE?oc=5",
-"s": "Legit News",
-"at": "2026-11-25T10:33:37Z",
-"sig": [
-"sponsor"
 ]
 },
 {
@@ -5435,9 +4601,36 @@
 "sig": [
 "expand"
 ]
+},
+{
+"t": "UAE launches AI education guide for parents: What families need to know",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ2N6Sm9jMFB5S0dXV3FHUGZ5ZjhZVnJXdDZ3TVhISzYxTXpIbjR2enJLZFUwc3BiZW55RGZpcmFuOXhzQ0twUENTaFFjcHBRMHBzU2FIM2I2NzFFenlNNU1TX0dKOTZIY3p0Mk1rbzFXZnhNTW8zWjdubmxFX0Y5WHVfTGdRRXZGbk0xSHBwd0dWdTBNY1BwYlpTYVJKdmRaZFpCR3RfckZ6c1lsT0RTMkxJeWlOWUxV0gHLAUFVX3lxTE5BcE5TMnNFaDI0dUdLakd4QXQweDVTV3Z0V25TRFdtRzIzR01jSXBnU2ItNmM5QTFkdnBZZW0wYTdBbDdFOGlnUXE4X1lGaElrWGd2T3BGT09CZERXRXNlVGpvejJRNUN5UF96bGZXT2FJM1Bnc1RycWEyUjdBc1JxQVR5R2FYY3BvZHRJR3BqU3UxamdORElxdTM5MjVVdE9jSlByYmFIc2wtNG1pQXdkMEpJYVpOWFBYOVNhRElJUTF0OC1pbEpnbHlZ?oc=5",
+"s": "Gulf News",
+"at": "2026-11-26T18:52:51Z",
+"sig": [
+"expand"
+]
+},
+{
+"t": "UAE’s Esyasoft Completes CyanConnode Acquisition to Push Into AMI 2.0 Smart Metering",
+"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSVJReFc2cDE3anBnNGF1TDR6T1IzVUtRUzlSUW5XU19oQjF6RjRzVjh5QUtqamU3dWtfRHU5NE96UzcyNWRSVmduZ2habUg2ZTVQazM3a2g2RmNNOW1OOTFfUjN4MFJ3SFFhX1BGd2xuYWcwdmROVjBNNzk0NWc5YVRGUDdsQ01DQk1vTXlMUW10WkRYd3RLajFRaWV2b2FMVEtfVHRIUEZCZHBMdi13?oc=5",
+"s": "أراجيك - Arageek",
+"at": "2026-11-28T10:21:00Z",
+"sig": [
+"money"
+]
+},
+{
+"t": "Sooner Secures $20 Million Funding to Transform Home Buying in UAE",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeXl1LWlPcV9wcjZVMVBaLWdHMnpEVkxwNnFFbGZSNnBhRVNidnBDcVJlYkp1UkwzWHQ0cm5nVXZIbDFwZ0lNclAxWldpcmo4UWlnYWNzdEk5M0R3NGJtaEltYjlpSzUza0ZPUUZEMGdSSDA2ZDZEZXAtc1daQ3g2VV9vU2lSZWk3RGs5NUc5eWw0N0VXWlBYYTF3?oc=5",
+"s": "UPPERNEWS",
+"at": "2026-11-26T17:00:34Z",
+"sig": [
+"money"
+]
 }
 ],
-"n": 5
+"n": 2
 },
 "QA": {
 "brands": [
@@ -5456,74 +4649,12 @@
 "sig": [
 "expand"
 ]
-},
-{
-"t": "WHOOP opens first international performance centre and retail flagship in Qatar",
-"u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUUFOcUVYNm43azZBaTRQQjRtYXZtdkIzVzJ2b21JR0NpZlZTRHd2ZDk0Y0lJOUdvZXgtbGdzakxpX3lUS1AyVnRPZno5T1dxS3BiM2JUUld4TDZyNjFYT0dSN1Y4VHkyUS13UEU3TDhLdVcwaVpCMGlBOVppQmhPLTdzSVZLbzZYM0pDaExmLXYwbUxCS0RlTy1lNTlqY3BjNkQxWlRDM0ZOYkJLMUtfa040Y0haM29QQ3V6MEY2TGVrem14N1Nj?oc=5",
-"s": "The Peninsula Qatar",
-"at": "2026-11-26T06:52:00Z",
-"sig": [
-"expand"
-]
-},
-{
-"t": "Whoop opens shop and performance centre in Qatar",
-"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81TmRpZUgxVURCbHRBalcwdW9YOU1WYi1qUks5RWROUlpYYzdWRndRSWtpRGhVekp6WVVreXBzUHkwLUNJcG95MFBPdkRvM2FtQkpUTHVrMXB3UDN2T0EwNllqZlJoYmtCVWFESnJRb0JnZlE4WVVsVVdITjhIQ0E?oc=5",
-"s": "The National",
-"at": "2026-11-25T11:13:36Z",
-"sig": [
-"expand"
-]
-}
-],
-"local": true,
-"more": 4,
-"cool": false,
-"score": 11.13
-},
-{
-"b": "QNB",
-"sec": "Banking & finance",
-"sig": [
-"sponsor"
-],
-"h": [
-{
-"t": "QNB Group announces ‘Diamond’ sponsorship of Web Summit Qatar 2027",
-"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUVlma3AyWEtnWHItUXA1dTh5MzVydkdqY2N4Ym9VcFhOR2xuRi1xMVFFTDhrYjhjZFNaazRuX2VpYXJaT1VwOFNYMVo3Q2VYSVV1TUw3MFR1NTFDRFBxNFQ3WWFNU3FWdk96X05OUzR3Qjhfa3VRZHNCdEpMSjNTM3YzeVppQnBvZFJEX3htYnVRTkFDQXltcFBNV185MVI1alUwTDB3cHNaMHUxYUx5Y0J1RExOd9IBuwFBVV95cUxQdHltdTRGRWhFcVoyRnhEZGlzTUxHdXJKUGtMNnJSLTRGYTk0MVUzQnE5eVE0ZUZJWG5DUWVxMzBvSUVTbnBiZndGbHltbVZMbi14ZThXU3NjcWxmNG0xTzYwdFo2bGVNRS03OEdxQUtYYnhEM0F4TXhHUF8yR3ptMXFlRldyS2Y2UnhDWF81VTAxSHN0WWZYaUpuOVl0RGFUdl9TTU5oY29TUGk2aFhORFNTVGtaa1QxdUUw?oc=5",
-"s": "Gulf Times",
-"at": "2026-11-25T16:54:00Z",
-"sig": [
-"sponsor"
-]
 }
 ],
 "local": true,
 "more": 0,
 "cool": false,
-"score": 2.54
-},
-{
-"b": "Qatar Airways",
-"sec": "Airlines & travel",
-"sig": [
-"expand"
-],
-"h": [
-{
-"t": "Qatar Airways Launches Special Flight Offers with Savings of up to 25%",
-"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZUhLaE1OMmFqQ2J5VmpGT3RBZkx6ejdPNkwtdlRfSFgxbTlzWW91YWJkUC1FWG1OMUdiRldOSkhmTUhlRENBeV9xYWhFMGFMazBRZHBsa3lVbVdKS09QMy0zeG9BMTNxTy1mZFFxeUpVM1VsZXpfNVR3LTFxbzdmdDZoSzZFbV9vaTFUazUzbU12V1RZbTR5V3U1ejM3YTNnOHoxRlNtUXoxaHZYMTBXc2xiZ0FpVzQtdWU5QXpTNUtKSHlxQ1BsQnU4UEM?oc=5",
-"s": "Lifestyle & Tech",
-"at": "2026-11-25T07:00:55Z",
-"sig": [
-"expand"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 1.41
+"score": 1.85
 }
 ],
 "other": [
@@ -5564,39 +4695,12 @@
 ]
 },
 {
-"t": "Qatari firm eyes farm investment in Pakistan",
-"u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE52WkF6V3VuR19HVzU5NmVGUHZnbjNpQlN5TjJRTGVoVTRQZWRRQ2RvT2xjc3R6SnBpbE0wMWNQaXJRSFJHT0JLaA?oc=5",
-"s": "Dawn",
-"at": "2026-11-26T01:55:28Z",
-"sig": [
-"money"
-]
-},
-{
-"t": "Qatar's QIIB raises $500M sukuk at nearly three times oversubscribed",
-"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSDc3dmE0VDJTRHpYMlFTaTJnTGxZc3FGaEFGTE1xNXhsMTRrRFJvSnNiN3NOMHpFa0psc3VJbGFZZEE1b1JBYkRsNXNSNHZmVmdIdGhZYlVhN1BtaE54aE1HamdTemJ2Rk50THQ1UEk1OVJITFRLY2ZyckRwQ1ctSG9sVy1CRXJCakhxOHlvbVFRSExrMmRhQkRWNC1kWXd4T09F?oc=5",
-"s": "Dealroom",
-"at": "2026-11-25T13:44:05Z",
-"sig": [
-"money"
-]
-},
-{
 "t": "Viomi Completes Acquisition of Brondell Inc.",
 "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV1UwRjBhdWJIZHE3Z2pEX0FpRFFDWFRhM1RMVlFVbHlvQk14RTItUzV0Y1B4MWFKb0U1RkUxdTN0MktMTk5lWjVVQUo1cG5BbkJfN21zTFF3N2NaV0lMWFk3aGRBNkQ1WERfaUs2bW1CNlBmYkNTbmZFX3NWajhDdmxIZnJfdw?oc=5",
 "s": "Wisevoter",
 "at": "2026-11-27T15:57:38Z",
 "sig": [
 "money"
-]
-},
-{
-"t": "QF launches talk series revisiting M. F. Husain’s life",
-"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZUVoMHJKRUx1SFVNV3FpUjRBT3lXNkt4QXFxNVUyVWY4UEl6Smx5Rnl2am9ZTXlKZmJpS25Ya29hSXkwLTZoLWRDTEZJTG9jdURiZllpeUxXekZJNXV5SDhYc0o0bmVVb3JaRmI0dnBBc2FMQ2FHcWo0RFZLdExOWk12bEd5YjUwMzZLQkNXaE4zbmx3R1NmQm9Xam0tcnpY0gGmAUFVX3lxTE5sZkFzbXplaTNlUVhHTXQzQ0V0YkxMSkRqT3ZCNUVWT2I1N3NnOVVjeEpNTjBvWUd2OXA5N0h0a3NJUmYyR2UxbktYSklOTC1uRnJhTEFpWkNiOXFlWjFlQmJrRHJSa2hHdUdxR3dadURMU0VuRkVpTGk3clNTZENsdDQtM2JfcWVXVUhVYVFhcml0Q1IwbHVDaDl3T3dDRWV3aHhfUnc?oc=5",
-"s": "Gulf Times",
-"at": "2026-11-25T21:00:00Z",
-"sig": [
-"expand"
 ]
 },
 {
@@ -5607,18 +4711,9 @@
 "sig": [
 "money"
 ]
-},
-{
-"t": "Bikaji Foods enters premium bakery segment with European-inspired brand Mahè under Bikaji Bakes",
-"u": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNWk2bXhacFpiRnhGNXNKTkM1UF9aZEtXc3Izdmhob0tpemFWTGJyVFVPdnZENmVDam5jWEhQUWNMWWxET3UzazdnWTlacGN1Nmdud2p2TlY2eEhQLUJKUkk2TWZRQ3dIU1JtQklyVXEwQU1zZ015MmFjRUFqS2hmRThKeVp2akxYQlJ3cFZPdWoxVWFkb0tmeEhnb1JHR21mR2g1VVRXUWZaY2ViamJraXk2T3NkR1FjOEIyS1M5Q19wdlpnX1JjTEl0cEwxMFdVbzd3SnZlXzV3cnJnVWdLMjh4cC1KcmQ5OEJtM0I2Sm1xclByQ0JnbFBkRFd6Z1Y5QWVKWVdVeTNxNmxjSHhrUURNejPSAZoCQVVfeXFMTWFsSUxfMVRpQ0ZtOUZ3TzRKdWREWGs5bG9fSV9yR0cwZHFqWGxXbm1VQ1JnbDVzVnA4YXYtejRWcjdHNVBkZDd2dGtPb3dKdzBodXJDWXJ1YmlpZ3hnN1JVRHJKWWFBakhZLTFGZFBiQm1ndnp5dkVsX1hRV1VEV0w2U2lVMjFRM0RVNVZwTFRoLXdjWjhPOEVCdEdZeUpxaTNZcEZTX1hkdFJMNzMxMG5CMEMxdnY1Sjh3cUotUktuNkptcnBYMlBBRHRvdkx1WnVWcUs5OHVWRFQzdnlXVE8xdGt0RGNJRXJVeTNCMXc1eVpnTHpBQXp2akVGcUwxdjE1REtVdFA1YUdKM1hSa3FUYlFHbUk4Y1Rn?oc=5",
-"s": "ET Retail",
-"at": "2026-11-25T09:09:00Z",
-"sig": [
-"expand"
-]
 }
 ],
-"n": 3
+"n": 1
 },
 "KR": {
 "brands": [
@@ -5651,33 +4746,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 3.48
-},
-{
-"b": "Starbucks",
-"sec": "Food & drink",
-"sig": [
-"expand",
-"money",
-"cool"
-],
-"h": [
-{
-"t": "South Korea's Starbucks Korea Bets on Fourth-Quarter Profit Turnaround After 45.3 Billion Won Loss, Shifts Focus From Store Expansion to Quality",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QVDB5U1Nnbk9PazVHZDZmZlNhYnpiVS0yRHBZMjZmWl9ENzZncFVzNkZqdEh2YlFJNzlZZFo1S0hwZnVWNjB1M2g5RU41dmJvRjhHbHVTN1l0RWgtZ01qRU1nTjR3TzZtQU01bzU2Wm5HOWJ5bVE?oc=5",
-"s": "BigGo Finance",
-"at": "2026-11-26T03:05:00Z",
-"sig": [
-"expand",
-"money",
-"cool"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 3.16
+"score": 2.84
 },
 {
 "b": "Apple",
@@ -5699,7 +4768,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 2.05
+"score": 1.72
 },
 {
 "b": "Huawei",
@@ -5721,7 +4790,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 2.01
+"score": 1.69
 },
 {
 "b": "Cadillac",
@@ -5743,29 +4812,7 @@
 "local": true,
 "more": 0,
 "cool": false,
-"score": 1.92
-},
-{
-"b": "Petronas",
-"sec": "Energy & industry",
-"sig": [
-"expand"
-],
-"h": [
-{
-"t": "South Korean shipyard holds naming ceremony for Petronas’ third FLNG ahead of 2027 launch",
-"u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQelFNU09tZzdKbExWWXFFeGxTMGlQWkpZaGcyWkVrRWVBZjZMd2JLaHN3di1Jb0pGN2ltenBOOTdLTzJzdUFfdTJPOGMxYnhveklpQW5VX01WZjJVSklHVUI3Z1JkbGdrRUdGcnNWeWpZbnBySWhnS3VvNUp0dURPVDdPTDdpalFmS3ExMzQwTHktbjZMc0RMYVFZWU1IQnc4SWR3SVNKSk0zWURlNXo4MFlnQndtcW1JMnNNaWFSSDdWTDdpaGU2N0p2bw?oc=5",
-"s": "Offshore Energy",
-"at": "2026-11-25T10:18:45Z",
-"sig": [
-"expand"
-]
-}
-],
-"local": true,
-"more": 0,
-"cool": false,
-"score": 1.45
+"score": 1.6
 },
 {
 "b": "Nvidia",
@@ -5787,7 +4834,7 @@
 "local": false,
 "more": 0,
 "cool": false,
-"score": 0.61
+"score": 0.5
 }
 ],
 "other": [
@@ -5856,25 +4903,6 @@
 ]
 },
 {
-"t": "South Korea's Homeplus Confirms Receipt of Acquisition LOI; Union Pivots to \"Cooperate with Sale\"",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oaFlWaGdLb2paU1piYTNVcXUyVnJlWWpQLVZWSWRxT29NRk5neDluaEpUZlVYenVEY2ltR2o1TG5qWUdwczJfQzNxbGhsV0tOUVhKS0MtWW5ZMk9xc1oxMVNQajcxNFdMdG1ESWZkTi1WQTVhbWc?oc=5",
-"s": "BigGo Finance",
-"at": "2026-11-26T05:35:00Z",
-"sig": [
-"money"
-]
-},
-{
-"t": "South Korea's Homeplus Shuts All Stores After 106 Days; Letter of Intent for Acquisition Questioned",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZS0xrbUtkQUtCX3FBYl90cDVrelhmaE5qUUZDRWJIUmRkQmtpVzNBczIzek9tMW1ZRzJpc1RjYWs0Ny1XYTBoT3lZMXR0VDFQS2pMNHQ3Sm90dERkMjRYTTZlLVFGWTFvZDA0M2pwZk1RVHNBWHc?oc=5",
-"s": "BigGo Finance",
-"at": "2026-11-26T00:55:00Z",
-"sig": [
-"money",
-"cool"
-]
-},
-{
 "t": "K-Pop IP Business Company MUSE M Raises 43.3 Billion Won in Funding",
 "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TX21nbF94RTZucVBlYWV6eUlkdWxYa1RTT0lPenlXdThiUzVXcHhwTkRtemJBaEozbndLZUVSRkhvZ0R5M3k0SjBJNFlNN3RmcEU4?oc=5",
 "s": "매일경제",
@@ -5882,32 +4910,31 @@
 "sig": [
 "money"
 ]
+},
+{
+"t": "Breathcare's 'teeheehee' Expands Skincare Choices with Oat-Cica Line and Toner Pads",
+"u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUnJTRmVWeDB2TVNaRVk1cC1DRmJaQU5CSEd1MklGc29pbWpjS0JCQmNJaE9BY0xmWWJmNzcta0w2ZGtHRUxJb0dDRlI2QUR0Zm1FS05kRWVxeEgyRWF0YU1oeWY2MXlleElSNEtsbm9sOTAydE9NMDk1cVZkbjVhQTBkTk9iZUN1OVdmVGlVTVZtYWo3MnBYQkJSSkgtTlEzUWxWT1pTeWk1TFVCUkNaWHhQOVlzWWxPY0Z5ZHlpbWMySXdJU0YyYV94aG5WZ3NBY2RTLUhROTlWc3FNNDdDVGNrU3dpVGpNNmZpd9IB7AFBVV95cUxQUnJTRmVWeDB2TVNaRVk1cC1DRmJaQU5CSEd1MklGc29pbWpjS0JCQmNJaE9BY0xmWWJmNzcta0w2ZGtHRUxJb0dDRlI2QUR0Zm1FS05kRWVxeEgyRWF0YU1oeWY2MXlleElSNEtsbm9sOTAydE9NMDk1cVZkbjVhQTBkTk9iZUN1OVdmVGlVTVZtYWo3MnBYQkJSSkgtTlEzUWxWT1pTeWk1TFVCUkNaWHhQOVlzWWxPY0Z5ZHlpbWMySXdJU0YyYV94aG5WZ3NBY2RTLUhROTlWc3FNNDdDVGNrU3dpVGpNNmZpdw?oc=5",
+"s": "The Manila Times",
+"at": "2026-11-27T08:51:57Z",
+"sig": [
+"expand"
+]
+},
+{
+"t": "Daishin Balance No.20 Special Purpose Acquisition Company (0134X0.KQ) company profile and facts",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1uZW1PZW1SN09FRld4eVUxY0RtMzBCOTlEZzZ3UTNibmlEWDh5Wm9SQXJIM2w4bmhiUFVnQ05XdEk2RHozZmthOTBHZWlfTkx4NmxMRUZyM2dpRWlLc2EtNHg0SQ?oc=5",
+"s": "Yahoo Finance UK",
+"at": "2026-11-27T10:57:14Z",
+"sig": [
+"money"
+]
 }
 ],
-"n": 7
+"n": 5
 },
 "SG": {
 "brands": [],
 "other": [
-{
-"t": "Panadol maker Haleon launches innovation hub in Singapore, to invest S$100 million annually in Apac R&D",
-"u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORU1HeHdnWEtKTS00RWU3N2tEXzd2a2JiT2NLRnFDXzF3czl2V19aUlNHaDJLYW9Ic0JpNkE3ckFHNURWWHUwa3p2U2lCTTRhaEctTWZVTkt2SGEzZWczRVF1SkRDNFJsLUJuV2t5aU9TbkN0dEw4ZG9uaExyam4weExBOVJDa1dRUlVjUG50d2g0OFZTZ1RDaHJhSktpY0FpOTZBODJUOHFiMllRLW9mbmhSem51NnpWZE1lcWxZMEVEeVBwUFcwRmF5MF9ZSHBFaWR4UmJETjVTQXZua3VyaFNvdjNjUDhxTDI2UGRMZXo5WWZG?oc=5",
-"s": "The Business Times",
-"at": "2026-11-25T09:00:00Z",
-"sig": [
-"expand",
-"money"
-]
-},
-{
-"t": "Singapore Mentions 3 Categories of Foreigners Who Need Sponsor for Permanent Residence",
-"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOU4wQmp1dFc4TFBKTFNLcGFYRFlBWWhjYnhobFRlcEJET2g5TVRQRnV5b1dLRkp6U0xQQjVLcWNZamZnczdEV2NlVWlFYU9MRTN0dVpuTXdVUVd5aWZVTEE4dDNzZHRhelRaTTBuTlNFRTZLbWd5WUNtaUJDTjBUa0VfT2hlckNkNUZQTWo3Y1RGeTZHUU9udFR1eGxnM2YxWklsbkZQczE?oc=5",
-"s": "Legit News",
-"at": "2026-11-25T14:46:42Z",
-"sig": [
-"sponsor"
-]
-},
 {
 "t": "German speciality chemicals maker Wevo invests S$14 million in first Asian plant in Singapore",
 "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUV9IemJfcXlYWnBncGlfSS1telNTR2ZiV1dITVozTjJUVHFJSTVKMDBvU3pWMWRyRzVjaUJqOUlQdThSTEVkR2Q0LXZNRWYxYTlLemRfRlhsVXRSME80anJpeFhuVlJ2Y3VHcm1VV2hyR3BDY2pGLUJZYkV0eUJGR0JsbFBnNS1UeU9pV05BaDVKR1MyNzI5YXlaN0VUUXBQaXhVTDB5dXNSWE41TDVac0FuU0JYS0ZuTEpOaUNnR0xuSWZLLUcxbjYzUFEyZw?oc=5",
@@ -5915,60 +4942,6 @@
 "at": "2026-11-26T11:17:11Z",
 "sig": [
 "expand"
-]
-},
-{
-"t": "BioPIPS consortium in Singapore expands membership, seeks to enhance productivity and sustainability in biologics manufacturing",
-"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVHBwcEF5cEdFRnVIRWVFVmxyWmZVYnZERmcwVXR4RGc5NmV5YVdYYTR4cm1pWmY2bVhPekdsdU43cDZ4WHJMTUk3b2RkUTcxOUxJSkMwWHB5TGpzbDZtSHEyUWpmWUlBWjM3Y1JVOW1MX3RrdUY4VV9UcUJfNEhVUmZOTzFZQldmWGJ4aHZXcVdLVGRMTHc?oc=5",
-"s": "Singapore Economic Development Board (EDB)",
-"at": "2026-11-26T07:53:48Z",
-"sig": [
-"expand"
-]
-},
-{
-"t": "Jet Aviation invests in major Singapore hangar expansion",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV3hzN3hhMVE1UzlFaXZwUW00VEVWQXYxdDZYd19fRHBzcENaZVh0NmZUUE9lZmNNVk9UNUlZSG9qcXNrdGRIcUk3anZFZzYwUWdrVDUxdXl0UGY4djdYdnlfSDl2VVhwMzNKbEVJdzhVVElvcFhLTVJTR2pBNk95MlQ3d0draUFuSE81QUE4enVGcnNo?oc=5",
-"s": "AviTrader Aviation News",
-"at": "2026-11-25T12:46:56Z",
-"sig": [
-"expand"
-]
-},
-{
-"t": "Asia’s AI race heads offshore with launch of Floating Data Centres in Singapore",
-"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPREt3Rk90STdoQlFjeGVtd0sxTGhyZkd6Mm1oTlRWY2RvNExxU2I0a0RreV9YNDg0dWQwbTVXRy0zUWtxcHlkYTBZc1FGSVBjXzBjeXZ1TEFYeHdmSmFVS1FVQ0w0YjdoY3FLNXpBbV91ZXdXQUQwTktzRHlETjRRTW9lc3R5VUEteE9Jb1ZCeG84akZGM2hNaEs3b0lYMk1LVjB5eWVNWXN3SUVMdXROcGhpZVlac0NDcmhjd1l6QndMM3oz?oc=5",
-"s": "The Malaysian Reserve",
-"at": "2026-11-25T10:06:29Z",
-"sig": [
-"expand"
-]
-},
-{
-"t": "Urban Space Launches ‘Store and Workspace’ as Singapore’s SME Count Hits Record",
-"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSGd2VFE1RVgzWUNQdUdGdnh6X3c0SXVqZWxXbXVrN1VFeGcwOG5SUzQ4eHhhcFNOM0JNaXdUUW54a3U4S2I1S3AzaXB6T1ExdGRqaHM4U3ZJejljSGdwVmMxVFFQLUpMQnZscE9VeG4wcWJkalNQd1lQM05Ua0hrOFdOVWJyRVRzWlo4QUY5cU9HWXoxVlIweGl0dTlWREctcXU5aUNyUFliV2R2UThjSXhRUks0dTNpbFZj?oc=5",
-"s": "The Sun Malaysia",
-"at": "2026-11-25T08:41:53Z",
-"sig": [
-"expand"
-]
-},
-{
-"t": "Singapore's Igloo Acquires UAE Insurtech Firm Democrance to Scale Up",
-"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTElXajZFTWlTZWxKMnJfajJGdTB2cFdudllWUGdQOVdhUjA2TWVYM0E4TEZaSHI4ZlRwLXhjOUN4R1VyMlpWMWtnY2IwV1RmU1FhMnk1S0dYNkEyektqdWU0SXlucV8yNjF3bmU0U2c5OGVkUy1TbmdOZWJUUWRSZTYwOXJaSEZydzN0SzlLcl9XQ2RIRHlscWtpYlAyV0dOV1g3WE4yNnBOQjdMOTVhNmxtMmE4YjQ5bTJQX2tFT291Zw?oc=5",
-"s": "Asia Business Outlook",
-"at": "2026-11-25T23:34:09Z",
-"sig": [
-"money"
-]
-},
-{
-"t": "Singapore Aero Engine Services to invest $242m in new aerospace facilities; 500 jobs to be created",
-"u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNTJkQ1V4Znp2LWdmZ0FUaFhSd0JxajVxSzl4eHViaElnNjJKZFBHbUNiMU5hSFljcElvTXdFRVJxT2R0U1pRNW1jN2IxUWQtY21yc2I1Vi04T2dzbUFtNWFHZElnS1dVY0NkOGg5S0NMeGI2eDU4YlRKOEhkdnhBc0c3eTd0aTdIcDhia2p2M3o2LVlxOUd1MGFwWTFVUHhNaG91T3JaWGhFYXBrS1J6aDk1cS1KM2J3bVpfUUhWRlMxZXA2bTFEMDNwQlNxczdxZWhZ?oc=5",
-"s": "Singapore Economic Development Board (EDB)",
-"at": "2026-11-25T08:00:00Z",
-"sig": [
-"money"
 ]
 },
 {
@@ -5996,39 +4969,12 @@
 ]
 },
 {
-"t": "Product | PMI's ZYN Launches BEYOND Limited-Edition Series in Sweden With Two 9mg Nicotine Pouches",
-"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObmlmS3dLanJHLWl6ZE1OLWVVbTRJZGNYYXlzak5FQ0dwM2N4UTIwOWJLajk4UTNRWFJ4TW1lUV9jZ19wNmozVE04TW5HOERoMVRKQkEwWDZVMFpMR3VrLWo1bkprOUg0WmRTa0pDeHdwUkFlWlFON1U4dkhBSGxxSXBLQlZOeXd2YTd1NkRwaXJlWWlwYVFjM0EwYW1XY1lCallsTXkwYko0alZTQVJoaXA5cEJjUU5jWUlJa3JGbHlKc1U?oc=5",
-"s": "2Firsts",
-"at": "2026-11-26T02:56:40Z",
-"sig": [
-"expand"
-]
-},
-{
-"t": "Cerberus buys Swedish fintech company Brocc Finance",
-"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2VpajlfWUkxVThCcGtfMFJXbjF0dFpOR1ppQzRHclJ3a3JnckVEWEIyNFVyc1RETjdFSkhBRlNIQ2tYLTJCcVNHTHdVLXh4UWhuSVkwNFlFZ3pXUFdOU2stejBsT3Z0bFBSOFlPU1Z3WUlpYXpubWhwcHZhVWY3UU5sTHc0Tk1qZ3VoNzBYSjRhOW1BWTFEdS1Jdw?oc=5",
-"s": "PEI Private Equity",
-"at": "2026-11-25T14:20:10Z",
-"sig": [
-"money"
-]
-},
-{
 "t": "Mandatum launches new ETF as part of product range expansion",
 "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBua2NYOG1nbmRCa3hhZHBPZ25BcHg3eGxyWnNYQ1lnbW9ZTmhmQWxvWTlHSEY1WEdQVnNZYWxkVEQ3UmU5TFNwQUwzc0o4aTIzWVBpVUs4VkNiMmIxZVpQenQ0dWJDbUFyU1Fzei1Raw?oc=5",
 "s": "AMWatch",
 "at": "2026-11-26T13:01:06Z",
 "sig": [
 "expand"
-]
-},
-{
-"t": "Bellman Group completes the acquisition of Vägsäk AB",
-"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbVVETG02V3Q5aDhhbnJpSnQ3eEQ1b3N5cXhmZDZrZDEySElOQjRqUGU3c2VWMXU4UEQzNHFuaXF3STMxYnljclhMWC00aHJLVzQtbHdQb2lYVUlCVmFRVWsxMnVrT3NpYzVvd3YzUHJNS3BScml0VnFfb0JjUW1YcGZDMVVGYmtxalMtUDVJNlNUaXcweUFOclFLeVlDalFUYnM5ZkE4Qk1UVFY0WVVHZ2tDNUdSWUlpeHc?oc=5",
-"s": "TradingView",
-"at": "2026-11-26T07:35:00Z",
-"sig": [
-"money"
 ]
 }
 ],
@@ -6075,8 +5021,8 @@
 "AU:1": "2026-12-01T07:49:42Z",
 "RU:0": "2026-12-02T05:57:10Z",
 "RU:1": "2026-12-02T05:57:10Z",
-"PE:0": "2026-11-29T21:53:58Z",
-"PE:1": "2026-11-29T21:53:58Z",
+"PE:0": "2026-12-03T07:54:12Z",
+"PE:1": "2026-12-03T07:54:12Z",
 "DE:0": "2026-11-30T03:34:57Z",
 "DE:1": "2026-11-30T03:34:57Z",
 "FR:0": "2026-11-30T03:34:57Z",
@@ -6095,11 +5041,11 @@
 "HR:1": "2026-12-01T07:49:42Z",
 "AT:0": "2026-12-02T05:57:10Z",
 "AT:1": "2026-12-02T05:57:10Z",
-"CH:0": "2026-11-29T14:26:33Z",
-"CH:1": "2026-11-29T14:26:33Z",
-"US:0": "2026-11-29T14:26:33Z",
-"US:1": "2026-11-29T14:26:33Z",
-"BG:0": "2026-11-29T14:26:33Z",
+"CH:0": "2026-12-03T07:54:12Z",
+"CH:1": "2026-12-03T07:54:12Z",
+"US:0": "2026-12-03T07:54:12Z",
+"US:1": "2026-12-03T07:54:12Z",
+"BG:0": "2026-12-03T07:54:12Z",
 "BG:1": "2026-11-29T21:53:58Z",
 "HK:0": "2026-11-29T21:53:58Z",
 "HK:1": "2026-11-30T03:34:57Z",
@@ -6108,7 +5054,7 @@
 "ES:0": "2026-11-30T03:34:57Z",
 "ES:1": "2026-12-02T05:57:10Z",
 "NL:0": "2026-12-02T05:57:10Z",
-"NL:1": "2026-11-29T14:26:33Z",
+"NL:1": "2026-12-03T07:54:12Z",
 "IT:0": "2026-11-30T03:34:57Z",
 "IT:1": "2026-11-30T03:34:57Z",
 "HU:0": "2026-12-02T05:57:10Z",
@@ -6119,8 +5065,8 @@
 "RO:1": "2026-11-30T03:34:57Z",
 "RS:0": "2026-12-01T07:49:42Z",
 "RS:1": "2026-11-30T17:11:29Z",
-"IN:0": "2026-11-29T14:26:33Z",
-"IN:1": "2026-11-29T14:26:33Z",
+"IN:0": "2026-12-03T07:54:12Z",
+"IN:1": "2026-12-03T07:54:12Z",
 "JP:0": "2026-11-30T17:11:29Z",
 "JP:1": "2026-12-01T07:49:42Z",
 "CA:0": "2026-11-29T03:08:02Z",
