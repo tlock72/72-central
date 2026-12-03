@@ -504,6 +504,29 @@ def main():
             del new[twin]  # ESPN couldn't be read this run: keep whichever copy is further on
             continue
         del new[aid]
+
+    # The Live Tennis API sometimes lists one match twice under two ids (e.g. Kuzuhara v Pignaton at
+    # "M25 Port St. Lucie" and "M25 Port St. Lucie, FL (USA)", one finished, one still "scheduled").
+    # Same 72 player, same opponent, same round, within a day and a word in common in the tournament name
+    # = one match: the copy that is further on is kept; two finals that disagree on the winner are left blank.
+    def twin_event(a, b):
+        w = lambda m: {x for x in espn.fold(m.get("tournament") or "") if len(x) > 2}
+        return bool(w(a) & w(b))
+
+    for aid in sorted([k for k in new if not isinstance(k, str)], key=lambda k: -rank.get(new[k]["status"], 0)):
+        if aid not in new:
+            continue
+        m = new[aid]
+        for bid in [k for k in new if k != aid and not isinstance(k, str)]:
+            e = new[bid]
+            if not (same(m, e) and twin_event(m, e) and (m.get("round") or "") == (e.get("round") or "")):
+                continue
+            rid = next(iter(ours(m) & ours(e)))
+            if m["status"] == e["status"] == "finished" and won(m, rid) != won(e, rid):
+                conflicts.append(f'{m["p1"]} v {m["p2"]} ({m["tournament"]}, {m["date"]})')
+                new[aid] = m = dict(m, status="scheduled", score="", winner=None)
+            print("dropped a second feed copy of the same match:", e["p1"], "v", e["p2"], e["tournament"], e.get("round"))
+            del new[bid]
     if conflicts:
         data["conflicts"] = {"date": today_s, "matches": conflicts}
         print("ESPN and the Live Tennis API disagree on the winner, result left blank:", conflicts)
