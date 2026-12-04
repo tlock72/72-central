@@ -202,9 +202,14 @@ def itf_missed(matches, cutoff):
     rnd = {"Q-R1": "Q1", "Q-R2": "Q2", "Q-R3": "Q3", "Q-F": "Q final", "F": "Final"}
     stage = ["Q-R1", "Q-R2", "Q-R3", "Q-F", "R1", "R128", "R2", "R64", "R3", "R32", "R4", "R16", "QF", "SF", "F"]
     out = []
+    today = NOW.astimezone(UK).strftime("%Y-%m-%d")
+    oop = load("itfoop.json", {}).get("matches") or {}
     for rid, rec in files.items():
         last = None  # (start, stage, match): the last missed match
         mine = [m for m in matches if rid in (m.get("p1Id"), m.get("p2Id"))]
+        up = itf_upcoming(rid, rec, mine, today, oop, category_of, rnd, stage)
+        if up:
+            out.append(up)
         for r in rec.get("results") or []:
             if r.get("src") != "itf-pro" or r.get("res") not in ("W", "L") or r.get("x"):  # x: Tennis Explorer fill-in, not the ITF
                 continue
@@ -232,6 +237,50 @@ def itf_missed(matches, cutoff):
         if last:
             out.append(last[2])
     return out
+
+
+def itf_upcoming(rid, rec, mine, today, oop, category_of, rnd, stage):
+    """A pro's next ITF / Challenger match that the feed never listed, from the ITF's own draw in their results/ file
+    (a match there with no result yet, at an event running today). Its day, court and time come from the ITF's order
+    of play (itf_oop.py, keyed by oopKey); until that is out the page says "Day TBC". Rebuilt every run, so it goes
+    as soon as the feed lists the match or the ITF has the result. Never shown from a results file over a day old."""
+    upd = rec.get("updated") or ""
+    if not upd or NOW - datetime.fromisoformat(upd.replace("Z", "+00:00")) > timedelta(hours=26):
+        return None
+    if any(m["status"] in ("scheduled", "live") for m in mine):
+        return None  # the feed already has a match to play for them: never two
+    best = None
+    for r in rec.get("results") or []:
+        if r.get("src") != "itf-pro" or r.get("res") or r.get("x") or r.get("cat") not in ("ITF", "CH"):
+            continue
+        if not (r.get("start") or "9") <= today <= (r.get("end") or ""):
+            continue
+        opp = " ".join(w.title() if w.isupper() and not w.endswith(".") else w for w in (r.get("o") or "").split())
+        words = {w for w in norm(opp).split() if len(w) > 1}
+        if not words or words & {"tbc", "tbd", "bye", "qualifier", "lucky", "loser"}:
+            continue  # opponent not known yet
+        if any(words & {w for w in norm(m["p2"] if m.get("p1Id") == rid else m["p1"]).split() if len(w) > 1} for m in mine):
+            continue  # already on the site from a feed
+        key = (r.get("link") or "").rstrip("/").split("/")[-1]
+        if not key:
+            continue
+        at = stage.index(r["r"]) if r.get("r") in stage else -1
+        if not best or at > best[0]:
+            best = (at, r, opp, key)
+    if not best:
+        return None
+    _, r, opp, key = best
+    ok = f"itf-{rid}-{key}-{r['r']}"
+    m = {"src": "itfup", "oopKey": ok, "itfKey": key, "date": today, "time": "", "tbc": True,
+         "tournament": r.get("t") or "", "category": category_of(r), "round": rnd.get(r["r"], r["r"]),
+         "p1": short(ROSTER[rid][0]), "p1Id": rid, "p2": opp, "p2Id": None,
+         "status": "scheduled", "score": "", "points": None, "server": None, "winner": None,
+         "note": "From the ITF's own draw (our score feed didn't list this match), so there's no live score. "
+                 "The result shows after the ITF's next update."}
+    slot = oop.get(ok)
+    if slot and slot.get("date"):
+        m.update(date=slot["date"], tbc=False)
+    return m
 
 
 def main():
@@ -587,7 +636,7 @@ def main():
     def key(m):
         return (m["date"], tuple(sorted(norm(m["p1"]).split()[-1:] + norm(m["p2"]).split()[-1:])))
     api_keys = {key(m) for m in new.values()}
-    manual = [m for m in data["matches"] if not m.get("apiId") and m.get("src") != "itfres" and key(m) not in api_keys
+    manual = [m for m in data["matches"] if not m.get("apiId") and m.get("src") not in ("itfres", "itfup") and key(m) not in api_keys
               and not any(same(m, x, days=2) for x in new.values())]
     cutoff = (NOW - timedelta(days=7)).astimezone(UK).strftime("%Y-%m-%d")
     today = uk_now.strftime("%Y-%m-%d")

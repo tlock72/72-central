@@ -104,13 +104,15 @@ def roster_rows(files):
 
 
 def just_played():
-    """Roster ids with a finished match today or yesterday (UK) in the score files."""
+    """Roster ids with a finished match today or yesterday (UK) in the score files, or a match only the ITF's draw has."""
     since = (T - timedelta(days=1)).isoformat()
     ids = set()
     for f in ("data.json", "itfm.json", "te.json"):
         for m in P.load(f, {}).get("matches") or []:
             if m.get("status") == "finished" and (m.get("date") or "") >= since:
                 ids.update(x for x in (m.get("p1Id"), m.get("p2Id")) if x)
+            elif m.get("src") == "itfup":  # a match only the ITF's draw has: its result can only come from the ITF
+                ids.add(m.get("p1Id"))
     return ids
 
 

@@ -6228,9 +6228,9 @@ async function load(){
     // our pros' ITF World Tennis Tour matches: the ITF's own order of play (itf_oop.py) replaces the Live Tennis API's
     // estimated start time, which is often just when play starts that day. If the ITF has it on another day, that day wins.
     try { const ro = await fetch("itfoop.json?t=" + Date.now(), { cache: "no-store" }); if (ro.ok) { const oop = (await ro.json()).matches || {};
-      for (const m of STATE.matches || []) { const o = oop[m.apiId]; if (!o || m.status !== "scheduled" || !o.slot) continue;
+      for (const m of STATE.matches || []) { const o = oop[m.apiId || m.oopKey]; if (!o || m.status !== "scheduled" || !o.slot) continue;
         // the feed's own time is dropped everywhere (home, roster), so it can never show next to the official slot
-        Object.assign(m, { date: o.date, time: "", slot: o.slot, oop: true, timeAt: o.at || m.timeAt }); } } } catch (e) {}
+        Object.assign(m, { date: o.date, time: "", slot: o.slot, oop: true, tbc: false, timeAt: o.at || m.timeAt }); } } } catch (e) {}
     try { const ri = await fetch("itf.json?t=" + Date.now(), { cache: "no-store" }); if (ri.ok) ITF = await ri.json(); } catch (e) {}
     try { const rl = await fetch("titles.json?t=" + Date.now(), { cache: "no-store" }); if (rl.ok) TITLES = await rl.json(); } catch (e) {}
     normalizeMatches(STATE);

@@ -94,6 +94,13 @@ def main():
     events = json.load(open("schedule.json")).get("events") or []
     want = {}   # tournament key -> [(apiId, our surname, opponent surname)]
     for m in data.get("matches") or []:
+        if m.get("src") == "itfup" and m.get("oopKey") and m.get("itfKey"):
+            # a match the feed never listed, from the ITF's own draw (update.py itf_upcoming): the ITF key is known
+            # and its day isn't, so today's and tomorrow's orders of play are both searched
+            rid = m.get("p1Id")
+            if rid in ros:
+                want.setdefault(m["itfKey"], []).append((m["oopKey"], last_word(ros[rid][0]), last_word(m["p2"])))
+            continue
         if not isinstance(m.get("apiId"), int) or m.get("status") != "scheduled" or m.get("date") not in days:
             continue
         rid = m.get("p1Id") if m.get("p1Id") in ros else m.get("p2Id") if m.get("p2Id") in ros else None
