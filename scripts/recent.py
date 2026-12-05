@@ -244,7 +244,44 @@ def topup(rec, name, nat, g, pro=False, force=False):
     def covered(row):
         st = date.fromisoformat(row["start"])
         return any(s == row["start"] or (abs((date.fromisoformat(s) - st).days) <= 13 and key(t) & key(row["t"])) for s, t in itf)
-    extra = [r for r in tournaments(ms, g) if not covered(r)]
+    rows = tournaments(ms, g)
+    extra = [r for r in rows if not covered(r)]
+    # the ITF gives a tournament's dates but not each match's day: take the day from Tennis Explorer's copy of the
+    # same tournament ("txDay"). Paired in order when both list the same number of matches with the same wins and
+    # losses (Tennis Explorer's round names and name order can differ: "R16" / "R2", "T. Jialin" / "J. Tian"), else
+    # match by match on the same round and an opponent surname in common; never a guess
+    stage = ["Q-R1", "Q-R2", "Q-R3", "Q-F", "R1", "R128", "R2", "R64", "R3", "R32", "R4", "R16", "QF", "SF", "F"]
+    sur = lambda o: {w for w in words(o).split() if len(w) > 2}
+    same = lambda r, x: r["start"] == x["start"] or (abs((date.fromisoformat(r["start"]) - date.fromisoformat(x["start"])).days) <= 13
+                                                   and bool(key(r["t"]) & key(x["t"])))
+    for r in base:
+        r.pop("txDay", None)
+    ev = {}
+    for x in rows:
+        if x not in extra:
+            ev.setdefault((x["start"], x["t"], x["link"]), []).append(x)
+    for xs in ev.values():
+        its = {}
+        for r in base:
+            if r.get("src") == "itf-pro" and r.get("start") and same(r, xs[0]):
+                its.setdefault((r["start"], r["t"]), []).append(r)
+        exact = {k: v for k, v in its.items() if k[0] == xs[0]["start"]}
+        its = exact or its  # back-to-back weeks at one venue (Lousada 1 and 2): the same week wins
+        if len(its) != 1:
+            continue
+        it = sorted(next(iter(its.values())), key=lambda r: stage.index(r["r"]) if r["r"] in stage else 99)
+        xs = sorted(xs, key=lambda x: x["day"])
+        if len(it) == len(xs) and [r["res"] for r in it] == [x["res"] for x in xs] and len({r["r"] for r in it}) == len(it):
+            pairs = list(zip(it, xs))
+        else:
+            pairs = []
+            for x in xs:
+                hit = [r for r in it if r["r"] == x["r"] and sur(r.get("o") or "") & sur(x["o"])]
+                if len(hit) == 1:
+                    pairs.append((hit[0], x))
+        for r, x in pairs:
+            if r["start"] <= x["day"] <= (r.get("end") or x["day"]):
+                r["txDay"] = x["day"]
     tx["at"] = iso(now())
     tx["sig"] = f'{len(base)}|{base[0].get("start") if base else ""}|{base[0].get("t") if base else ""}|{len(extra)}'
     rec["tx"] = tx

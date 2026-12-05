@@ -220,12 +220,14 @@ def itf_missed(matches, cutoff):
             sc = "" if wo else r.get("s") or ""
             if not won:
                 sc = re.sub(r"(\d+)-(\d+)", r"\2-\1", sc)
-            m = {"src": "itfres", "date": r["start"], "noDay": True, "time": "", "tournament": r.get("t") or "",
+            m = {"src": "itfres", "date": r.get("txDay") or r["start"], "time": "", "tournament": r.get("t") or "",
                  "category": category_of(r), "round": rnd.get(r["r"], r["r"]) + (" (walkover)" if wo else ""),
                  "p1": short(ROSTER[rid][0]) if won else opp, "p1Id": rid if won else None,
                  "p2": opp if won else short(ROSTER[rid][0]), "p2Id": None if won else rid,
                  "status": "finished", "score": sc, "winner": 1,
                  "note": "Result from the ITF's own records (our score feed didn't list this match)."}
+            if not r.get("txDay"):
+                m["noDay"] = True  # no day from Tennis Explorer either: the page says "Day not given"
             at = (r["start"], stage.index(r["r"]) if r["r"] in stage else -1)
             if not last or at > last[:2]:
                 last = (*at, m)
