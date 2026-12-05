@@ -13,22 +13,25 @@ def get(path, **params):
     except urllib.error.HTTPError as e:
         return e.code, e.read().decode()[:400]
 
-def rows(res):
-    st, body = res
-    return st, (body.get("data", []) if isinstance(body, dict) else []), body
+def show(label, res, n=1500):
+    status, body = res
+    print(f"\n===== {label} -> HTTP {status}")
+    print((json.dumps(body, indent=1) if not isinstance(body, str) else body)[:n])
 
-def line(m):
+# Why has Joel Schwaerzler no ranking? List every matching player record and its detail.
+seen = set()
+for term in ("Schwaerzler", "Schwarzler", "Joel Josef", "Schw\u00e4rzler"):
+    st, body = get("/players", search=term, limit=20)
+    rows = body.get("data", []) if isinstance(body, dict) else []
+    print(f"\n===== search '{term}' -> HTTP {st}, {len(rows)} results")
+    for p in rows:
+        print(" ", p.get("id"), "|", p.get("name"), "| tour", p.get("tour"), "| rank", p.get("ranking"), "| pts", p.get("ranking_points"), "| born", p.get("birthday"), "| doubles", p.get("is_doubles_team"))
+        if "schw" in (p.get("name") or "").lower() and p.get("id") not in seen:
+            seen.add(p.get("id"))
+for pid in seen:
+    show(f"/players/{pid}", get(f"/players/{pid}"), 1500)
+st, body = get("/matches", status="upcoming", player=list(seen), limit=10)
+print("\n===== upcoming for those ids ->", st)
+for m in (body.get("data", []) if isinstance(body, dict) else []):
     pl = m.get("players", {})
-    p1, p2 = pl.get("p1") or {}, pl.get("p2") or {}
-    return f"  {m.get('id')} | {m.get('tournament')} | {m.get('round_code')} | {m.get('scheduled_time')} | {m.get('status')} | {p1.get('id')} {p1.get('name')} vs {p2.get('id')} {p2.get('name')}"
-
-# Mariia Makarova: the feed has several singles records for her name. Which one gets her matches?
-ids = [5571, 5944, 19231, 47938]
-for label, params in (("completed 23 Nov - 6 Dec", dict(status="completed", **{"from": "2026-11-23", "to": "2026-12-06"})),
-                      ("upcoming", dict(status="upcoming", **{"from": "2026-12-05", "to": "2026-12-14"}))):
-    st, ms, body = rows(get("/matches", player=ids, limit=200, **params))
-    print(f"\n===== {label} for {ids} -> HTTP {st}, {len(ms)} matches")
-    if st != 200:
-        print(str(body)[:400])
-    for m in ms:
-        print(line(m))
+    print(" ", m.get("id"), m.get("tournament"), m.get("scheduled_time"), "|", (pl.get("p1") or {}).get("id"), (pl.get("p1") or {}).get("name"), "vs", (pl.get("p2") or {}).get("id"), (pl.get("p2") or {}).get("name"))
