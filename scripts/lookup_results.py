@@ -22,6 +22,7 @@ from datetime import timedelta, datetime
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import prospects as P
+import recent  # keep_days: Tennis Explorer match days kept when the ITF rows are rebuilt
 import suggest_results as S
 import update as U  # ROSTER: the 72 players (name, tour)
 
@@ -262,6 +263,7 @@ def main():
         if res is not None:
             res.sort(key=lambda r: (r["end"], r["start"], r.get("day") or ""), reverse=True)
             rec.update({"results": res, "w": sum(r["res"] == "W" for r in res), "l": sum(r["res"] == "L" for r in res)})
+            recent.keep_days(rec)  # match days from Tennis Explorer, which the ITF doesn't give, survive the rebuild
         rec["name"] = rname
         json.dump(rec, open(path_of(tour, name), "w"), ensure_ascii=False, separators=(",", ":"))
         changed = True

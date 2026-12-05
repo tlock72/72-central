@@ -64,6 +64,11 @@ def gaps():
                     who = " v ".join(x for x in (m.get("p1") or m.get("p1Id"), m.get("p2") or m.get("p2Id")) if x)
                     out.append(f"No result found for {who} ({m.get('tournament')}, {m.get('round') or ''}, {m.get('date')}) "
                                f"from the {src}. Check SofaScore / the event page.")
+    # 1b) a result only the ITF had (itf_missed() in update.py) whose match day couldn't be found on Tennis Explorer
+    for m in load("data.json").get("matches") or []:
+        if m.get("src") == "itfres" and m.get("noDayWhy"):
+            out.append(f"No match day for {m.get('p1')} v {m.get('p2')} ({m.get('tournament')}, {m.get('round')}, week of "
+                       f"{m.get('date')}): {m['noDayWhy']}, so the site says \"Day not given\". Check the event page.")
     # 2) ITF junior matches: last attempt was blocked or failed
     im = load("itfm.json")
     if im.get("tried") and im.get("tried") != im.get("checked"):

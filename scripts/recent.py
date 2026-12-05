@@ -210,6 +210,19 @@ def day_key(r):
     return f'{r.get("start")}|{r.get("t")}|{r.get("r")}|{r.get("o")}'
 
 
+def keep_days(rec):
+    """The other scripts rebuild the ITF rows from the ITF alone, which drops txDay: put back the days found last time
+    (kept on rec["tx"]["days"]), with no Tennis Explorer read. Returns how many were put back."""
+    days = (rec.get("tx") or {}).get("days") or {}
+    n = 0
+    for r in rec.get("results") or []:
+        d = None if r.get("x") else days.get(day_key(r))
+        if d and r.get("txDay") != d:
+            r["txDay"] = d
+            n += 1
+    return n
+
+
 def topup(rec, name, nat, g, pro=False, force=False):
     """Rebuilds the Tennis Explorer fill-in on rec["results"]. pro: an ATP/WTA list player (else only players with
     ITF pro results). Returns True if rec changed. Raises Stop when Tennis Explorer can't be used this run."""
@@ -220,14 +233,7 @@ def topup(rec, name, nat, g, pro=False, force=False):
     tx = rec.get("tx") or {}
     if tx.get("q") != [name, nat, g]:
         tx = {}
-    # the other scripts rebuild the ITF rows from the ITF alone, which drops txDay: put back the days found last time
-    # (kept on tx["days"]), so a rebuild between two Tennis Explorer reads doesn't lose them
-    put_back = 0
-    for r in base:
-        d = (tx.get("days") or {}).get(day_key(r))
-        if d and r.get("txDay") != d:
-            r["txDay"] = d
-            put_back += 1
+    put_back = keep_days(rec) if tx else 0
     # the ITF part was just re-read (the scripts rebuild "results" from the ITF alone): rebuild the fill-in now
     sig = f'{len(base)}|{base[0].get("start") if base else ""}|{base[0].get("t") if base else ""}|{len(had)}'
     if not force and ago(tx.get("at")) < EVERY and tx.get("sig") == sig:

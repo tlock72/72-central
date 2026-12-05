@@ -228,6 +228,13 @@ def itf_missed(matches, cutoff):
                  "note": "Result from the ITF's own records (our score feed didn't list this match)."}
             if not r.get("txDay"):
                 m["noDay"] = True  # no day from Tennis Explorer either: the page says "Day not given"
+                tx = rec.get("tx") or {}
+                # why, for report_gaps.py: not linked on Tennis Explorer, or read since this ITF result and still no match
+                # day; otherwise Tennis Explorer hasn't been read since (it is, within 3 hours), so nothing to alert yet
+                if not tx.get("slug"):
+                    m["noDayWhy"] = "not found on Tennis Explorer"
+                elif (tx.get("at") or "") >= (rec.get("updated") or "~"):
+                    m["noDayWhy"] = "Tennis Explorer has no matching match"
             at = (r["start"], stage.index(r["r"]) if r["r"] in stage else -1)
             if not last or at > last[:2]:
                 last = (*at, m)
