@@ -103,6 +103,12 @@ def roster_rows(files):
     return out
 
 
+def waiting(old, today):
+    """A match still to be played at an event that hasn't ended. The score feed can miss a whole event
+    (Mariia Makarova, W15 Lousada 2, Dec 2026), so the ITF file is the only place its result shows up."""
+    return any(r.get("res") == "" and (r.get("end") or "") >= today for r in old.get("results") or [])
+
+
 def just_played():
     """Roster ids with a finished match today or yesterday (UK) in the score files."""
     since = (T - timedelta(days=1)).isoformat()
@@ -163,7 +169,7 @@ def main():
         old = P.load(path_of(tour, row[1]), {})
         if old.get("day") != today:
             add(tour, row[1], row[7] if len(row) > 7 else "", rid, "daily")
-        elif rid in played and P.ago(old.get("updated")) > timedelta(hours=3):
+        elif (rid in played or waiting(old, today)) and P.ago(old.get("updated")) > timedelta(hours=3):
             add(tour, row[1], row[7] if len(row) > 7 else "", rid, "just played")
         else:
             seen.add((tour, sorted_words(row[1])))
