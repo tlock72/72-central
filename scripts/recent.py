@@ -205,6 +205,11 @@ def tournaments(ms, g=None):  # g: kept for callers
     return rows
 
 
+def day_key(r):
+    """One ITF match, for remembering its Tennis Explorer day: tournament start, name, round and opponent."""
+    return f'{r.get("start")}|{r.get("t")}|{r.get("r")}|{r.get("o")}'
+
+
 def topup(rec, name, nat, g, pro=False, force=False):
     """Rebuilds the Tennis Explorer fill-in on rec["results"]. pro: an ATP/WTA list player (else only players with
     ITF pro results). Returns True if rec changed. Raises Stop when Tennis Explorer can't be used this run."""
@@ -215,12 +220,20 @@ def topup(rec, name, nat, g, pro=False, force=False):
     tx = rec.get("tx") or {}
     if tx.get("q") != [name, nat, g]:
         tx = {}
+    # the other scripts rebuild the ITF rows from the ITF alone, which drops txDay: put back the days found last time
+    # (kept on tx["days"]), so a rebuild between two Tennis Explorer reads doesn't lose them
+    put_back = 0
+    for r in base:
+        d = (tx.get("days") or {}).get(day_key(r))
+        if d and r.get("txDay") != d:
+            r["txDay"] = d
+            put_back += 1
     # the ITF part was just re-read (the scripts rebuild "results" from the ITF alone): rebuild the fill-in now
     sig = f'{len(base)}|{base[0].get("start") if base else ""}|{base[0].get("t") if base else ""}|{len(had)}'
     if not force and ago(tx.get("at")) < EVERY and tx.get("sig") == sig:
-        return False
+        return put_back > 0
     if not tx.get("slug") and ago(tx.get("tried")) < RETRY and tx.get("v") == LINK_V:
-        return False
+        return put_back > 0
     if not tx.get("slug"):
         slug, note = find(name, nat, g)
         tx = {"q": [name, nat, g], "tried": iso(now()), "v": LINK_V}
@@ -282,6 +295,7 @@ def topup(rec, name, nat, g, pro=False, force=False):
         for r, x in pairs:
             if r["start"] <= x["day"] <= (r.get("end") or x["day"]):
                 r["txDay"] = x["day"]
+    tx["days"] = {day_key(r): r["txDay"] for r in base if r.get("txDay")}
     tx["at"] = iso(now())
     tx["sig"] = f'{len(base)}|{base[0].get("start") if base else ""}|{base[0].get("t") if base else ""}|{len(extra)}'
     rec["tx"] = tx
