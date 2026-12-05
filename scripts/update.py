@@ -303,6 +303,12 @@ def main():
         json.dump(players, f, indent=1, ensure_ascii=False)
 
     id2rid = {v["apiId"]: k for k, v in players.items() if v.get("apiId")}
+    # "also" in players.json: extra feed records for the same person (the feed sometimes starts a new record,
+    # e.g. Mariia Makarova moved to 47938 when she got a WTA ranking while matches still came under 5571).
+    # Their matches are tracked too; the ranking always comes from apiId. Set by hand, only for a proven match.
+    for k, v in players.items():
+        for extra in v.get("also") or []:
+            id2rid.setdefault(extra, k)
     ids = list(id2rid)
     if not ids:
         print("no players resolved"); return
