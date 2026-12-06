@@ -28,8 +28,13 @@ jobs:
           git add schedule.json
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -q -m "Update tour schedule"
-          if git pull -q --rebase -X theirs; then git push
-          else git rebase --abort; echo "Another update saved first - skipping, tomorrow's run will catch up"; fi
+          # up to 5 tries: another job can save in the second between our pull and push
+          for i in 1 2 3 4 5; do
+            if ! git pull -q --rebase -X theirs; then git rebase --abort; echo "Another update saved first - skipping, tomorrow's run will catch up"; exit 0; fi
+            if git push -q; then exit 0; fi
+            echo "Another job saved at the same moment - trying again"; sleep $((i * 5))
+          done
+          echo "Still clashing after 5 tries - skipping, tomorrow's run will catch up"
       - name: Tell Tobey about anything missed (GitHub issue + email)
         if: always()
         continue-on-error: true

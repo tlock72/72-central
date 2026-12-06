@@ -254,9 +254,19 @@ def main():
     problems = gaps()
     if not problems:
         print("nothing missing"); return
-    issues = json.loads(gh("issue", "list", "--state", "open", "--search", f'"{TITLE}" in:title', "--json", "number,title,body,comments"))
+    issues = json.loads(gh("issue", "list", "--state", "open", "--search", f'"{TITLE}" in:title', "--json", "number,title,body"))
     issue = next((i for i in issues if i["title"] == TITLE), None)
-    said = "" if not issue else issue["body"] + "\n".join(c["body"] for c in issue["comments"])
+    said = ""
+    if issue:
+        # read every comment, page by page: "issue list" only gives the first 100, so once the
+        # issue had more than that, old problems looked new and were emailed again every run
+        bodies, page = [issue["body"]], 1
+        while True:
+            got = json.loads(gh("api", f"repos/{REPO}/issues/{issue['number']}/comments?per_page=100&page={page}"))
+            bodies += [c["body"] for c in got]
+            if len(got) < 100: break
+            page += 1
+        said = "\n".join(bodies)
     new = [p for p in problems if p not in said]
     if not new:
         print("already reported"); return
