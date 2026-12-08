@@ -14,8 +14,12 @@ itfjr_history.json: a move of -1 means "not tracked then".
 
 If the ITF answers with its bot check the script stops straight away (it never tries to get past
 it) and keeps the previous list; the error is alerted by report_gaps.py.
+
+If the list doesn't match, the ITF has usually put out a new week since our juniors' profiles were
+read (that happens on Monday morning, the new week often comes out later in the day), so the
+profiles are read again once (itf_juniors.py) and the list is checked against the fresh ranks.
 """
-import json, os, re, time, urllib.parse, urllib.request
+import json, os, re, subprocess, sys, time, urllib.parse, urllib.request
 from datetime import date, datetime, timedelta, timezone
 
 BASE = "https://www.itftennis.com/tennis/api/PlayerRankApi/GetPlayerRankings"
@@ -164,7 +168,7 @@ def main():
     if not wk:
         print("itf.json has no ranking date yet"); return
     roster = {p["itfId"]: rid for rid, p in (itf.get("players") or {}).items() if p.get("itfId")}
-    changed = False
+    changed = refreshed = False
     for key, code in GENDERS.items():
         if (out.get(key) or {}).get("week") == wk and not FORCE:
             print(key, "already on the week of", wk); continue
@@ -173,6 +177,16 @@ def main():
             if len(rows) < 300:
                 raise RuntimeError(f"only {len(rows)} players listed")
             seen, bad = check(rows, itf, wk)
+            if bad and not refreshed:
+                # The ITF may have put out a new week since our juniors' profiles were read: read them again
+                print(key, "doesn't match", ", ".join(bad[:3]), "- reading our juniors' profiles again", flush=True)
+                refreshed = True
+                subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "itf_juniors.py")],
+                               env={**os.environ, "FORCE": "1"}, timeout=600)
+                itf = load("itf.json", {})
+                wk = week_of(itf.get("rankDate")) or wk
+                roster = {p["itfId"]: rid for rid, p in (itf.get("players") or {}).items() if p.get("itfId")}
+                seen, bad = check(rows, itf, wk)
             if bad:
                 raise RuntimeError(f"the list doesn't match our juniors' ranks for the week of {wk} ({', '.join(bad[:3])})")
             if not seen:
