@@ -4,6 +4,8 @@ on:
     # Mondays at about 08:20, 11:20 and 14:20 UK time. The later runs only do anything
     # if an earlier run could not refresh every player.
     - cron: "20 7,10,13 * * 1"
+    # Tuesday morning backup: GitHub often starts the Monday runs hours late or skips them.
+    - cron: "20 8 * * 2"
   workflow_dispatch:
     inputs:
       source:
