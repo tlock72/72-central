@@ -8,7 +8,7 @@ website's Filtered Rankings page shows it under "ITF Boys" / "ITF Girls" and fil
 
 The ITF's ranking list has no date on it, so the week comes from itf.json (the date the ITF shows on
 our own juniors' profiles, read just before by itf_juniors.py). The list is only saved if every 72
-junior read for that same week has the same rank in it, so a list from another week is never saved
+junior in the top 500 read for that same week has the same rank in it (and at least 3 in 4 overall), so a list from another week is never saved
 under the wrong date. The ITF has no past junior weeks, so the moves build up week by week in
 itfjr_history.json: a move of -1 means "not tracked then".
 
@@ -28,6 +28,7 @@ PAUSE = 3      # seconds between requests (the ITF itself takes 3-15 s to answer
 TAKE = 100     # players per page (the ITF sends only 10 if asked for more)
 MAX_PAGES = 70  # about 5,000 boys and 4,000 girls
 OUT, HIST = "itfjr.json", "itfjr_history.json"
+CLOSE = 500    # every 72 junior in the ITF top 500 must have exactly the same rank in the list
 BACK = {"w": 7, "m3": 91, "m12": 364}  # 1 week, 13 weeks, 52 weeks
 GENDERS = {"b": "B", "g": "G"}         # itfjr.json key -> ITF playerTypeCode
 NOW = datetime.now(timezone.utc)
@@ -133,7 +134,7 @@ def read_list(code):
 def check(rows, itf, wk):
     """Every 72 junior read for this week must have the same rank in the list (else it's another week)."""
     by_id = {r["id"]: r["rank"] for r in rows}
-    seen, bad = 0, []
+    seen, bad, top = 0, [], 0
     for rid, p in (itf.get("players") or {}).items():
         if not p.get("itfId") or not p.get("rank") or week_of(p.get("rankDate")) != wk:
             continue
@@ -141,7 +142,12 @@ def check(rows, itf, wk):
             seen += 1
             if by_id[p["itfId"]] != p["rank"]:
                 bad.append(f"{rid} {by_id[p['itfId']]} v {p['rank']}")
-    return seen, bad
+                top += p["rank"] <= CLOSE
+    # Further down the ITF's list and its profile pages don't always agree (a few places out, now and
+    # then more), so small gaps there are let through; a list from another week differs for most of
+    # our juniors, top players included.
+    wrong = bool(top) or len(bad) * 4 > seen
+    return seen, bad, wrong
 
 
 def week_of(s):
@@ -176,8 +182,8 @@ def main():
             rows = read_list(code)
             if len(rows) < 300:
                 raise RuntimeError(f"only {len(rows)} players listed")
-            seen, bad = check(rows, itf, wk)
-            if bad and not refreshed:
+            seen, bad, wrong = check(rows, itf, wk)
+            if wrong and not refreshed:
                 # The ITF may have put out a new week since our juniors' profiles were read: read them again
                 print(key, "doesn't match", ", ".join(bad[:3]), "- reading our juniors' profiles again", flush=True)
                 refreshed = True
@@ -186,9 +192,11 @@ def main():
                 itf = load("itf.json", {})
                 wk = week_of(itf.get("rankDate")) or wk
                 roster = {p["itfId"]: rid for rid, p in (itf.get("players") or {}).items() if p.get("itfId")}
-                seen, bad = check(rows, itf, wk)
-            if bad:
+                seen, bad, wrong = check(rows, itf, wk)
+            if wrong:
                 raise RuntimeError(f"the list doesn't match our juniors' ranks for the week of {wk} ({', '.join(bad[:3])})")
+            if bad:
+                print(key, "small differences outside the top", CLOSE, "let through:", ", ".join(bad), flush=True)
             if not seen:
                 raise RuntimeError(f"no 72 junior to check the list's week against (week of {wk})")
             if not any(r["born"] for r in rows):
