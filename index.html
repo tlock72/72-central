@@ -2560,7 +2560,7 @@ function card(m){
   const today = md(m) === myDate();
   const fin = m.status === "finished";
   const live = isLive(m);
-  const isFinal = /^(final|f)\b/i.test((m.round || "").trim());
+  const isFinal = /^(final|f)\b/i.test((m.round || "").trim()) && !/qualif/i.test(m.tournament || "");  // a qualifying draw's last round is not a final
   // finals are a 72 gold tile: gold edge while coming up or live, green or red edge once finished (today or past results)
   const fdone = isFinal && fin;
   const final = isFinal && !fin && (md(m) >= myDate() || live);
@@ -2616,7 +2616,7 @@ function card(m){
 const utrFirst = m => !/\bUTR\b|\bPTT\b/i.test(m.tournament || "") || /\b(1st|first)\b|\b1\s*-\s*\d+\s*playoff/i.test(m.tournament || "");
 function renderChamps(){
   const cutoff = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
-  const wins = (STATE?.matches || []).filter(m => m.status === "finished" && /^(final|f)$/i.test((m.round || "").trim()) && m.date >= cutoff && m.winner && utrFirst(m))
+  const wins = (STATE?.matches || []).filter(m => m.status === "finished" && /^(final|f)$/i.test((m.round || "").trim()) && !/qualif/i.test(m.tournament || "") && m.date >= cutoff && m.winner && utrFirst(m))
     .map(m => ({ m, id: m.winner === 1 ? m.p1Id : m.p2Id })).filter(w => byId[w.id])
     .sort((a, b) => b.m.date.localeCompare(a.m.date));
   // signings: from the day signed up to and including 4 days later (5 days in all)

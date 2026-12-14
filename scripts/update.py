@@ -552,6 +552,35 @@ def main():
     for k in [k for k, m in new.items() if espn.SKIP.search(m.get("tournament") or "")]:
         del new[k]
 
+    # 4d+) The Live Tennis API sometimes leaves "- Qualification" off a Challenger/ITF qualifying draw, so its last
+    #     qualifying round looked like the tournament final (Bonding, Guanzate, Dec 2026: "SF" on the Sunday, "Final"
+    #     on the Monday). The main draw's QF, SF and final are never in the first two days of the event's week, and
+    #     nothing before the week starts is main draw, so those are marked as qualifying (the "Final" becomes "Q final").
+    events = load("schedule.json", {}).get("events") or []
+    for m in new.values():
+        t = m.get("tournament") or ""
+        if not isinstance(m.get("apiId"), int) or "qualif" in t.lower() or not m.get("date"):
+            continue
+        words, day = set(espn.fold(t)), date.fromisoformat(m["date"])
+        level = re.search(r"\b([MW]\d+)\b", t)
+        near, running = None, False
+        for e in events:
+            if e.get("tour") not in ("ch", "itfm", "itfw") or not e.get("start"):
+                continue
+            city = espn.fold(str(e.get("place") or "").split(",")[0])
+            if not city or not set(city) <= words or (level and e.get("cat") != level.group(1)):
+                continue
+            start, end = date.fromisoformat(e["start"]), date.fromisoformat(e.get("end") or e["start"])
+            if start + timedelta(days=2) <= day <= end:
+                running = True  # late in a week already under way at this venue: main draw
+            elif start - timedelta(days=3) <= day <= start + timedelta(days=1):
+                near = e
+        if near and not running and (m["date"] < near["start"] or m.get("round") in ("Final", "SF", "QF")):
+            print("marked as qualifying:", m["p1"], "v", m["p2"], t, m.get("round"), m["date"])
+            m["tournament"] = t + " - Qualification"
+            if m.get("round") == "Final":
+                m["round"] = "Q final"
+
     # 4e) A player has only one match to play per tournament at a time. The feed sometimes keeps an old draw
     #     line after the opponent changed (a lucky loser came in), or lists a match it has guessed ahead of
     #     the draw (the next round at an exhibition such as the Six Kings Slam). So:
