@@ -242,7 +242,9 @@ def wta_entries(ev, wta72):
 # ---------------- ITF (men's, women's, juniors) ----------------
 def itf_events(circuit, tour):
     out, skip = [], 0
-    while skip < 1000:
+    while True:
+        if skip >= 5000:
+            raise RuntimeError("the calendar is longer than the script reads")
         j = get_json(f"{ITF}/TournamentApi/GetCalendar?" + urllib.parse.urlencode({
             "circuitCode": circuit, "searchString": "", "skip": skip, "take": 100, "nationCodes": "", "zoneCodes": "",
             "dateFrom": FROM.isoformat(), "dateTo": TO.isoformat(), "indoorOutdoor": "", "categories": "",
@@ -295,20 +297,23 @@ def te_session():
 
 
 def te_events(TE):
-    out, seen = [], set()
-    for page in range(1, 80):
+    out, seen, listed = [], set(), set()
+    for page in range(1, 250):
         data = urllib.parse.urlencode({"Page": page, "TournamentFilter.StartDate": FROM.isoformat(), "TournamentFilter.EndDate": TO.isoformat(),
                                        "TournamentFilter.DateFilterType": "0", "TournamentFilter.Q": "",
                                        "LoadMoreResults": "true" if page > 1 else "false"}).encode()
         body = get(TE_SITE + "/find/tournament/DoSearch", "te", data=data, opener=TE.opener,
                    headers={"X-Requested-With": "XMLHttpRequest", "Content-Type": "application/x-www-form-urlencoded"})
-        items = te_items(body)
-        new = [i for i in items if i["teId"] not in seen]
-        for i in new:
-            seen.add(i["teId"])
-            out.append(i)
-        if not new:
+        for i in te_items(body):
+            if i["teId"] not in seen:
+                seen.add(i["teId"])
+                out.append(i)
+        ids = {x.upper() for x in re.findall(r"/sport/tournament\?id=([0-9A-Fa-f-]+)", body)}
+        if not ids - listed:  # every tournament on this page has been seen: the end of the list
             break
+        listed |= ids
+    else:
+        raise RuntimeError("the calendar is longer than the script reads")
     return out
 
 

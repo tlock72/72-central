@@ -279,7 +279,9 @@ def main(path="te.json", players=None, known=None, ranks=True):
                 profiles.pop(rid + ":none", None)
             profiles[rid] = pid  # also the ids in KNOWN, so te_rank_list.py and schedule.py can match them
             try:
-                for m in parse(fetch(f"/player-profile/{pid}/tournaments"), rid, names):
+                # early January: a tournament that began in December is still on last year's page
+                pages = [""] + ([f"/{T.year - 1}"] if T.month == 1 and T.day <= 10 else [])
+                for m in [m for y in pages for m in parse(fetch(f"/player-profile/{pid}/tournaments{y}"), rid, names)]:
                     if m["date"] >= (T - timedelta(days=7)).isoformat() and m["date"] <= (T + timedelta(days=3)).isoformat():
                         found[m["matchId"]] = m
             except Stop:
