@@ -1,14 +1,14 @@
 """
 72 Central - Tour schedule (runs once a day in its own workflow, schedule.yml, no Claude, no paid services).
 
-Builds schedule.json: every tournament from this week to the end of the year on the ATP Tour, WTA Tour,
+Builds schedule.json: every tournament from this week to about 6 months ahead on the ATP Tour, WTA Tour,
 ATP Challenger Tour, WTA 125, ITF men's and women's World Tennis Tour, ITF Juniors and Tennis Europe,
 plus which 72 players are entered in the next few weeks (as far ahead as entry lists are published),
 and the same for Scouting Corner prospects ("esc"), matched only through the links prospects.py has made,
 and for the computerised suggestions ("esg", from suggest.json: ITF id, Tennis Europe profile, ATP/WTA name).
 
 Sources (all free, no key):
-  - ATP Tour and Challenger Tour: Wikipedia's "2026 ATP Tour" and "2026 ATP Challenger Tour" pages
+  - ATP Tour and Challenger Tour: Wikipedia's yearly "ATP Tour" and "ATP Challenger Tour" pages
     (week, name, city, surface and category). The ATP has no open calendar feed.
   - WTA Tour and WTA 125: the WTA's own feed (api.wtatennis.com), which also has each event's player list.
   - ITF (men, women, juniors): the ITF's calendar and acceptance lists (itftennis.com). Stops at the ITF
@@ -37,7 +37,7 @@ NOW = datetime.now(timezone.utc)
 T = NOW.astimezone(UK).date()
 YEAR = T.year
 FROM = T - timedelta(days=T.weekday())          # Monday of this week
-TO = date(YEAR, 12, 31)
+TO = T + timedelta(weeks=26)                    # rolls forward every day, so it carries on into the next year
 ENTRY_DAYS = 28   # entry lists come out about 3-4 weeks before an event, so 72 entries are shown up to 4 weeks ahead
 OUT = "schedule.json"
 UA = "72CentralSchedule/1.0 (+https://github.com/tlock72/72-central; once a day, one request every few seconds)"
@@ -109,8 +109,8 @@ def tier(tour, cat):
 MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
 
 
-def wiki_week(s):
-    """'5 Jan', 'January 5' or '12 October' -> date in YEAR."""
+def wiki_week(s, year):
+    """'5 Jan', 'January 5' or '12 October' -> date in that year."""
     m = re.match(r"(\d{1,2})\s+([A-Za-z]{3})", s) or None
     if m:
         d, mo = int(m.group(1)), m.group(2)
@@ -120,7 +120,7 @@ def wiki_week(s):
             return None
         mo, d = m.group(1), int(m.group(2))
     mo = MONTHS.get(mo.lower())
-    return date(YEAR, mo, d) if mo else None
+    return date(year, mo, d) if mo else None
 
 
 def unlink(s):
@@ -130,7 +130,7 @@ def unlink(s):
     return html.unescape(re.sub(r"\s+", " ", s)).strip(" ,'")
 
 
-def atp_wiki(page, tour):
+def atp_wiki(page, tour, year):
     w = get(WIKI + "?" + urllib.parse.urlencode({"action": "parse", "page": page, "prop": "wikitext", "format": "json", "formatversion": 2}))
     text = json.loads(w)["parse"]["wikitext"]
     out, week, weeks = [], None, 1
@@ -139,10 +139,14 @@ def atp_wiki(page, tour):
             continue
         cells = line[1:].split("||")
         first = re.sub(r'^\s*(?:rowspan="?\d+"?\s*\|)?', "", cells[0]).strip()
-        wk = wiki_week(re.sub(r"<br\s*/?>.*", "", first))
+        wk = wiki_week(re.sub(r"<br\s*/?>.*", "", first), year)
         if wk:
+            if wk.month == 12 and (week is None or week.year < year):
+                wk = wk.replace(year=year - 1)  # a season that opens in late December
             week = wk
-            last = wiki_week(re.split(r"<br\s*/?>", first)[-1].strip())  # two-week events list both Mondays
+            last = wiki_week(re.split(r"<br\s*/?>", first)[-1].strip(), year)  # two-week events list both Mondays
+            if last and wk.year < year and last.month == 12:
+                last = last.replace(year=year - 1)
             weeks = max(1, ((last - wk).days // 7 + 1) if last and last > wk else 1)
             cells = cells[1:]
         if not week or not cells:
@@ -170,6 +174,20 @@ def atp_wiki(page, tour):
         out.append({"tour": tour, "cat": cat, "name": name, "place": place, "start": week.isoformat(),
                     "end": (week + timedelta(days=7 * weeks - 1)).isoformat(), "surface": surface, "weekOnly": True,
                     "link": "https://en.wikipedia.org/wiki/" + urllib.parse.quote(link.group(1).replace(" ", "_")) if link else ""})
+    return out
+
+
+def atp_calendar(title, tour):
+    """Every season page the window touches ("2026 ATP Tour", "2027 ATP Tour")."""
+    out = []
+    for year in range(FROM.year, TO.year + 1):
+        try:
+            out += atp_wiki(f"{year}_{title}", tour, year)
+        except Exception as x:
+            if year > T.year and T.month < 10:
+                print(f"{year} {title}: not published yet ({x})")
+                continue
+            raise
     return out
 
 
@@ -563,7 +581,7 @@ def sp_entries(events, men, everyone, listed=None):
             want = place_words(city)
             same = [k for k in window if want and want <= place_words(byk[k]["name"]) | place_words(byk[k]["place"])]
             score = sorted(((len(main & everyone.get(k, set())), k) for k in same), reverse=True)
-            alone = (len(same) == 1 and not everyone.get(same[0]) and str(YEAR) in f"{title} {head}" and posted
+            alone = (len(same) == 1 and not everyone.get(same[0]) and byk[same[0]]["start"][:4] in f"{title} {head}" and posted
                      and (date.fromisoformat(byk[same[0]]["start"]) - timedelta(days=70)).isoformat() <= posted <= byk[same[0]]["start"]
                      and T.isoformat() < byk[same[0]]["start"])  # once an event has started, its draw is the better source
             if alone:
@@ -786,8 +804,8 @@ def main():
     def tag(src, fn):
         return lambda: [dict(e, src=src) for e in fn()]
 
-    part("atp", ["atp"], tag("atp", lambda: atp_wiki(f"{YEAR}_ATP_Tour", "atp")))
-    part("challenger", ["ch"], tag("challenger", lambda: atp_wiki(f"{YEAR}_ATP_Challenger_Tour", "ch")))
+    part("atp", ["atp"], tag("atp", lambda: atp_calendar("ATP_Tour", "atp")))
+    part("challenger", ["ch"], tag("challenger", lambda: atp_calendar("ATP_Challenger_Tour", "ch")))
     part("wta", ["wta", "itfw"], tag("wta", wta_events))
     itf_ok = True
     for circuit, tour, name in (("MT", "itfm", "itf-men"), ("WT", "itfw", "itf-women"), ("JT", "jun", "itf-juniors")):
