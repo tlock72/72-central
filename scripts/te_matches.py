@@ -221,6 +221,17 @@ def ranking(pid):
     return [], links
 
 
+def entered(kind):
+    """Ids entered in a Tennis Europe event running today, from the Tour Schedule. kind: "e72" or "esc"."""
+    try:
+        events = json.load(open("schedule.json")).get("events") or []
+    except (FileNotFoundError, json.JSONDecodeError):
+        return set()
+    return {p["id"] for e in events
+            if e.get("tour") == "te" and e.get("start", "9") <= T.isoformat() <= e.get("end", "")
+            for p in e.get(kind) or []}
+
+
 def watch_people():
     """Scouting Corner watch list juniors linked to a Tennis Europe profile by prospects.py: ({corner.json key: names},
     {key: profile id}). Their matches go to te_sc.json for the watch list's "Scores & results", never to the 72 pages."""
@@ -246,13 +257,14 @@ def main(path="te.json", players=None, known=None, ranks=True):
         data = {}
     previous = {m["matchId"]: m for m in data.get("matches") or []}
     # a full check once a day, from 07:30 UK. In between, a quick check every hour (until 22:00 UK) re-reads only
-    # the juniors in the middle of an event (a match yesterday or later), as the next day's matches are often
-    # listed after the morning check (Junior Masters round robin).
+    # juniors entered in an event running today, or with a match yesterday or later, as matches are often
+    # listed after the morning check (first round, Junior Masters round robin).
     only = None
     if (UK_NOW.hour, UK_NOW.minute) < (7, 30):
         print("Tennis Europe: before 07:30 UK"); return
     if data.get("day") == T.isoformat():
         busy = {m.get("p1Id") or m.get("p2Id") for m in previous.values() if m["date"] >= (T - timedelta(days=1)).isoformat()}
+        busy |= entered("e72" if path == "te.json" else "esc") & set(players)
         quick = data.get("quick")
         due = not quick or NOW - datetime.fromisoformat(quick.replace("Z", "+00:00")) >= timedelta(minutes=55)
         if not busy or not due or UK_NOW.hour >= 22:
@@ -307,6 +319,12 @@ def main(path="te.json", players=None, known=None, ranks=True):
     for mid, m in previous.items():
         if only is not None and (m.get("p1Id") or m.get("p2Id")) not in only and m["date"] >= keep_from:
             found.setdefault(mid, m)   # quick check: everyone else's matches stay as they were
+        elif m.get("manual"):
+            # added by hand: stays until Tennis Europe lists that junior's match that day, or the day passes
+            pid = m.get("p1Id") or m.get("p2Id")
+            listed = any(x["date"] == m["date"] and pid in (x.get("p1Id"), x.get("p2Id")) for x in found.values())
+            if not listed and (m["date"] >= T.isoformat() or (m["status"] == "finished" and m["date"] >= keep_from)):
+                found[mid] = m
         elif mid not in found and m["status"] == "finished" and m["date"] >= keep_from:
             found[mid] = m
     data["matches"] = sorted(found.values(), key=lambda m: (m["date"], m["tournament"]))

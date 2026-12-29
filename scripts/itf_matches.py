@@ -165,6 +165,17 @@ def watch_people():
     return out
 
 
+def entered(kind):
+    """Ids entered in an ITF junior event running today, from the Tour Schedule. kind: "e72" or "esc"."""
+    try:
+        events = json.load(open("schedule.json")).get("events") or []
+    except (FileNotFoundError, json.JSONDecodeError):
+        return set()
+    return {p["id"] for e in events
+            if e.get("tour") == "jun" and e.get("start", "9") <= T.isoformat() <= e.get("end", "")
+            for p in e.get(kind) or []}
+
+
 def main(path="itfm.json", people=None):
     if people is None:
         people = roster_people()
@@ -184,6 +195,8 @@ def main(path="itfm.json", people=None):
     # juniors with a match today or earlier that isn't shown as finished yet
     waiting = {m.get("p1Id") or m.get("p2Id") for m in previous.values()
                if m["status"] != "finished" and m["date"] <= T.isoformat()}
+    # and anyone entered in an event running today, even before a match of theirs is listed
+    waiting |= entered("e72" if path == "itfm.json" else "esc") & set(people)
     if not force and NOW.astimezone(UK).hour < 7:
         return
     if not force and ago("blocked") < timedelta(hours=3):
