@@ -221,15 +221,101 @@ def ranking(pid):
     return [], links
 
 
-def entered(kind):
-    """Ids entered in a Tennis Europe event running today, from the Tour Schedule. kind: "e72" or "esc"."""
+def running(kind, day):
+    """Tennis Europe events in the Tour Schedule running on `day` with someone of ours entered: [(event, {ids})]."""
     try:
         events = json.load(open("schedule.json")).get("events") or []
     except (FileNotFoundError, json.JSONDecodeError):
-        return set()
-    return {p["id"] for e in events
-            if e.get("tour") == "te" and e.get("start", "9") <= T.isoformat() <= e.get("end", "")
-            for p in e.get(kind) or []}
+        return []
+    return [(e, {p["id"] for p in e[kind]}) for e in events
+            if e.get("tour") == "te" and e.get(kind) and e.get("start", "9") <= day.isoformat() <= e.get("end", "")]
+
+
+def entered(kind):
+    """Ids entered in a Tennis Europe event running today or tomorrow. kind: "e72" or "esc"."""
+    return {i for d in (T, T + timedelta(days=1)) for _, ids in running(kind, d) for i in ids}
+
+
+def parse_order(page, event, day, players, ids):
+    """Our juniors' singles still to be played, from one day of a tournament's matches page.
+    Strict: a card is used only if the singles event, the round, our junior and one opponent can all be read.
+    Returns (matches, ids already shown as played, number of match cards on the page)."""
+    soup = BeautifulSoup(page, "html.parser")
+    mine = {rid: [set(norm(n).split()) for n in players[rid].split("|")] for rid in ids if rid in players}
+    out, played, cards, start = [], set(), 0, ""
+    for el in soup.find_all(["h3", "h4", "h5", "div"]):
+        cls = el.get("class") or []
+        if el.name != "div" or "match" not in cls:
+            head = el.get_text(" ", strip=True)
+            if re.fullmatch(r"\d{1,2}:\d{2}", head):
+                start = head   # matches are grouped under their start time
+            elif any("divider" in c or "group__header" in c for c in cls):
+                start = ""
+            continue
+        cards += 1
+        header = el.select_one(".match__header")
+        rows = el.select(".match__row")
+        if not header or len(rows) != 2:
+            continue
+        head = header.get_text(" ", strip=True)
+        ev = re.search(r"\b([BG])S\s*(\d{2})\b", head)
+        low = head.lower()
+        rnd = next((ROUNDS[k] for k in sorted(ROUNDS, key=len, reverse=True) if re.search(rf"\b{k}\b", low)), None)
+        if not ev or not rnd:
+            continue
+        names = [[n.get_text(" ", strip=True) for n in r.select(".match__row-title-value-content .nav-link__value")] for r in rows]
+        found = [(rid, i) for rid, wanted in mine.items() for i, ps in enumerate(names)
+                 if len(ps) == 1 and any(set(norm(ps[0]).split()) >= w for w in wanted)]
+        if len(found) != 1:
+            continue
+        rid, side = found[0]
+        opp = names[1 - side]
+        if len(opp) != 1 or opp[0].lower() == "bye":
+            continue
+        if any(el.select_one(s) for s in (".match__status", ".match__result ul.points li")):
+            played.add(rid)
+            continue
+        foot = [x.get_text(" ", strip=True) for x in el.select(".match__footer-list-item .nav-link__value")]
+        when = re.search(r"(\d{2})/(\d{2})/(\d{4})", " ".join(foot))
+        if when and f"{when[3]}-{when[2]}-{when[1]}" != day.isoformat():
+            continue   # the page is showing another day
+        court = next((f for f in foot if not re.search(r"\d{2}/\d{2}/\d{4}|^\d{1,2}:\d{2}$", f)), "")
+        court = court.rsplit(" - ", 1)[-1]
+        out.append({"matchId": f"te-oop-{rid}-{day.isoformat()}-{rnd}", "source": "te", "tournament": event["name"],
+                    "link": event.get("link"), "time": "",
+                    "category": f"Tennis Europe · U{ev[2]} · {event.get('cat') or ''}".strip(" ·"),
+                    "round": rnd, "date": day.isoformat(), "status": "scheduled", "score": "", "winner": None,
+                    "p1": "", "p1Id": rid, "p2": short(opp[0]), "p2Id": None,
+                    "slot": ", ".join(x for x in (court, start) if x)})
+    return out, played, cards
+
+
+def order_of_play(kind, players):
+    """Today's and tomorrow's matches from the tournament's own pages, as a junior's profile only lists what has
+    been played. Returns (matches, ids to keep as they were: page not read or card now played, a log of each page)."""
+    matches, keep, log = [], set(), []
+    for day in (T, T + timedelta(days=1)):
+        for event, ids in running(kind, day):
+            gid = re.search(r"id=([0-9A-Fa-f-]{36})", event.get("link") or "")
+            if not gid:
+                continue
+            row = {"event": event["name"], "date": day.isoformat()}
+            log.append(row)
+            try:
+                page = fetch(f"/tournament/{gid[1]}/Matches/{day.strftime('%Y%m%d')}")
+                got, played, row["cards"] = parse_order(page, event, day, players, ids)
+                row["ours"] = len(got) + len(played)
+                matches += got
+                keep |= played
+            except Stop:
+                raise
+            except Exception as e:
+                print("order of play failed", event["name"], day, e)
+                row["error"] = str(e)[:100]
+                keep |= ids
+    # the same pairing on both days means the page ignored the date: trust neither
+    seen = [(m["p1Id"], m["p2"], m["round"]) for m in matches]
+    return [m for m, k in zip(matches, seen) if seen.count(k) == 1], keep, log
 
 
 def watch_people():
@@ -275,6 +361,7 @@ def main(path="te.json", players=None, known=None, ranks=True):
     data["day"] = T.isoformat()
     profiles = data.setdefault("profiles", {})
     found = {}
+    keep = set()
     try:
         consent()
         for rid, names in players.items():
@@ -310,6 +397,13 @@ def main(path="te.json", players=None, known=None, ranks=True):
                     raise
                 except Exception as e:
                     print("ranking failed", rid, e)
+        upcoming, keep, data["oop"] = order_of_play("e72" if path == "te.json" else "esc", players)
+        for row in data["oop"]:
+            print("order of play", row)
+        for m in upcoming:
+            # the junior's own profile wins if it already has that day's match
+            if not any(x["date"] == m["date"] and m["p1Id"] in (x.get("p1Id"), x.get("p2Id")) for x in found.values()):
+                found[m["matchId"]] = m
     except Stop as e:
         print(e, "- keeping yesterday's data")
         with open(path, "w") as f:
@@ -324,6 +418,12 @@ def main(path="te.json", players=None, known=None, ranks=True):
             pid = m.get("p1Id") or m.get("p2Id")
             listed = any(x["date"] == m["date"] and pid in (x.get("p1Id"), x.get("p2Id")) for x in found.values())
             if not listed and (m["date"] >= T.isoformat() or (m["status"] == "finished" and m["date"] >= keep_from)):
+                found[mid] = m
+        elif mid.startswith("te-oop-"):
+            # kept only if its page couldn't be read, or now shows it played before the profile does
+            pid = m.get("p1Id")
+            if pid in keep and m["date"] >= T.isoformat() and not any(
+                    x["date"] == m["date"] and pid in (x.get("p1Id"), x.get("p2Id")) for x in found.values()):
                 found[mid] = m
         elif mid not in found and m["status"] == "finished" and m["date"] >= keep_from:
             found[mid] = m
