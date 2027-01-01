@@ -17,7 +17,7 @@ Sources (all free, no key):
     (used with permission, internal use only).
 72 entries:
   - ITF: the official acceptance list, matched by ITF player id.
-  - WTA / WTA 125: the WTA player list, matched by name.
+  - WTA / WTA 125: the WTA player list, matched by name; Tick Tock Tennis where the WTA has none, and for Slam qualifying.
   - Tennis Europe: each event's entry list (then acceptance list), matched by the junior's Tennis Europe profile id.
   - ATP / Challenger: the ATP's own site blocks GitHub, so three free sites are read: live-tennis.eu, Tick Tock
     Tennis and Spazio Tennis (see atp_entries). A player shows if any one lists him, unless one shows a withdrawal.
@@ -412,7 +412,7 @@ def te_lists(TE, events, profiles, prev_e72, extra=None):
 
 # ---------------- ATP / Challenger: 72 entries before the draw (two free sites that must agree) ----------------
 LT_URL = "https://live-tennis.eu/en/atp-schedule"   # top ~1,000 men, each with the tournaments entered in the next 3 weeks
-TT_URL = "https://www.ticktocktennis.com/atp"       # every ATP / Challenger entry list for the next few weeks
+TT_URL = "https://www.ticktocktennis.com/data-{}.js"  # every ATP / WTA entry list for the next few weeks ("atp" or "wta")
 SP_API = "https://www.spaziotennis.com/wp-json/wp/v2"  # Spazio Tennis (Italian): each event's official acceptance list, posted weeks ahead
 IT_CITY = {"pechino": "beijing", "basilea": "basel", "firenze": "florence", "lisbona": "lisbon", "siviglia": "seville", "ginevra": "geneva",
            "parigi": "paris", "londra": "london", "bruxelles": "brussels", "anversa": "antwerp", "stoccolma": "stockholm", "marsiglia": "marseille",
@@ -438,15 +438,22 @@ def place_words(s):
     return {w for w in re.findall(r"[a-z]{3,}", s) if w not in PLAIN}
 
 
-def find_event(name, monday, events):
-    """The one ATP / Challenger event played in the week of `monday` whose name or city matches `name` ('Olbia', 'Guangzhou 2').
+def find_event(name, monday, events, tours=("atp", "ch")):
+    """The one event (ATP / Challenger unless `tours` says otherwise) played in the week of `monday` whose name or city matches `name` ('Olbia', 'Guangzhou 2').
     An event that runs over two weeks (Shanghai, Indian Wells...) matches in either week."""
     want = place_words(re.sub(r"\(.*?\)|\s-\s.*$", "", name))
     if not want:
         return None
-    hits = [e for e in events if e["tour"] in ("atp", "ch") and e["start"] <= monday.isoformat() <= max(e["start"], e["end"])
+    hits = [e for e in events if e["tour"] in tours and e["start"] <= monday.isoformat() <= max(e["start"], e["end"])
             and want <= place_words(e["name"]) | place_words(e["place"])]
     return hits[0] if len(hits) == 1 else None
+
+
+def slam_qual(name, monday, events, tours=("atp", "ch")):
+    """Grand Slam qualifying is played the week before the main draw, so it is listed a week before the event starts:
+    the Grand Slam of that name starting the week after `monday`, or None."""
+    ev = find_event(re.sub(r"\bQualifying\b", "", name), monday + timedelta(weeks=1), events, tours)
+    return ev if ev and ev["cat"] == "Grand Slam" else None
 
 
 def best_weeks(cols, events, offsets, need):
@@ -487,7 +494,8 @@ def lt_entries(events, men, need):
         rid = men.get(pkey(name))
         for i, names in enumerate(weeks):
             for n in names:
-                ev = find_event(unq(n), FROM + timedelta(weeks=i + off), events)
+                monday = FROM + timedelta(weeks=i + off)
+                ev = find_event(unq(n), monday, events) or (slam_qual(unq(n), monday, events) if n.startswith("Qual.") else None)
                 if ev:
                     everyone.setdefault(ev_key(ev), set()).add(pkey(name))
                     if rid:
@@ -495,46 +503,63 @@ def lt_entries(events, men, need):
     return out, everyone, off
 
 
-def tt_entries(events, men, need, everyone):
-    """Tick Tock Tennis: {(roster id, event key): list it is on} for 72 men. The page holds one block of lists per week."""
-    body = get(TT_URL)
-    upd = re.search(r"Data updated (\w{3} \d{1,2}, \d{4})", body)
-    if not upd:
-        raise RuntimeError("no 'Data updated' date on the page")
-    upd = datetime.strptime(upd.group(1), "%b %d, %Y").date()
-    if (T - upd).days > 6:
+def tt_entries(events, players, everyone, tour="atp", tours=("atp", "ch")):
+    """Tick Tock Tennis: {(roster id, event key): list it is on} for `players` {pkey: roster id}. Its data file holds
+    one block of lists per week, each with its Monday's date."""
+    body = get(TT_URL.format(tour))
+    at = body.find('{"tour"')
+    if at < 0:
+        raise RuntimeError("no entry lists found in the data file")
+    data = json.JSONDecoder().raw_decode(body, at)[0]
+    upd = date.fromisoformat(data["updated"][:10])
+    if data["tour"] != tour or (T - upd).days > 6:
         raise RuntimeError(f"the entry lists haven't been updated since {upd}")
-    blocks = re.split(r"atpData\.\w+\s*=\s*\{\s*\"gs\"", body)[1:]
-    if not blocks:
-        raise RuntimeError("no entry lists found on the page")
-    weeks = []
-    for b in blocks:
-        tours = []
-        for t in re.split(r"\{\s*name:\s*", b.split("};", 1)[0])[1:]:
-            tname = (re.match(r'"([^"]*)"', t) or [None, ""])[1]
-            lists = {}
-            for part, arr in re.findall(r"(\w+):\s*(\[\[.*?\]\]|\[\])", t):
-                for p in re.findall(r"\[([^\[\]]*)\]", arr):
-                    try:
-                        x = json.loads("[" + p + "]")  # [rank, name, country, tags...]
-                    except ValueError:
-                        print("Tick Tock Tennis: unreadable entry skipped:", p[:80])
-                        continue
-                    if len(x) >= 2:
+    out, seen, matched = {}, 0, 0
+    for w in data["weeks"]:
+        monday = date.fromisoformat(w["date"])
+        for level, rows in w["tiers"].items():
+            for t in rows if level != "itf" else ():  # ITF events come from the ITF itself
+                lists = {}
+                for part in TT_HOW:
+                    for x in t.get(part) or []:  # [rank, name, country, tags...]
                         lists[pkey(x[1])] = "withdrawn" if "W" in x[3:] else part
-            tours.append((tname, lists))
-        weeks.append(tours)
-    off = best_weeks([[n for n, _ in w] for w in weeks], events, (-1, 0, 1), need)
-    out = {}
-    for i, tours in enumerate(weeks):
-        for tname, lists in tours:
-            ev = find_event(tname, FROM + timedelta(weeks=i + off), events)
-            for k, part in lists.items() if ev else ():
-                if part != "withdrawn":
-                    everyone.setdefault(ev_key(ev), set()).add(k)  # helps recognise Spazio's lists
-                if k in men:
-                    out[(men[k], ev_key(ev))] = part
+                if not lists:
+                    continue  # not out yet
+                seen += 1
+                name = t["name"].split(" - ")[0]
+                ev = (slam_qual if "Qualifying" in name else find_event)(name, monday, events, tours)
+                if not ev:
+                    continue
+                matched += 1
+                for k, part in lists.items():
+                    if part != "withdrawn":
+                        everyone.setdefault(ev_key(ev), set()).add(k)  # helps recognise Spazio's lists
+                    # Slam qualifying and main draw are two lists for one event: the main draw wins
+                    if k in players and (part != "qual" or (players[k], ev_key(ev)) not in out):
+                        out[(players[k], ev_key(ev))] = part
+    if matched * 2 < seen or not seen:
+        raise RuntimeError(f"only {matched} of {seen} entry lists could be matched to an event")
     return out
+
+
+def wta_extra(events, women, unread):
+    """Women's entries the WTA feed doesn't give, from Tick Tock Tennis: events whose list the feed couldn't serve
+    (`unread`, their ev_keys) or hasn't published (the Australian Open 2027 was a 404 weeks after its list came out),
+    and Grand Slam qualifying. Where the WTA has a list, the WTA's wording stays."""
+    everyone, tours = {}, ("wta", "itfw")
+    pool = [e for e in events if e.get("wtaId") and in_window(e["start"], e["end"])]
+    found = tt_entries(pool, women, everyone, "wta", tours)
+    for e in pool:
+        k = ev_key(e)
+        if len(everyone.get(k, ())) < LIST_MIN:
+            continue
+        ours = [{"id": rid, "how": TT_HOW[part]} for (rid, ek), part in found.items() if ek == k and part != "withdrawn"]
+        if k in unread or e.get("list") != "out":
+            e["e72"], e["list"] = ours, "out"
+            unread.discard(k)
+        elif e["cat"] == "Grand Slam":
+            have = {p["id"] for p in e.get("e72") or []}
+            e["e72"] = (e.get("e72") or []) + [p for p in ours if p["id"] not in have and p["how"] == "Qualifying"]
 
 
 def sp_entries(events, men, everyone, listed=None):
@@ -624,7 +649,7 @@ def atp_entries(events, errors, extra=None):
         for k, v in ev.items():
             everyone.setdefault(k, set()).update(v)
         return out
-    for name, fn in (("live-tennis", lt), ("tick tock", lambda: tt_entries(events, men, need, everyone)),
+    for name, fn in (("live-tennis", lt), ("tick tock", lambda: tt_entries(events, men, everyone)),
                      ("spazio", lambda: sp_entries(events, men, everyone, sp_listed))):
         try:
             got[name] = fn()
@@ -847,7 +872,7 @@ def main():
         if p.get("itfId"):
             ids[rid] = p["itfId"]
     itf72 = {**{int(p["itf"]): rid for rid, p in sc.items() if p["itf"]}, **{int(v): rid for rid, v in ids.items() if v}}
-    itf_blocked = not itf_ok
+    itf_blocked, wta_unread = not itf_ok, set()
     for e in sorted(events, key=lambda e: e["start"]):
         if not in_window(e["start"], e["end"]):
             continue
@@ -865,7 +890,18 @@ def main():
             e["e72"] = prev_e72.get((e.get("src"), e["name"], e["start"])) or []
         except Exception as x:
             print("entry list failed", e["name"], x)
+            if e.get("wtaId"):
+                wta_unread.add(ev_key(e))
             e["e72"] = prev_e72.get((e.get("src"), e["name"], e["start"])) or []
+    try:
+        women = {**{pkey(n): rid for rid, (n, t) in pro_sc.items() if t == "wta"}, **{pkey(n): rid for rid, (n, t) in ROSTER.items() if t == "wta"}}
+        wta_extra(events, women, wta_unread)
+    except Exception as x:
+        print("WTA entries: tick tock failed, the WTA's own lists still count:", x)
+        errors["wta-entries-ticktock"] = {"at": NOW.isoformat(timespec="seconds"), "msg": str(x)[:200]}
+    if wta_unread:
+        errors["wta-entries"] = {"at": NOW.isoformat(timespec="seconds"),
+                                 "msg": "couldn't be read anywhere: " + ", ".join(sorted(k[1] for k in wta_unread))}
     if TE:
         failed = te_lists(TE, events, load("te.json", {}).get("profiles") or {}, prev_e72,
                           {str(p["te"]).upper(): rid for rid, p in sc.items() if p["te"]})
