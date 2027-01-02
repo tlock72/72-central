@@ -446,6 +446,8 @@ def find_event(name, monday, events, tours=("atp", "ch")):
         return None
     hits = [e for e in events if e["tour"] in tours and e["start"] <= monday.isoformat() <= max(e["start"], e["end"])
             and want <= place_words(e["name"]) | place_words(e["place"])]
+    if len(hits) > 1:  # "United Cup" also fits every event in the United Kingdom / United States: an exact name wins
+        hits = [e for e in hits if place_words(e["name"]) == want]
     return hits[0] if len(hits) == 1 else None
 
 
